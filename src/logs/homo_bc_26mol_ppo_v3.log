@@ -1,0 +1,77 @@
+======================================================================
+PPO Fine-tuning for VQE Quantum Circuit Discovery
+======================================================================
+  Checkpoint : homo_bc_26mol.pt
+  Cycles     : 30
+  Episodes/mol/cycle: 3
+  Device     : cuda:0
+  Molecules  : ['H2O', 'CH4', 'CH2O', 'H3N', 'CHN', 'C2H2']
+
+Loading BC checkpoint...
+Detected hetero_mode=True from checkpoint
+
+Starting PPO fine-tuning for 30 cycles...
+======================================================================
+/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/site-packages/pennylane/_grad/grad.py:259: PennyLaneDeprecationWarning: argnum in qml.grad has been renamed to argnums to match jax and catalyst.
+  warnings.warn(
+
+--- Cycle 5/30 | loss=1409.9168 ---
+  H2O  : E=  -72.7239  HF=  -73.2177  dE=  493.76 mEh  best=-72.7239
+  CH4  : E=  -35.8580  HF=  -36.5656  dE=  707.59 mEh  best=-35.8580
+  CH2O : E=   29.4542  HF=   29.3578  dE=   96.38 mEh  best=29.4542
+  H3N  : E=  -52.6848  HF=  -52.7340  dE=   49.25 mEh  best=-52.6848
+  CHN  : E=  -81.0881  HF=  -81.4307  dE=  342.66 mEh  best=-81.0881
+  C2H2 : E=  -67.2044  HF=  -67.6137  dE=  409.28 mEh  best=-67.2044
+
+--- Cycle 10/30 | loss=2305.8888 ---
+  H2O  : E=  -72.7239  HF=  -73.2177  dE=  493.76 mEh  best=-72.7239
+  CH4  : E=  -35.8580  HF=  -36.5656  dE=  707.59 mEh  best=-35.8580
+  CH2O : E=   29.4542  HF=   29.3578  dE=   96.38 mEh  best=29.4542
+  H3N  : E=  -52.6848  HF=  -52.7340  dE=   49.25 mEh  best=-52.6848
+  CHN  : E=  -81.0881  HF=  -81.4307  dE=  342.66 mEh  best=-81.0881
+  C2H2 : E=  -67.2044  HF=  -67.6137  dE=  409.28 mEh  best=-67.2044
+
+--- Cycle 15/30 | loss=3132.2269 ---
+  H2O  : E=  -72.7239  HF=  -73.2177  dE=  493.76 mEh  best=-72.7239
+  CH4  : E=  -35.8580  HF=  -36.5656  dE=  707.59 mEh  best=-35.8580
+  CH2O : E=   29.4542  HF=   29.3578  dE=   96.38 mEh  best=29.4542
+  H3N  : E=  -52.6848  HF=  -52.7340  dE=   49.25 mEh  best=-52.6848
+  CHN  : E=  -81.0881  HF=  -81.4307  dE=  342.66 mEh  best=-81.0881
+  C2H2 : E=  -67.2044  HF=  -67.6137  dE=  409.28 mEh  best=-67.2044
+
+--- Cycle 20/30 | loss=3228.8586 ---
+  H2O  : E=  -72.7239  HF=  -73.2177  dE=  493.76 mEh  best=-72.7239
+  CH4  : E=  -35.8580  HF=  -36.5656  dE=  707.59 mEh  best=-35.8580
+  CH2O : E=   29.4542  HF=   29.3578  dE=   96.38 mEh  best=29.4542
+  H3N  : E=  -52.6848  HF=  -52.7340  dE=   49.25 mEh  best=-52.6848
+  CHN  : E=  -81.0881  HF=  -81.4307  dE=  342.66 mEh  best=-81.0881
+  C2H2 : E=  -67.2044  HF=  -67.6137  dE=  409.28 mEh  best=-67.2044
+
+--- Cycle 25/30 | loss=1820.9200 ---
+  H2O  : E=  -72.7239  HF=  -73.2177  dE=  493.76 mEh  best=-72.7239
+  CH4  : E=  -35.8580  HF=  -36.5656  dE=  707.59 mEh  best=-35.8580
+  CH2O : E=   29.4542  HF=   29.3578  dE=   96.38 mEh  best=29.4542
+  H3N  : E=  -52.6848  HF=  -52.7340  dE=   49.25 mEh  best=-52.6848
+  CHN  : E=  -81.0881  HF=  -81.4307  dE=  342.66 mEh  best=-81.0881
+  C2H2 : E=  -67.2044  HF=  -67.6137  dE=  409.28 mEh  best=-67.2044
+
+--- Cycle 30/30 | loss=3517.2244 ---
+  H2O  : E=  -72.7239  HF=  -73.2177  dE=  493.76 mEh  best=-72.7239
+  CH4  : E=  -35.8580  HF=  -36.5656  dE=  707.59 mEh  best=-35.8580
+  CH2O : E=   29.4542  HF=   29.3578  dE=   96.38 mEh  best=29.4542
+  H3N  : E=  -52.6848  HF=  -52.7340  dE=   49.25 mEh  best=-52.6848
+  CHN  : E=  -81.0881  HF=  -81.4307  dE=  342.66 mEh  best=-81.0881
+  C2H2 : E=  -67.2044  HF=  -67.6137  dE=  409.28 mEh  best=-67.2044
+
+======================================================================
+FINAL RESULTS
+======================================================================
+  H2O  : E=  -72.7239  HF=  -73.2177  dE=  493.76 mEh
+  CH4  : E=  -35.8580  HF=  -36.5656  dE=  707.59 mEh
+  CH2O : E=   29.4542  HF=   29.3578  dE=   96.38 mEh
+  H3N  : E=  -52.6848  HF=  -52.7340  dE=   49.25 mEh
+  CHN  : E=  -81.0881  HF=  -81.4307  dE=  342.66 mEh
+  C2H2 : E=  -67.2044  HF=  -67.6137  dE=  409.28 mEh
+
+Results saved to homo_bc_26mol_ppo_results.json
+PPO checkpoint saved to homo_bc_26mol_ppo_ft.pt

@@ -1,0 +1,75 @@
+--- Loading Expert Trajectories from JSON files ---
+Successfully loaded trajectory for HCOOH from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/HCOOH_adapt.json
+Successfully loaded trajectory for H2 from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/H2_adapt.json
+Successfully loaded trajectory for C2H2_6e from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/C2H2_6e_adapt.json
+Successfully loaded trajectory for CH2O from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/CH2O_adapt.json
+Successfully loaded trajectory for PH3 from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/PH3_adapt.json
+Successfully loaded trajectory for C2H2 from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/C2H2_adapt.json
+Successfully loaded trajectory for O3 from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/O3_adapt.json
+Successfully loaded trajectory for N2 from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/N2_adapt.json
+Successfully loaded trajectory for H2O from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/H2O_adapt.json
+Successfully loaded trajectory for C2H4 from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/C2H4_adapt.json
+Successfully loaded trajectory for CH3F from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/CH3F_adapt.json
+Successfully loaded trajectory for CH3Cl from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/CH3Cl_adapt.json
+Successfully loaded trajectory for CO from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/CO_adapt.json
+Successfully loaded trajectory for H2CO from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/H2CO_adapt.json
+Successfully loaded trajectory for CO2 from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/CO2_adapt.json
+Successfully loaded trajectory for H2S from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/H2S_adapt.json
+Successfully loaded trajectory for HCl from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/HCl_adapt.json
+Successfully loaded trajectory for HF from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/HF_adapt.json
+Successfully loaded trajectory for CH4 from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/CH4_adapt.json
+Successfully loaded trajectory for H2O_10e from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/H2O_10e_adapt.json
+Successfully loaded trajectory for CH4_10e from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/CH4_10e_adapt.json
+Successfully loaded trajectory for NH3 from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/NH3_adapt.json
+Successfully loaded trajectory for HF_10e from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/HF_10e_adapt.json
+Successfully loaded trajectory for LiH from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/LiH_adapt.json
+Successfully loaded trajectory for CH4O from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/CH4O_adapt.json
+Using device: cuda
+--- Generating Expert Dataset ---
+Loaded 10 molecules from /home/ucas/workspace/QC_base_graph/src/dbs/qm9_subset.db
+Using device: cuda
+  Step 3 failed for CH4: list index out of range - skipping remaining steps
+  Step 3 failed for CH4: list index out of range - skipping remaining steps
+  Skipping H3N: no trajectory found
+  Step 0 failed for C2H2: Cannot run circuit(s) on lightning.qubit as they contain wires not found on the device: {np.int64(10), np.int64(11)} - skipping remaining steps
+  Step 0 failed for C2H2: Cannot run circuit(s) on lightning.qubit as they contain wires not found on the device: {np.int64(10), np.int64(11)} - skipping remaining steps
+  Skipping CHN: no trajectory found
+  Step 1 failed for CH2O: Cannot run circuit(s) on lightning.qubit as they contain wires not found on the device: {np.int64(10), np.int64(11)} - skipping remaining steps
+  Step 1 failed for CH2O: Cannot run circuit(s) on lightning.qubit as they contain wires not found on the device: {np.int64(10), np.int64(11)} - skipping remaining steps
+  Skipping C2H3N: no trajectory found
+  Skipping CH3NO: no trajectory found
+--- Dataset Generated. Total samples: 6 ---
+Observation normalization stats saved to: /home/ucas/workspace/QC_base_graph/src/model/obs_rms_stats_behavioral.npz
+  [DEBUG] hetero_mode=False passed, agent.hetero_mode=False, agent.agent.hetero_mode=False
+
+--- Starting BC with LR Scheduler & Grad Accumulation (eff. batch size ~5) ---
+Epoch 1/400:   0%|          | 0/6 [00:00<?, ?it/s]  [gate_info_process] hetero=False, x=torch.Size([3, 1, 256]), gate_type=torch.Size([1, 3]), wires=torch.Size([1, 3, 1]), phi=torch.Size([1, 3, 2])
+  [gate_info_process] BEBUG: gate_encoder=<class 'torch.nn.modules.sparse.Embedding'>, num_gate_types=N/A
+  [gate_info_process] after gate_encoder: gate_info=torch.Size([1, 3, 256])
+Epoch 1/400:   0%|          | 0/6 [00:00<?, ?it/s]
+Error executing job with overrides: []
+Traceback (most recent call last):
+  File "/home/ucas/workspace/QC_base_graph/src/model/behavioral_cloning_for_graph.py", line 1583, in main
+    loss_history = train_behavioral_cloning(agent, dataloader, optimizer, num_epochs=_train_cfg.num_epochs, device=DEVICE)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ucas/workspace/QC_base_graph/src/model/behavioral_cloning_for_graph.py", line 1107, in train_behavioral_cloning
+    gate_out, qubit_logits_list, predictions, _, _ = agent.pi(
+                                                     ^^^^^^^^^
+  File "/home/ucas/workspace/QC_base_graph/src/model/ppo_lstm_model.py", line 129, in pi
+    return self.agent(s, hidden_state_ignored, qubit_state_dict,forced_actions)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ucas/workspace/QC_base_graph/src/model/modules.py", line 1168, in forward
+    x, qubit_history = self.gate_info_process(qubit_state_dict, x) # 之前门的信息128
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ucas/workspace/QC_base_graph/src/model/modules.py", line 1142, in gate_info_process
+    x = torch.concatenate([x, gate_info, hx_expanded, phi_info], dim=-1)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Sizes of tensors must match except in dimension 2. Expected size 3 but got size 1 for tensor number 1 in the list.
+
+Set the environment variable HYDRA_FULL_ERROR=1 for a complete stack trace.

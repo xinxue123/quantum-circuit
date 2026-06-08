@@ -1,0 +1,10 @@
+active_space,method,chem_acc,mean_ops,std_ops,quantum_evals_selection
+"(6,6) 12q [n=30]",graph,30/30,8.2,5.5,8
+"(6,6) 12q [n=30]",gradient,30/30,7.6,4.9,856
+"(6,6) 12q [n=30]",random,7/30,27.9,6.4,28
+"(6,6) 12q [n=30]",learned,21/30,17.3,12.1,17
+"(4,4) 8q [n=12]",gradient,12/12,1.8,1.4,44
+"(4,4) 8q [n=12]",policy,12/12,7.4,6.0,7
+"(4,4) 8q [n=12]",random,12/12,10.0,5.7,10
+"(8,8) 16q [n=10]",graph(coupling),10/10,33.9,14.0,0
+"(4,4) 8q QM9 benchmark [n=128]",graph(coupling),128/128,1.8,1.5,0

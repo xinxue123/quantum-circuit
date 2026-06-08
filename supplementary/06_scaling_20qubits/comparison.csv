@@ -1,0 +1,4 @@
+"molecule (10,10) 20q",selector,operators_to_chem_acc,final_err_mHa
+C2H6,coupling,118,1.59
+C2H4,coupling,89,1.48
+C2H6,learned,124,1.59

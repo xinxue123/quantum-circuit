@@ -1,0 +1,57 @@
+{
+  "molecule": "H2O",
+  "gates": [
+    {
+      "type": "DoubleExcitation",
+      "gate_type": 1,
+      "wires": [
+        -1
+      ],
+      "phi": 0.011199120432138443
+    },
+    {
+      "type": "DoubleExcitation",
+      "gate_type": 1,
+      "wires": [
+        -1,
+        0
+      ],
+      "phi": 0.0013582743704319
+    },
+    {
+      "type": "DoubleExcitation",
+      "gate_type": 1,
+      "wires": [
+        -1,
+        0,
+        0
+      ],
+      "phi": 0.0015134252607822418
+    },
+    {
+      "type": "DoubleExcitation",
+      "gate_type": 1,
+      "wires": [
+        -1,
+        0,
+        0,
+        0
+      ],
+      "phi": 0.00156392902135849
+    },
+    {
+      "type": "DoubleExcitation",
+      "gate_type": 1,
+      "wires": [
+        -1,
+        0,
+        0,
+        0,
+        0
+      ],
+      "phi": 0.0015907585620880127
+    }
+  ],
+  "n_gates": 5,
+  "final_energy": 0.0
+}

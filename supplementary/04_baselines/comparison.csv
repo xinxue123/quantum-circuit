@@ -1,0 +1,8 @@
+comparison,method,metric,value
+"N2 (4,4)",CCSD/CCSD(T) err to FCI (mHa),ccsd|ccsd(t),0.004|0.004
+"CO (4,4)",CCSD/CCSD(T) err to FCI (mHa),ccsd|ccsd(t),0.004|0.004
+"H2O (4,4)",CCSD/CCSD(T) err to FCI (mHa),ccsd|ccsd(t),0.0|-0.0
+"CH2O (4,4)",CCSD/CCSD(T) err to FCI (mHa),ccsd|ccsd(t),-0.0|-0.0
+"C2H4 (4,4)",CCSD/CCSD(T) err to FCI (mHa),ccsd|ccsd(t),0.0|0.0
+"Hchain4_str (4,4)",CCSD/CCSD(T) err to FCI (mHa),ccsd|ccsd(t),-0.298|-0.601
+"Hchain6_str (6,6)",CCSD/CCSD(T) err to FCI (mHa),ccsd|ccsd(t),-0.293|-1.602

@@ -1,0 +1,11 @@
+[train_one] seed=0 variant=hetero mols=['CH4O'] bc_epochs=40 ppo_cycles=15 device=cuda:0
+[train_one] skipping BC, reusing outputs/phase1_20260531_085133/seed0/hetero_bc.pt
+17:46:53 INFO  Loaded outputs/phase1_20260531_085133/seed0/hetero_bc.pt  missing=0  unexpected=0
+[train_one] PPO reward=final_improvement lr=0.0001 freeze_backbone=False cycles=15
+/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/site-packages/pennylane/_grad/grad.py:259: PennyLaneDeprecationWarning: argnum in qml.grad has been renamed to argnums to match jax and catalyst.
+  warnings.warn(
+17:54:30 INFO  [PPO] cycle 1/15  pg=0.0000  ent=4.4968  mean_reward=0.0000  eval_mean_reward=nan  t=434s
+17:54:30 INFO    Best validation score 0.0000 → saved outputs/retrain_ch4o_hetero/hetero_ppo.pt
+18:01:30 INFO  [PPO] cycle 2/15  pg=-0.0000  ent=4.4815  mean_reward=-0.0000  eval_mean_reward=nan  t=855s
+18:08:28 INFO  [PPO] cycle 3/15  pg=0.0000  ent=4.3941  mean_reward=0.0000  eval_mean_reward=nan  t=1273s
+18:08:29 INFO    Best validation score 0.0000 → saved outputs/retrain_ch4o_hetero/hetero_ppo.pt

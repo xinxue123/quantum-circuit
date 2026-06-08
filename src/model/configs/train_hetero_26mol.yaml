@@ -1,0 +1,46 @@
+defaults:
+  - train_hetero
+  - _self_
+
+globals:
+  cutoff: 5.0
+  lr: 5e-4
+  property: energy_U0
+  aggregation: sum
+  model_path: /home/ucas/workspace/QC_base_graph/src/model/hetero_bc_26mol.pt
+  best_model_path: /home/ucas/workspace/QC_base_graph/src/model/hetero_bc_26mol.pt
+  agent_path: /home/ucas/workspace/QC_base_graph/src/model/hetero_bc_26mol.pt
+  obs_stats_path_behav: /home/ucas/workspace/QC_base_graph/src/model/obs_rms_stats_behavioral.npz
+  obs_stats_path: /home/ucas/workspace/QC_base_graph/src/model/obs_rms_stats.npz
+  best_obs_stats_path: /home/ucas/workspace/QC_base_graph/src/model/obs_rms_stats_best.npz
+  root_path: /home/ucas/workspace/QC_base_graph/src/model
+  opti_model_path: /home/ucas/workspace/QC_base_graph/opti_model.pth
+
+data:
+  _target_: schnetpack.datasets.QM9
+  datapath: /home/ucas/workspace/QC_base_graph/src/dbs/qm9_subset.db
+  batch_size: 1
+  num_train: 10
+  num_val: 10000
+  remove_uncharacterized: true
+  pin_memory: true
+  distance_unit: Ang
+  property_units:
+    energy_U0: Ha
+    energy_U: Ha
+    enthalpy_H: Ha
+    free_energy: Ha
+    homo: Ha
+    lumo: Ha
+    gap: Ha
+    zpve: Ha
+  transforms:
+    - _target_: schnetpack.transform.SubtractCenterOfMass
+    - _target_: schnetpack.transform.MatScipyNeighborList
+      cutoff: ${globals.cutoff}
+    - _target_: schnetpack.transform.CastTo32
+
+training:
+  num_epochs: 400
+  agent_learning_rate: 3e-4
+  hetero_mode: true  # Use hetero encoder (full hetero, 3 node types) for hetero trajectories

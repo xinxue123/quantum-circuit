@@ -1,0 +1,134 @@
+[
+ {
+  "mol": "qm9_gdb_9",
+  "mode": "graph",
+  "n_ops": 6,
+  "err_mHa": 0.5207886980258536,
+  "chem": true,
+  "nfev": 28,
+  "sel_cost": 6,
+  "pool": 26,
+  "t": 1.7987594604492188
+ },
+ {
+  "mol": "qm9_gdb_10",
+  "mode": "graph",
+  "n_ops": 2,
+  "err_mHa": 1.3353419980148828,
+  "chem": true,
+  "nfev": 8,
+  "sel_cost": 2,
+  "pool": 26,
+  "t": 0.4823281764984131
+ },
+ {
+  "mol": "qm9_gdb_11",
+  "mode": "graph",
+  "n_ops": 1,
+  "err_mHa": 0.704164227443016,
+  "chem": true,
+  "nfev": 4,
+  "sel_cost": 1,
+  "pool": 26,
+  "t": 0.4973015785217285
+ },
+ {
+  "mol": "qm9_gdb_12",
+  "mode": "graph",
+  "n_ops": 3,
+  "err_mHa": 1.4608938120943549,
+  "chem": true,
+  "nfev": 13,
+  "sel_cost": 3,
+  "pool": 26,
+  "t": 0.7478718757629395
+ },
+ {
+  "mol": "qm9_gdb_13",
+  "mode": "graph",
+  "n_ops": 2,
+  "err_mHa": 1.3702544371483327,
+  "chem": true,
+  "nfev": 9,
+  "sel_cost": 2,
+  "pool": 26,
+  "t": 0.6071822643280029
+ },
+ {
+  "mol": "qm9_gdb_14",
+  "mode": "graph",
+  "n_ops": 1,
+  "err_mHa": 0.6886265243224443,
+  "chem": true,
+  "nfev": 4,
+  "sel_cost": 1,
+  "pool": 26,
+  "t": 0.31809425354003906
+ },
+ {
+  "mol": "qm9_gdb_15",
+  "mode": "graph",
+  "n_ops": 1,
+  "err_mHa": 1.188716065570361,
+  "chem": true,
+  "nfev": 4,
+  "sel_cost": 1,
+  "pool": 26,
+  "t": 0.2684476375579834
+ },
+ {
+  "mol": "qm9_gdb_16",
+  "mode": "graph",
+  "n_ops": 1,
+  "err_mHa": 0.9100859506503411,
+  "chem": true,
+  "nfev": 4,
+  "sel_cost": 1,
+  "pool": 26,
+  "t": 0.5244379043579102
+ },
+ {
+  "mol": "qm9_gdb_17",
+  "mode": "graph",
+  "n_ops": 1,
+  "err_mHa": 0.627300356569549,
+  "chem": true,
+  "nfev": 4,
+  "sel_cost": 1,
+  "pool": 26,
+  "t": 0.2836475372314453
+ },
+ {
+  "mol": "qm9_gdb_18",
+  "mode": "graph",
+  "n_ops": 1,
+  "err_mHa": 0.5937221704925832,
+  "chem": true,
+  "nfev": 4,
+  "sel_cost": 1,
+  "pool": 26,
+  "t": 0.4636085033416748
+ },
+ {
+  "mol": "qm9_gdb_19",
+  "mode": "graph",
+  "n_ops": 1,
+  "err_mHa": 0.9784673746651151,
+  "chem": true,
+  "nfev": 4,
+  "sel_cost": 1,
+  "pool": 26,
+  "t": 0.2887239456176758
+ },
+ {
+  "mol": "qm9_gdb_20",
+  "mode": "graph",
+  "n_ops": 1,
+  "err_mHa": 0.27067112685585926,
+  "chem": true,
+  "nfev": 4,
+  "sel_cost": 1,
+  "pool": 26,
+  "t": 0.27538561820983887
+ }
+]

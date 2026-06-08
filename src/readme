@@ -1,0 +1,1 @@
+修改了Agent 部分 last_action_embedding，增加了选择了比特的信息，显式的传到后边

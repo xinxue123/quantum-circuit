@@ -1,0 +1,5 @@
+{"mol": "qm9_gdb_9_88", "mode": "dynamic", "n_ops": 58, "err_mHa": 1.546, "chem": true, "t": 406.7}
+{"mol": "qm9_gdb_9_88", "mode": "static", "n_ops": 58, "err_mHa": 1.546, "chem": true, "t": 408.1}
+{"mol": "qm9_gdb_10_88", "mode": "dynamic", "n_ops": 56, "err_mHa": 1.594, "chem": true, "t": 415.6}
+{"mol": "qm9_gdb_10_88", "mode": "static", "n_ops": 56, "err_mHa": 1.594, "chem": true, "t": 413.0}
+{"mol": "qm9_gdb_11_88", "mode": "dynamic", "n_ops": 32, "err_mHa": 1.579, "chem": true, "t": 235.7}

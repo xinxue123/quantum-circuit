@@ -1,0 +1,34 @@
+extrap start 2026年 05月 31日 星期日 13:38:51 CST
+launched seed0 d15 gpu=0 pid=200249
+launched seed0 d30 gpu=2 pid=200250
+launched seed1 d15 gpu=0 pid=200251
+launched seed1 d30 gpu=2 pid=200252
+launched seed2 d15 gpu=0 pid=200253
+launched seed2 d30 gpu=2 pid=200254
+waiting for 6 jobs...
+=== EXTRAP DONE 2026年 05月 31日 星期日 14:01:58 CST ===
+=== ABLATION POST-opt (chem-acc metric; optimizer rescues small mols) ===
+  PPO mean err: hetero=5.704  homo=4.601 mHa
+  chem-acc rate PPO: hetero=0.67  homo=0.67
+=== ABLATION PRE-opt (structural policy quality; DISCRIMINATING) ===
+  PPO mean pre-err: hetero=66.72  homo=218.50 mHa
+  BC  mean pre-err: hetero=53.99  homo=59.49 mHa
+=== Per-molecule PRE-opt (PPO) hetero vs homo ===
+  C2H2   pre: hetero=   43.22±  6.43  homo=  101.78± 60.43  -> HET
+  CH4    pre: hetero=   14.28±  5.35  homo=   65.60± 53.34  -> HET
+  H2O    pre: hetero=  151.01±130.61  homo=  356.97±297.72  -> HET
+  HF     pre: hetero=  104.00± 89.56  homo=  382.75±324.53  -> HET
+  LiH    pre: hetero=   43.47± 31.63  homo=  112.82± 87.52  -> HET
+  NH3    pre: hetero=   44.31± 48.49  homo=  291.11±241.23  -> HET
+  hetero wins 6/6 on PRE-opt structural error
+=== EXTRAPOLATION (PPO err mHa) ===
+  C2H4   hetero=    9.08  homo=    8.80
+  C2H6   hetero=   12.30  homo=   12.33
+  CH2O   hetero=    4.61  homo=    5.06
+  CH4O   hetero=   14.64  homo=   11.82
+  CO     hetero=   15.14  homo=    8.23
+  CO2    hetero=   16.05  homo=   12.37
+  N2     hetero=   12.46  homo=   12.56
+
+Wrote analysis to outputs/phase1_20260531_085133/analysis
+EXTRAP_ALL COMPLETE

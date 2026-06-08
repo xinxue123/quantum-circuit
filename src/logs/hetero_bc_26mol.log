@@ -1,0 +1,97 @@
+--- Loading Expert Trajectories from JSON files ---
+Successfully loaded trajectory for HCOOH from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/HCOOH_adapt.json
+Successfully loaded trajectory for H2 from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/H2_adapt.json
+Successfully loaded trajectory for C2H2_6e from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/C2H2_6e_adapt.json
+Successfully loaded trajectory for CH2O from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/CH2O_adapt.json
+Successfully loaded trajectory for PH3 from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/PH3_adapt.json
+Successfully loaded trajectory for C2H2 from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/C2H2_adapt.json
+Successfully loaded trajectory for O3 from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/O3_adapt.json
+Successfully loaded trajectory for N2 from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/N2_adapt.json
+Successfully loaded trajectory for H2O from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/H2O_adapt.json
+Successfully loaded trajectory for C2H4 from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/C2H4_adapt.json
+Successfully loaded trajectory for CH3F from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/CH3F_adapt.json
+Successfully loaded trajectory for CH3Cl from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/CH3Cl_adapt.json
+Successfully loaded trajectory for CO from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/CO_adapt.json
+Successfully loaded trajectory for H2CO from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/H2CO_adapt.json
+Successfully loaded trajectory for CO2 from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/CO2_adapt.json
+Successfully loaded trajectory for H2S from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/H2S_adapt.json
+Successfully loaded trajectory for HCl from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/HCl_adapt.json
+Successfully loaded trajectory for HF from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/HF_adapt.json
+Successfully loaded trajectory for CH4 from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/CH4_adapt.json
+Successfully loaded trajectory for H2O_10e from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/H2O_10e_adapt.json
+Successfully loaded trajectory for CH4_10e from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/CH4_10e_adapt.json
+Successfully loaded trajectory for NH3 from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/NH3_adapt.json
+Successfully loaded trajectory for HF_10e from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/HF_10e_adapt.json
+Successfully loaded trajectory for LiH from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/LiH_adapt.json
+Successfully loaded trajectory for CH4O from /home/ucas/workspace/QC_base_graph/src/data/trajectories_adapt/CH4O_adapt.json
+Using device: cuda
+--- Generating Expert Dataset ---
+Loaded 10 molecules from /home/ucas/workspace/QC_base_graph/src/dbs/qm9_subset.db
+Using device: cuda
+  Step 3 failed for CH4: list index out of range - skipping remaining steps
+  Step 3 failed for CH4: list index out of range - skipping remaining steps
+  Skipping H3N: no trajectory found
+  Step 0 failed for C2H2: Cannot run circuit(s) on lightning.qubit as they contain wires not found on the device: {np.int64(10), np.int64(11)} - skipping remaining steps
+  Step 0 failed for C2H2: Cannot run circuit(s) on lightning.qubit as they contain wires not found on the device: {np.int64(10), np.int64(11)} - skipping remaining steps
+  Skipping CHN: no trajectory found
+  Step 1 failed for CH2O: Cannot run circuit(s) on lightning.qubit as they contain wires not found on the device: {np.int64(10), np.int64(11)} - skipping remaining steps
+  Step 1 failed for CH2O: Cannot run circuit(s) on lightning.qubit as they contain wires not found on the device: {np.int64(10), np.int64(11)} - skipping remaining steps
+  Skipping C2H3N: no trajectory found
+  Skipping CH3NO: no trajectory found
+--- Dataset Generated. Total samples: 6 ---
+Observation normalization stats saved to: /home/ucas/workspace/QC_base_graph/src/model/obs_rms_stats_behavioral.npz
+[DEBUG main] hetero_mode=True, hetero_mode type=<class 'bool'>
+
+--- Starting BC with LR Scheduler & Grad Accumulation (eff. batch size ~5) ---
+Epoch 1/400:   0%|          | 0/6 [00:00<?, ?it/s][DEBUG wiresx] batch_qubitx_lst[0] type=<class 'torch.Tensor'>, shape=torch.Size([1, 3, 1])
+DBG hetero_block ENTRY: x_B=1, gate_type=torch.Size([1, 3]), wires_B=3, seq=3, hetero_mode=True
+DBG hetero_block: hetero=True gate_type=torch.Size([1, 3]) wires=torch.Size([1, 3, 1])
+DBG DoubleExcite START: gate_info=torch.Size([1, 3, 256]), phi_info=torch.Size([1, 3, 256]), hx_expanded=torch.Size([1, 3, 256]), x=torch.Size([3, 1, 256])
+DBG DoubleExcite PRE-expand: phi_info.shape=torch.Size([1, 3, 256]), phi_info[:,:,0]=tensor([0.2676, 0.2540, 0.2542], device='cuda:0', grad_fn=<SelectBackward0>)
+DBG DoubleExcite POST-expand: phi_info.shape=torch.Size([1, 1, 256])
+DBG DoubleExcite END: gate_info=torch.Size([1, 1, 256]), phi_info=torch.Size([1, 1, 256]), hx_expanded=torch.Size([1, 1, 256])
+DBG after hetero_block: last_idx=torch.Size([3, 1])
+[DEBUG concat] x=torch.Size([3, 3, 256]), gate_info=torch.Size([3, 3, 256]), hx_expanded=torch.Size([3, 3, 256]), phi_info=torch.Size([3, 3, 256]), target_B=3
+[DEBUG concat2] hetero=True, gate_type.shape=torch.Size([1, 3]), wires.shape=torch.Size([1, 3, 1]), phi.shape=torch.Size([1, 3, 2]), x.shape=torch.Size([3, 3, 256])
+[DEBUG concat3] x_B=3, g_B=3, hx_B=3, phi_B=3
+[DEBUG concat4] BEFORE concatenate: gate_info_B=3, x_B=3, hx_B=3, phi_B=3
+[DEBUG concat5] phi_info full shape: torch.Size([3, 3, 256]), phi_info_B0_sample=0.26764675974845886, phi_info_B1_sample=0.26764675974845886
+[DEBUG graph] hetero=True, graph_embed.shape=torch.Size([1, 3, 256]), graph_embed_batch=3, actual_B=3, GNN_hetero=True
+[DEBUG before_expand] hetero=True, graph_embed_batch=3, actual_B=3, x.shape[1]=3
+[DEBUG reshape] graph_embed_proj.shape=torch.Size([1, 3, 256]), seq_len=3, graph_embed_batch=3, total_elems=768
+[DEBUG] hetero=True actual_B=3 hidden_state_now_type=NoneType hidden[0].shape=torch.Size([1, 3, 256]) graph_B=3
+[DEBUG edge] edge_feature.ndim=3, edge_feature.shape=torch.Size([3, 20, 256]), hetero=True, seq_len=3, edge_feature.numel=15360
+[DEBUG edge_after] edge_feature_rs.shape=torch.Size([3, 20, 1, 256])
+Epoch 1/400:   0%|          | 0/6 [00:00<?, ?it/s]
+Error executing job with overrides: []
+Traceback (most recent call last):
+  File "/home/ucas/workspace/QC_base_graph/src/model/behavioral_cloning_for_graph.py", line 1603, in main
+    loss_history = train_behavioral_cloning(agent, dataloader, optimizer, num_epochs=_train_cfg.num_epochs, device=DEVICE)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ucas/workspace/QC_base_graph/src/model/behavioral_cloning_for_graph.py", line 1124, in train_behavioral_cloning
+    gate_out, qubit_logits_list, predictions, _, _ = agent.pi(
+                                                     ^^^^^^^^^
+  File "/home/ucas/workspace/QC_base_graph/src/model/ppo_lstm_model.py", line 129, in pi
+    return self.agent(s, hidden_state_ignored, qubit_state_dict,forced_actions)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ucas/workspace/QC_base_graph/src/model/modules.py", line 1518, in forward
+    tau_TB = self.card_temp(E_TB, graph_info)                # [T,B], 用你学到的 τ(E,g)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1739, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1750, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ucas/workspace/QC_base_graph/src/model/modules.py", line 1020, in forward
+    tau = (tau_base + tau_graph).clamp_min(1e-3)
+           ~~~~~~~~~^~~~~~~~~~~
+RuntimeError: The size of tensor a (20) must match the size of tensor b (3) at non-singleton dimension 1
+
+Set the environment variable HYDRA_FULL_ERROR=1 for a complete stack trace.

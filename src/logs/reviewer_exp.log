@@ -1,0 +1,12 @@
+REVIEWER-EXP start 2026年 06月 01日 星期一 09:55:18 CST
+>> C: 128 QM9 (4,4) chem-acc @26
+>> A: 40 QM9 (6,6) chem-acc @40  2026年 06月 01日 星期一 10:00:01 CST
+>> B: policy vs random @budget12  2026年 06月 01日 星期一 10:02:36 CST
+REVIEWER-EXP DONE 2026年 06月 01日 星期一 10:04:52 CST
+=== SUMMARY ===
+(4,4) 128 QM9 hetero chem-acc: (128, 128)
+(6,6) 40 QM9 hetero chem-acc: (4, 41)
+(6,6) 40 QM9 homo   chem-acc: (6, 41)
+policy @12 chem-acc: (44, 60)
+random @12 chem-acc: (31, 60)
+ALL_SUMMARY_DONE

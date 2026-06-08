@@ -1,0 +1,11 @@
+eval_all start 2026年 05月 31日 星期日 11:47:59 CST
+launched seed0 fci_ppo_ablation gpu=0 pid=4131553
+launched seed0 fci_bc_ablation gpu=2 pid=4131554
+launched seed0 fci_extrapolation gpu=0 pid=4131555
+launched seed1 fci_ppo_ablation gpu=2 pid=4131556
+launched seed1 fci_bc_ablation gpu=0 pid=4131557
+launched seed1 fci_extrapolation gpu=2 pid=4131558
+launched seed2 fci_ppo_ablation gpu=0 pid=4131559
+launched seed2 fci_bc_ablation gpu=2 pid=4131560
+launched seed2 fci_extrapolation gpu=0 pid=4131561
+waiting for 9 eval jobs...

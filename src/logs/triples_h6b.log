@@ -1,0 +1,4 @@
+Hchain6_str: nq=12 FCI=-3.08540 | #S+D=117 #triples=400
+S+D (UCCSD) ceiling: err=5.275 mHa  chem=False  (2s)
+/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/site-packages/autoray/autoray.py:1138: ComplexWarning: Casting complex values to real discards the imaginary part
+  return x.astype(dtype, **kwargs)

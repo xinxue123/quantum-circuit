@@ -1,0 +1,54 @@
+======================================================================
+PPO Fine-tuning for VQE Quantum Circuit Discovery
+======================================================================
+  Checkpoint : homo_bc.pt
+  Cycles     : 50
+  Episodes/mol/cycle: 5
+  Device     : cuda:0
+  Molecules  : ['H2O']
+
+Loading BC checkpoint...
+Detected hetero_mode=True from checkpoint
+
+Starting PPO fine-tuning for 50 cycles...
+======================================================================
+/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/site-packages/pennylane/_grad/grad.py:259: PennyLaneDeprecationWarning: argnum in qml.grad has been renamed to argnums to match jax and catalyst.
+  warnings.warn(
+
+--- Cycle 5/50 | loss=4.3178 ---
+  H2O  : E=  -73.1500  HF=  -73.2177  dE=   67.67 mEh  best=-73.1500
+
+--- Cycle 10/50 | loss=3.7865 ---
+  H2O  : E=  -73.1500  HF=  -73.2177  dE=   67.67 mEh  best=-73.1500
+
+--- Cycle 15/50 | loss=3.7984 ---
+  H2O  : E=  -73.1500  HF=  -73.2177  dE=   67.67 mEh  best=-73.1500
+
+--- Cycle 20/50 | loss=3.7317 ---
+  H2O  : E=  -73.1500  HF=  -73.2177  dE=   67.67 mEh  best=-73.1500
+
+--- Cycle 25/50 | loss=4.0884 ---
+  H2O  : E=  -73.1500  HF=  -73.2177  dE=   67.67 mEh  best=-73.1500
+
+--- Cycle 30/50 | loss=3.7239 ---
+  H2O  : E=  -73.1500  HF=  -73.2177  dE=   67.67 mEh  best=-73.1500
+
+--- Cycle 35/50 | loss=4.0715 ---
+  H2O  : E=  -73.1500  HF=  -73.2177  dE=   67.67 mEh  best=-73.1500
+
+--- Cycle 40/50 | loss=3.7606 ---
+  H2O  : E=  -73.1500  HF=  -73.2177  dE=   67.67 mEh  best=-73.1500
+
+--- Cycle 45/50 | loss=3.8074 ---
+  H2O  : E=  -73.1500  HF=  -73.2177  dE=   67.67 mEh  best=-73.1500
+
+--- Cycle 50/50 | loss=3.9882 ---
+  H2O  : E=  -73.1500  HF=  -73.2177  dE=   67.67 mEh  best=-73.1500
+
+======================================================================
+FINAL RESULTS
+======================================================================
+  H2O  : E=  -73.1500  HF=  -73.2177  dE=   67.67 mEh
+
+Results saved to ppo_finetune_results.json
+PPO checkpoint saved to homo_bc_ppo_ft.pt

@@ -1,0 +1,2558 @@
+[
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          0,
+          1,
+          6,
+          7
+        ],
+        1.0,
+        -0.0
+      ]
+    ],
+    "delta_E": 0.0,
+    "energy": -73.24856410861703,
+    "final_error_mha": 0.027226108145,
+    "initial_error_mha": 1.057057752163,
+    "mol": "H2O_10e",
+    "phi": 0.027301639772852795,
+    "reference_energy": -73.2496211663692,
+    "step": 0,
+    "trajectory_id": 3,
+    "trajectory_local_step": 0,
+    "trajectory_rank": 0,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          0,
+          1,
+          4,
+          5
+        ],
+        1.0,
+        -0.0009689507201073866
+      ]
+    ],
+    "delta_E": 0.0009689507201073866,
+    "energy": -73.24953305932779,
+    "final_error_mha": 0.027226108145,
+    "initial_error_mha": 1.057057752163,
+    "mol": "H2O_10e",
+    "phi": 1.9903195308199106,
+    "reference_energy": -73.2496211663692,
+    "step": 1,
+    "trajectory_id": 3,
+    "trajectory_local_step": 1,
+    "trajectory_rank": 0,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      4,
+      5
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          0,
+          2,
+          4,
+          6
+        ],
+        1.0,
+        -0.0003005608120361103
+      ]
+    ],
+    "delta_E": 0.0003005608120361103,
+    "energy": -73.24953305932483,
+    "final_error_mha": 0.027226108145,
+    "initial_error_mha": 1.057057752163,
+    "mol": "H2O_10e",
+    "phi": 0.029166683738310967,
+    "reference_energy": -73.2496211663692,
+    "step": 2,
+    "trajectory_id": 3,
+    "trajectory_local_step": 2,
+    "trajectory_rank": 0,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      2,
+      4,
+      6
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          0,
+          1,
+          3,
+          6
+        ],
+        1.0,
+        -0.0003007729166029094
+      ]
+    ],
+    "delta_E": 0.0003007729166029094,
+    "energy": -73.24953327142941,
+    "final_error_mha": 0.027226108145,
+    "initial_error_mha": 1.057057752163,
+    "mol": "H2O_10e",
+    "phi": 0.06640896380508368,
+    "reference_energy": -73.2496211663692,
+    "step": 3,
+    "trajectory_id": 3,
+    "trajectory_local_step": 3,
+    "trajectory_rank": 0,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      3,
+      6
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          1,
+          2,
+          4,
+          7
+        ],
+        1.0,
+        -0.0003008553591996588
+      ]
+    ],
+    "delta_E": 0.0003008553591996588,
+    "energy": -73.24953327142936,
+    "final_error_mha": 0.027226108145,
+    "initial_error_mha": 1.057057752163,
+    "mol": "H2O_10e",
+    "phi": 0.07303474674232369,
+    "reference_energy": -73.2496211663692,
+    "step": 4,
+    "trajectory_id": 3,
+    "trajectory_local_step": 4,
+    "trajectory_rank": 0,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      2,
+      4,
+      7
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          1,
+          2,
+          5,
+          6
+        ],
+        1.0,
+        -0.0003008553591996588
+      ]
+    ],
+    "delta_E": 0.0003008553591996588,
+    "energy": -73.24953327142936,
+    "final_error_mha": 0.027226108145,
+    "initial_error_mha": 1.057057752163,
+    "mol": "H2O_10e",
+    "phi": 0.1966624170163334,
+    "reference_energy": -73.2496211663692,
+    "step": 5,
+    "trajectory_id": 3,
+    "trajectory_local_step": 5,
+    "trajectory_rank": 0,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      2,
+      5,
+      6
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        1.0,
+        -0.00030085535921386963
+      ]
+    ],
+    "delta_E": 0.00030085535921386963,
+    "energy": -73.24953327142937,
+    "final_error_mha": 0.027226108145,
+    "initial_error_mha": 1.057057752163,
+    "mol": "H2O_10e",
+    "phi": 0.018818316223072784,
+    "reference_energy": -73.2496211663692,
+    "step": 6,
+    "trajectory_id": 3,
+    "trajectory_local_step": 6,
+    "trajectory_rank": 0,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          1,
+          2,
+          3,
+          6
+        ],
+        1.0,
+        -0.0003008553591996588
+      ]
+    ],
+    "delta_E": 0.0003008553591996588,
+    "energy": -73.24953327142934,
+    "final_error_mha": 0.027226108145,
+    "initial_error_mha": 1.057057752163,
+    "mol": "H2O_10e",
+    "phi": 1.4578406174275825e-07,
+    "reference_energy": -73.2496211663692,
+    "step": 7,
+    "trajectory_id": 3,
+    "trajectory_local_step": 7,
+    "trajectory_rank": 0,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      2,
+      3,
+      6
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          0,
+          4
+        ],
+        1.0,
+        -0.0003008553574090911
+      ]
+    ],
+    "delta_E": 0.0003008553574090911,
+    "energy": -73.24953327142757,
+    "final_error_mha": 0.027226108145,
+    "initial_error_mha": 1.057057752163,
+    "mol": "H2O_10e",
+    "phi": -2.7064182806561095e-05,
+    "reference_energy": -73.2496211663692,
+    "step": 8,
+    "trajectory_id": 3,
+    "trajectory_local_step": 8,
+    "trajectory_rank": 0,
+    "type": "SingleExcitation",
+    "wires": [
+      0,
+      4
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          0,
+          1,
+          4,
+          7
+        ],
+        1.0,
+        -0.0003008553587164897
+      ]
+    ],
+    "delta_E": 0.0003008553587164897,
+    "energy": -73.2495332714287,
+    "final_error_mha": 0.027226108145,
+    "initial_error_mha": 1.057057752163,
+    "mol": "H2O_10e",
+    "phi": -1.4396645285279235e-05,
+    "reference_energy": -73.2496211663692,
+    "step": 9,
+    "trajectory_id": 3,
+    "trajectory_local_step": 9,
+    "trajectory_rank": 0,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      4,
+      7
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          1,
+          3
+        ],
+        1.0,
+        -0.0003008553590433394
+      ]
+    ],
+    "delta_E": 0.0003008553590433394,
+    "energy": -73.24953327142903,
+    "final_error_mha": 0.027226108145,
+    "initial_error_mha": 1.057057752163,
+    "mol": "H2O_10e",
+    "phi": 5.002121947776292e-06,
+    "reference_energy": -73.2496211663692,
+    "step": 10,
+    "trajectory_id": 3,
+    "trajectory_local_step": 10,
+    "trajectory_rank": 0,
+    "type": "SingleExcitation",
+    "wires": [
+      1,
+      3
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          0,
+          1,
+          3,
+          4
+        ],
+        1.0,
+        -0.0003008553589154417
+      ]
+    ],
+    "delta_E": 0.0003008553589154417,
+    "energy": -73.2495332714289,
+    "final_error_mha": 0.027226108145,
+    "initial_error_mha": 1.057057752163,
+    "mol": "H2O_10e",
+    "phi": -5.238397119762708e-06,
+    "reference_energy": -73.2496211663692,
+    "step": 11,
+    "trajectory_id": 3,
+    "trajectory_local_step": 11,
+    "trajectory_rank": 0,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      3,
+      4
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          0,
+          1,
+          5,
+          6
+        ],
+        1.0,
+        -0.0003008553586028029
+      ]
+    ],
+    "delta_E": 0.0003008553586028029,
+    "energy": -73.24953327142858,
+    "final_error_mha": 0.027226108145,
+    "initial_error_mha": 1.057057752163,
+    "mol": "H2O_10e",
+    "phi": -1.7111902993461583e-05,
+    "reference_energy": -73.2496211663692,
+    "step": 12,
+    "trajectory_id": 3,
+    "trajectory_local_step": 12,
+    "trajectory_rank": 0,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      5,
+      6
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          1,
+          5
+        ],
+        1.0,
+        -0.0003008553628376376
+      ]
+    ],
+    "delta_E": 0.0003008553628376376,
+    "energy": -73.24953327143281,
+    "final_error_mha": 0.027226108145,
+    "initial_error_mha": 1.057057752163,
+    "mol": "H2O_10e",
+    "phi": 2.1676487988851666e-05,
+    "reference_energy": -73.2496211663692,
+    "step": 13,
+    "trajectory_id": 3,
+    "trajectory_local_step": 13,
+    "trajectory_rank": 0,
+    "type": "SingleExcitation",
+    "wires": [
+      1,
+      5
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          2,
+          4
+        ],
+        1.0,
+        -0.00030085535782120587
+      ]
+    ],
+    "delta_E": 0.00030085535782120587,
+    "energy": -73.24953327142744,
+    "final_error_mha": 0.027226108145,
+    "initial_error_mha": 1.057057752163,
+    "mol": "H2O_10e",
+    "phi": -2.5610949811041385e-05,
+    "reference_energy": -73.2496211663692,
+    "step": 14,
+    "trajectory_id": 3,
+    "trajectory_local_step": 14,
+    "trajectory_rank": 0,
+    "type": "SingleExcitation",
+    "wires": [
+      2,
+      4
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          1,
+          2,
+          4,
+          5
+        ],
+        1.0,
+        -0.0003615241915184697
+      ]
+    ],
+    "delta_E": 0.0003615241915184697,
+    "energy": -73.24959394026105,
+    "final_error_mha": 0.027226108145,
+    "initial_error_mha": 1.057057752163,
+    "mol": "H2O_10e",
+    "phi": -2.5656005223379394,
+    "reference_energy": -73.2496211663692,
+    "step": 15,
+    "trajectory_id": 3,
+    "trajectory_local_step": 15,
+    "trajectory_rank": 0,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      2,
+      4,
+      5
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          0,
+          1,
+          6,
+          7
+        ],
+        1.0,
+        -0.0
+      ]
+    ],
+    "delta_E": 0.0,
+    "energy": -73.2485641086095,
+    "final_error_mha": 0.087669689492,
+    "initial_error_mha": 1.057057759695,
+    "mol": "H2O_10e",
+    "phi": 0.02730451291276688,
+    "reference_energy": -73.2496211663692,
+    "step": 0,
+    "trajectory_id": 5,
+    "trajectory_local_step": 0,
+    "trajectory_rank": 1,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          0,
+          1,
+          4,
+          5
+        ],
+        1.0,
+        -0.0009689507112966567
+      ]
+    ],
+    "delta_E": 0.0009689507112966567,
+    "energy": -73.24953305932813,
+    "final_error_mha": 0.087669689492,
+    "initial_error_mha": 1.057057759695,
+    "mol": "H2O_10e",
+    "phi": 1.990314876747244,
+    "reference_energy": -73.2496211663692,
+    "step": 1,
+    "trajectory_id": 5,
+    "trajectory_local_step": 1,
+    "trajectory_rank": 1,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      4,
+      5
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          0,
+          2,
+          4,
+          6
+        ],
+        1.0,
+        -0.0003004813782609972
+      ]
+    ],
+    "delta_E": 0.0003004813782609972,
+    "energy": -73.2495330593249,
+    "final_error_mha": 0.087669689492,
+    "initial_error_mha": 1.057057759695,
+    "mol": "H2O_10e",
+    "phi": 0.015369207676935337,
+    "reference_energy": -73.2496211663692,
+    "step": 2,
+    "trajectory_id": 5,
+    "trajectory_local_step": 2,
+    "trajectory_rank": 1,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      2,
+      4,
+      6
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          0,
+          1,
+          3,
+          6
+        ],
+        1.0,
+        -0.00030069348186145817
+      ]
+    ],
+    "delta_E": 0.00030069348186145817,
+    "energy": -73.2495332714285,
+    "final_error_mha": 0.087669689492,
+    "initial_error_mha": 1.057057759695,
+    "mol": "H2O_10e",
+    "phi": 0.06637476425394896,
+    "reference_energy": -73.2496211663692,
+    "step": 3,
+    "trajectory_id": 5,
+    "trajectory_local_step": 3,
+    "trajectory_rank": 1,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      3,
+      6
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        1.0,
+        -0.00030077575532061473
+      ]
+    ],
+    "delta_E": 0.00030077575532061473,
+    "energy": -73.2495332714294,
+    "final_error_mha": 0.087669689492,
+    "initial_error_mha": 1.057057759695,
+    "mol": "H2O_10e",
+    "phi": 0.05237381067642566,
+    "reference_energy": -73.2496211663692,
+    "step": 4,
+    "trajectory_id": 5,
+    "trajectory_local_step": 4,
+    "trajectory_rank": 1,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          1,
+          2,
+          4,
+          7
+        ],
+        1.0,
+        -0.00030077575532061473
+      ]
+    ],
+    "delta_E": 0.00030077575532061473,
+    "energy": -73.2495332714294,
+    "final_error_mha": 0.087669689492,
+    "initial_error_mha": 1.057057759695,
+    "mol": "H2O_10e",
+    "phi": -0.0926329118907857,
+    "reference_energy": -73.2496211663692,
+    "step": 5,
+    "trajectory_id": 5,
+    "trajectory_local_step": 5,
+    "trajectory_rank": 1,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      2,
+      4,
+      7
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          1,
+          2,
+          5,
+          6
+        ],
+        1.0,
+        -0.000300775755292193
+      ]
+    ],
+    "delta_E": 0.000300775755292193,
+    "energy": -73.24953327142937,
+    "final_error_mha": 0.087669689492,
+    "initial_error_mha": 1.057057759695,
+    "mol": "H2O_10e",
+    "phi": -0.05104608748442871,
+    "reference_energy": -73.2496211663692,
+    "step": 6,
+    "trajectory_id": 5,
+    "trajectory_local_step": 6,
+    "trajectory_rank": 1,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      2,
+      5,
+      6
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          1,
+          2,
+          3,
+          6
+        ],
+        1.0,
+        -0.00030077575532061473
+      ]
+    ],
+    "delta_E": 0.00030077575532061473,
+    "energy": -73.2495332714294,
+    "final_error_mha": 0.087669689492,
+    "initial_error_mha": 1.057057759695,
+    "mol": "H2O_10e",
+    "phi": 9.607563815387278e-08,
+    "reference_energy": -73.2496211663692,
+    "step": 7,
+    "trajectory_id": 5,
+    "trajectory_local_step": 7,
+    "trajectory_rank": 1,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      2,
+      3,
+      6
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          0,
+          1,
+          3,
+          4
+        ],
+        1.0,
+        -0.0003007757550790302
+      ]
+    ],
+    "delta_E": 0.0003007757550790302,
+    "energy": -73.24953327142914,
+    "final_error_mha": 0.087669689492,
+    "initial_error_mha": 1.057057759695,
+    "mol": "H2O_10e",
+    "phi": -8.985263916360985e-07,
+    "reference_energy": -73.2496211663692,
+    "step": 8,
+    "trajectory_id": 5,
+    "trajectory_local_step": 8,
+    "trajectory_rank": 1,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      3,
+      4
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          2,
+          6
+        ],
+        1.0,
+        -0.00030098712487358625
+      ]
+    ],
+    "delta_E": 0.00030098712487358625,
+    "energy": -73.24953348279894,
+    "final_error_mha": 0.087669689492,
+    "initial_error_mha": 1.057057759695,
+    "mol": "H2O_10e",
+    "phi": -0.000883738384204441,
+    "reference_energy": -73.2496211663692,
+    "step": 9,
+    "trajectory_id": 5,
+    "trajectory_local_step": 9,
+    "trajectory_rank": 1,
+    "type": "SingleExcitation",
+    "wires": [
+      2,
+      6
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          0,
+          1,
+          5,
+          6
+        ],
+        1.0,
+        -0.0003009626615835259
+      ]
+    ],
+    "delta_E": 0.0003009626615835259,
+    "energy": -73.24953348279975,
+    "final_error_mha": 0.087669689492,
+    "initial_error_mha": 1.057057759695,
+    "mol": "H2O_10e",
+    "phi": 1.541676739709692e-05,
+    "reference_energy": -73.2496211663692,
+    "step": 10,
+    "trajectory_id": 5,
+    "trajectory_local_step": 10,
+    "trajectory_rank": 1,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      5,
+      6
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          0,
+          1,
+          4,
+          7
+        ],
+        1.0,
+        -0.00030096266182511044
+      ]
+    ],
+    "delta_E": 0.00030096266182511044,
+    "energy": -73.24953348279996,
+    "final_error_mha": 0.087669689492,
+    "initial_error_mha": 1.057057759695,
+    "mol": "H2O_10e",
+    "phi": -1.8465599079214933e-05,
+    "reference_energy": -73.2496211663692,
+    "step": 11,
+    "trajectory_id": 5,
+    "trajectory_local_step": 11,
+    "trajectory_rank": 1,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      4,
+      7
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          1,
+          3
+        ],
+        1.0,
+        -0.0003009626609298266
+      ]
+    ],
+    "delta_E": 0.0003009626609298266,
+    "energy": -73.24953348279907,
+    "final_error_mha": 0.087669689492,
+    "initial_error_mha": 1.057057759695,
+    "mol": "H2O_10e",
+    "phi": -5.35067341681254e-07,
+    "reference_energy": -73.2496211663692,
+    "step": 12,
+    "trajectory_id": 5,
+    "trajectory_local_step": 12,
+    "trajectory_rank": 1,
+    "type": "SingleExcitation",
+    "wires": [
+      1,
+      3
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          2,
+          4
+        ],
+        1.0,
+        -0.00030096266382884096
+      ]
+    ],
+    "delta_E": 0.00030096266382884096,
+    "energy": -73.24953348280194,
+    "final_error_mha": 0.087669689492,
+    "initial_error_mha": 1.057057759695,
+    "mol": "H2O_10e",
+    "phi": -1.4017765094404445e-05,
+    "reference_energy": -73.2496211663692,
+    "step": 13,
+    "trajectory_id": 5,
+    "trajectory_local_step": 13,
+    "trajectory_rank": 1,
+    "type": "SingleExcitation",
+    "wires": [
+      2,
+      4
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          0,
+          4
+        ],
+        1.0,
+        -0.0003009626640988472
+      ]
+    ],
+    "delta_E": 0.0003009626640988472,
+    "energy": -73.24953348280219,
+    "final_error_mha": 0.087669689492,
+    "initial_error_mha": 1.057057759695,
+    "mol": "H2O_10e",
+    "phi": 6.804648967842533e-06,
+    "reference_energy": -73.2496211663692,
+    "step": 14,
+    "trajectory_id": 5,
+    "trajectory_local_step": 14,
+    "trajectory_rank": 1,
+    "type": "SingleExcitation",
+    "wires": [
+      0,
+      4
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          1,
+          2,
+          4,
+          5
+        ],
+        1.0,
+        -0.00030097654160954335
+      ]
+    ],
+    "delta_E": 0.00030097654160954335,
+    "energy": -73.2495334966797,
+    "final_error_mha": 0.087669689492,
+    "initial_error_mha": 1.057057759695,
+    "mol": "H2O_10e",
+    "phi": 0.016960829501620027,
+    "reference_energy": -73.2496211663692,
+    "step": 15,
+    "trajectory_id": 5,
+    "trajectory_local_step": 15,
+    "trajectory_rank": 1,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      2,
+      4,
+      5
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          0,
+          1,
+          6,
+          7
+        ],
+        1.0,
+        -0.0
+      ]
+    ],
+    "delta_E": 0.0,
+    "energy": -73.24856410861466,
+    "final_error_mha": 0.087683566278,
+    "initial_error_mha": 1.057057754537,
+    "mol": "H2O_10e",
+    "phi": 0.02730307465873068,
+    "reference_energy": -73.2496211663692,
+    "step": 0,
+    "trajectory_id": 1,
+    "trajectory_local_step": 0,
+    "trajectory_rank": 2,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          0,
+          1,
+          4,
+          5
+        ],
+        1.0,
+        -0.0009689507142809362
+      ]
+    ],
+    "delta_E": 0.0009689507142809362,
+    "energy": -73.24953305932807,
+    "final_error_mha": 0.087683566278,
+    "initial_error_mha": 1.057057754537,
+    "mol": "H2O_10e",
+    "phi": 1.990315144452104,
+    "reference_energy": -73.2496211663692,
+    "step": 1,
+    "trajectory_id": 1,
+    "trajectory_local_step": 1,
+    "trajectory_rank": 2,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      4,
+      5
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          0,
+          1,
+          3,
+          6
+        ],
+        1.0,
+        -0.0003007331414011105
+      ]
+    ],
+    "delta_E": 0.0003007331414011105,
+    "energy": -73.24953327142843,
+    "final_error_mha": 0.087683566278,
+    "initial_error_mha": 1.057057754537,
+    "mol": "H2O_10e",
+    "phi": 0.06638849308282053,
+    "reference_energy": -73.2496211663692,
+    "step": 2,
+    "trajectory_id": 1,
+    "trajectory_local_step": 2,
+    "trajectory_rank": 2,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      3,
+      6
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          2,
+          6
+        ],
+        1.0,
+        -0.00030102685660438055
+      ]
+    ],
+    "delta_E": 0.00030102685660438055,
+    "energy": -73.24953348280104,
+    "final_error_mha": 0.087683566278,
+    "initial_error_mha": 1.057057754537,
+    "mol": "H2O_10e",
+    "phi": -0.0008845600125028545,
+    "reference_energy": -73.2496211663692,
+    "step": 3,
+    "trajectory_id": 1,
+    "trajectory_local_step": 3,
+    "trajectory_rank": 2,
+    "type": "SingleExcitation",
+    "wires": [
+      2,
+      6
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          0,
+          2,
+          4,
+          6
+        ],
+        1.0,
+        -0.00030100257556853194
+      ]
+    ],
+    "delta_E": 0.00030100257556853194,
+    "energy": -73.2495334827989,
+    "final_error_mha": 0.087683566278,
+    "initial_error_mha": 1.057057754537,
+    "mol": "H2O_10e",
+    "phi": -0.13925010656360232,
+    "reference_energy": -73.2496211663692,
+    "step": 4,
+    "trajectory_id": 1,
+    "trajectory_local_step": 4,
+    "trajectory_rank": 2,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      2,
+      4,
+      6
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        1.0,
+        -0.00030100257559695365
+      ]
+    ],
+    "delta_E": 0.00030100257559695365,
+    "energy": -73.24953348279891,
+    "final_error_mha": 0.087683566278,
+    "initial_error_mha": 1.057057754537,
+    "mol": "H2O_10e",
+    "phi": 0.17715743200038908,
+    "reference_energy": -73.2496211663692,
+    "step": 5,
+    "trajectory_id": 1,
+    "trajectory_local_step": 5,
+    "trajectory_rank": 2,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          1,
+          2,
+          4,
+          7
+        ],
+        1.0,
+        -0.00030100257559695365
+      ]
+    ],
+    "delta_E": 0.00030100257559695365,
+    "energy": -73.24953348279891,
+    "final_error_mha": 0.087683566278,
+    "initial_error_mha": 1.057057754537,
+    "mol": "H2O_10e",
+    "phi": 0.032668516496974276,
+    "reference_energy": -73.2496211663692,
+    "step": 6,
+    "trajectory_id": 1,
+    "trajectory_local_step": 6,
+    "trajectory_rank": 2,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      2,
+      4,
+      7
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          1,
+          2,
+          5,
+          6
+        ],
+        1.0,
+        -0.00030100257559695365
+      ]
+    ],
+    "delta_E": 0.00030100257559695365,
+    "energy": -73.24953348279891,
+    "final_error_mha": 0.087683566278,
+    "initial_error_mha": 1.057057754537,
+    "mol": "H2O_10e",
+    "phi": 0.15918274321578457,
+    "reference_energy": -73.2496211663692,
+    "step": 7,
+    "trajectory_id": 1,
+    "trajectory_local_step": 7,
+    "trajectory_rank": 2,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      2,
+      5,
+      6
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          1,
+          2,
+          3,
+          6
+        ],
+        1.0,
+        -0.0003010025755827428
+      ]
+    ],
+    "delta_E": 0.0003010025755827428,
+    "energy": -73.24953348279891,
+    "final_error_mha": 0.087683566278,
+    "initial_error_mha": 1.057057754537,
+    "mol": "H2O_10e",
+    "phi": 1.1416575062916047e-06,
+    "reference_energy": -73.2496211663692,
+    "step": 8,
+    "trajectory_id": 1,
+    "trajectory_local_step": 8,
+    "trajectory_rank": 2,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      2,
+      3,
+      6
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          0,
+          1,
+          4,
+          7
+        ],
+        1.0,
+        -0.0003010025761085444
+      ]
+    ],
+    "delta_E": 0.0003010025761085444,
+    "energy": -73.24953348279942,
+    "final_error_mha": 0.087683566278,
+    "initial_error_mha": 1.057057754537,
+    "mol": "H2O_10e",
+    "phi": 1.2875975703013074e-05,
+    "reference_energy": -73.2496211663692,
+    "step": 9,
+    "trajectory_id": 1,
+    "trajectory_local_step": 9,
+    "trajectory_rank": 2,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      4,
+      7
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          2,
+          4
+        ],
+        1.0,
+        -0.0003010025780838532
+      ]
+    ],
+    "delta_E": 0.0003010025780838532,
+    "energy": -73.2495334828014,
+    "final_error_mha": 0.087683566278,
+    "initial_error_mha": 1.057057754537,
+    "mol": "H2O_10e",
+    "phi": -1.6263688375487095e-05,
+    "reference_energy": -73.2496211663692,
+    "step": 10,
+    "trajectory_id": 1,
+    "trajectory_local_step": 10,
+    "trajectory_rank": 2,
+    "type": "SingleExcitation",
+    "wires": [
+      2,
+      4
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          0,
+          1,
+          3,
+          4
+        ],
+        1.0,
+        -0.0003010025761369661
+      ]
+    ],
+    "delta_E": 0.0003010025761369661,
+    "energy": -73.24953348279944,
+    "final_error_mha": 0.087683566278,
+    "initial_error_mha": 1.057057754537,
+    "mol": "H2O_10e",
+    "phi": 8.858483543607634e-06,
+    "reference_energy": -73.2496211663692,
+    "step": 11,
+    "trajectory_id": 1,
+    "trajectory_local_step": 11,
+    "trajectory_rank": 2,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      3,
+      4
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          0,
+          1,
+          5,
+          6
+        ],
+        1.0,
+        -0.00030100257656329177
+      ]
+    ],
+    "delta_E": 0.00030100257656329177,
+    "energy": -73.24953348279983,
+    "final_error_mha": 0.087683566278,
+    "initial_error_mha": 1.057057754537,
+    "mol": "H2O_10e",
+    "phi": 5.122325385065501e-06,
+    "reference_energy": -73.2496211663692,
+    "step": 12,
+    "trajectory_id": 1,
+    "trajectory_local_step": 12,
+    "trajectory_rank": 2,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      5,
+      6
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          1,
+          2,
+          4,
+          5
+        ],
+        1.0,
+        -0.00030100258017284887
+      ]
+    ],
+    "delta_E": 0.00030100258017284887,
+    "energy": -73.24953348280346,
+    "final_error_mha": 0.087683566278,
+    "initial_error_mha": 1.057057754537,
+    "mol": "H2O_10e",
+    "phi": 0.0013099866862928996,
+    "reference_energy": -73.2496211663692,
+    "step": 13,
+    "trajectory_id": 1,
+    "trajectory_local_step": 13,
+    "trajectory_rank": 2,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      2,
+      4,
+      5
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          1,
+          3
+        ],
+        1.0,
+        -0.0003010028522112407
+      ]
+    ],
+    "delta_E": 0.0003010028522112407,
+    "energy": -73.24953348282358,
+    "final_error_mha": 0.087683566278,
+    "initial_error_mha": 1.057057754537,
+    "mol": "H2O_10e",
+    "phi": 3.315525857768387e-05,
+    "reference_energy": -73.2496211663692,
+    "step": 14,
+    "trajectory_id": 1,
+    "trajectory_local_step": 14,
+    "trajectory_rank": 2,
+    "type": "SingleExcitation",
+    "wires": [
+      1,
+      3
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          0,
+          4
+        ],
+        1.0,
+        -0.0003010028356982275
+      ]
+    ],
+    "delta_E": 0.0003010028356982275,
+    "energy": -73.24953348280292,
+    "final_error_mha": 0.087683566278,
+    "initial_error_mha": 1.057057754537,
+    "mol": "H2O_10e",
+    "phi": -2.298183573099121e-05,
+    "reference_energy": -73.2496211663692,
+    "step": 15,
+    "trajectory_id": 1,
+    "trajectory_local_step": 15,
+    "trajectory_rank": 2,
+    "type": "SingleExcitation",
+    "wires": [
+      0,
+      4
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          0,
+          1,
+          6,
+          7
+        ],
+        1.0,
+        -0.0
+      ]
+    ],
+    "delta_E": 0.0,
+    "energy": -73.24856410861616,
+    "final_error_mha": 0.087683567088,
+    "initial_error_mha": 1.05705775303,
+    "mol": "H2O_10e",
+    "phi": 0.02730844990901339,
+    "reference_energy": -73.2496211663692,
+    "step": 0,
+    "trajectory_id": 2,
+    "trajectory_local_step": 0,
+    "trajectory_rank": 3,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          0,
+          1,
+          4,
+          5
+        ],
+        1.0,
+        -0.0009689507189420965
+      ]
+    ],
+    "delta_E": 0.0009689507189420965,
+    "energy": -73.2495330593283,
+    "final_error_mha": 0.087683567088,
+    "initial_error_mha": 1.05705775303,
+    "mol": "H2O_10e",
+    "phi": 1.990310226353791,
+    "reference_energy": -73.2496211663692,
+    "step": 1,
+    "trajectory_id": 2,
+    "trajectory_local_step": 1,
+    "trajectory_rank": 3,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      4,
+      5
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          1,
+          2,
+          5,
+          6
+        ],
+        1.0,
+        -0.00030037263482540766
+      ]
+    ],
+    "delta_E": 0.00030037263482540766,
+    "energy": -73.24953305932488,
+    "final_error_mha": 0.087683567088,
+    "initial_error_mha": 1.05705775303,
+    "mol": "H2O_10e",
+    "phi": 0.17338312635089176,
+    "reference_energy": -73.2496211663692,
+    "step": 2,
+    "trajectory_id": 2,
+    "trajectory_local_step": 2,
+    "trajectory_rank": 3,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      2,
+      5,
+      6
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          1,
+          2,
+          4,
+          7
+        ],
+        1.0,
+        -0.00030037263482540766
+      ]
+    ],
+    "delta_E": 0.00030037263482540766,
+    "energy": -73.24953305932489,
+    "final_error_mha": 0.087683567088,
+    "initial_error_mha": 1.05705775303,
+    "mol": "H2O_10e",
+    "phi": -0.14769409050331328,
+    "reference_energy": -73.2496211663692,
+    "step": 3,
+    "trajectory_id": 2,
+    "trajectory_local_step": 3,
+    "trajectory_rank": 3,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      2,
+      4,
+      7
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          1,
+          2,
+          3,
+          6
+        ],
+        1.0,
+        -0.0003003726348396185
+      ]
+    ],
+    "delta_E": 0.0003003726348396185,
+    "energy": -73.24953305932488,
+    "final_error_mha": 0.087683567088,
+    "initial_error_mha": 1.05705775303,
+    "mol": "H2O_10e",
+    "phi": 0.1342143323677027,
+    "reference_energy": -73.2496211663692,
+    "step": 4,
+    "trajectory_id": 2,
+    "trajectory_local_step": 4,
+    "trajectory_rank": 3,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      2,
+      3,
+      6
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          0,
+          1,
+          3,
+          6
+        ],
+        1.0,
+        -0.0003005847383974469
+      ]
+    ],
+    "delta_E": 0.0003005847383974469,
+    "energy": -73.24953327142845,
+    "final_error_mha": 0.087683567088,
+    "initial_error_mha": 1.05705775303,
+    "mol": "H2O_10e",
+    "phi": 0.06639505659823221,
+    "reference_energy": -73.2496211663692,
+    "step": 5,
+    "trajectory_id": 2,
+    "trajectory_local_step": 5,
+    "trajectory_rank": 3,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      3,
+      6
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          0,
+          2,
+          4,
+          6
+        ],
+        1.0,
+        -0.0003006670781076082
+      ]
+    ],
+    "delta_E": 0.0003006670781076082,
+    "energy": -73.24953327142941,
+    "final_error_mha": 0.087683567088,
+    "initial_error_mha": 1.05705775303,
+    "mol": "H2O_10e",
+    "phi": -0.1948527490114639,
+    "reference_energy": -73.2496211663692,
+    "step": 6,
+    "trajectory_id": 2,
+    "trajectory_local_step": 6,
+    "trajectory_rank": 3,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      2,
+      4,
+      6
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        1.0,
+        -0.0003006670781076082
+      ]
+    ],
+    "delta_E": 0.0003006670781076082,
+    "energy": -73.24953327142941,
+    "final_error_mha": 0.087683567088,
+    "initial_error_mha": 1.05705775303,
+    "mol": "H2O_10e",
+    "phi": 0.07129066774280834,
+    "reference_energy": -73.2496211663692,
+    "step": 7,
+    "trajectory_id": 2,
+    "trajectory_local_step": 7,
+    "trajectory_rank": 3,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          0,
+          1,
+          4,
+          7
+        ],
+        1.0,
+        -0.0003006670776528608
+      ]
+    ],
+    "delta_E": 0.0003006670776528608,
+    "energy": -73.24953327142896,
+    "final_error_mha": 0.087683567088,
+    "initial_error_mha": 1.05705775303,
+    "mol": "H2O_10e",
+    "phi": -1.0917515984725091e-05,
+    "reference_energy": -73.2496211663692,
+    "step": 8,
+    "trajectory_id": 2,
+    "trajectory_local_step": 8,
+    "trajectory_rank": 3,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      4,
+      7
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          2,
+          4
+        ],
+        1.0,
+        -0.0003006670764733599
+      ]
+    ],
+    "delta_E": 0.0003006670764733599,
+    "energy": -73.24953327142777,
+    "final_error_mha": 0.087683567088,
+    "initial_error_mha": 1.05705775303,
+    "mol": "H2O_10e",
+    "phi": 2.5734404834101044e-05,
+    "reference_energy": -73.2496211663692,
+    "step": 9,
+    "trajectory_id": 2,
+    "trajectory_local_step": 9,
+    "trajectory_rank": 3,
+    "type": "SingleExcitation",
+    "wires": [
+      2,
+      4
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          0,
+          1,
+          5,
+          6
+        ],
+        1.0,
+        -0.00030066707732601117
+      ]
+    ],
+    "delta_E": 0.00030066707732601117,
+    "energy": -73.24953327142855,
+    "final_error_mha": 0.087683567088,
+    "initial_error_mha": 1.05705775303,
+    "mol": "H2O_10e",
+    "phi": 4.179736733101588e-06,
+    "reference_energy": -73.2496211663692,
+    "step": 10,
+    "trajectory_id": 2,
+    "trajectory_local_step": 10,
+    "trajectory_rank": 3,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      5,
+      6
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          1,
+          2,
+          4,
+          5
+        ],
+        1.0,
+        -0.0003006670762886188
+      ]
+    ],
+    "delta_E": 0.0003006670762886188,
+    "energy": -73.24953327142751,
+    "final_error_mha": 0.087683567088,
+    "initial_error_mha": 1.05705775303,
+    "mol": "H2O_10e",
+    "phi": -2.5967121817056527e-05,
+    "reference_energy": -73.2496211663692,
+    "step": 11,
+    "trajectory_id": 2,
+    "trajectory_local_step": 11,
+    "trajectory_rank": 3,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      2,
+      4,
+      5
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          0,
+          1,
+          3,
+          4
+        ],
+        1.0,
+        -0.0003006670776528608
+      ]
+    ],
+    "delta_E": 0.0003006670776528608,
+    "energy": -73.24953327142876,
+    "final_error_mha": 0.087683567088,
+    "initial_error_mha": 1.05705775303,
+    "mol": "H2O_10e",
+    "phi": 6.020125477831672e-06,
+    "reference_energy": -73.2496211663692,
+    "step": 12,
+    "trajectory_id": 2,
+    "trajectory_local_step": 12,
+    "trajectory_rank": 3,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      3,
+      4
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          0,
+          4
+        ],
+        1.0,
+        -0.00030066707635967305
+      ]
+    ],
+    "delta_E": 0.00030066707635967305,
+    "energy": -73.24953327142747,
+    "final_error_mha": 0.087683567088,
+    "initial_error_mha": 1.05705775303,
+    "mol": "H2O_10e",
+    "phi": -1.996536872678813e-05,
+    "reference_energy": -73.2496211663692,
+    "step": 13,
+    "trajectory_id": 2,
+    "trajectory_local_step": 13,
+    "trajectory_rank": 3,
+    "type": "SingleExcitation",
+    "wires": [
+      0,
+      4
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          1,
+          5
+        ],
+        1.0,
+        -0.0003006670817029544
+      ]
+    ],
+    "delta_E": 0.0003006670817029544,
+    "energy": -73.24953327143272,
+    "final_error_mha": 0.087683567088,
+    "initial_error_mha": 1.05705775303,
+    "mol": "H2O_10e",
+    "phi": 3.0329161528124955e-07,
+    "reference_energy": -73.2496211663692,
+    "step": 14,
+    "trajectory_id": 2,
+    "trajectory_local_step": 14,
+    "trajectory_rank": 3,
+    "type": "SingleExcitation",
+    "wires": [
+      1,
+      5
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          2,
+          6
+        ],
+        1.0,
+        -0.0003008784510711848
+      ]
+    ],
+    "delta_E": 0.0003008784510711848,
+    "energy": -73.24953348280211,
+    "final_error_mha": 0.087683567088,
+    "initial_error_mha": 1.05705775303,
+    "mol": "H2O_10e",
+    "phi": -0.0008898080743163184,
+    "reference_energy": -73.2496211663692,
+    "step": 15,
+    "trajectory_id": 2,
+    "trajectory_local_step": 15,
+    "trajectory_rank": 3,
+    "type": "SingleExcitation",
+    "wires": [
+      2,
+      6
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          0,
+          1,
+          6,
+          7
+        ],
+        1.0,
+        -0.0
+      ]
+    ],
+    "delta_E": 0.0,
+    "energy": -73.24856410861324,
+    "final_error_mha": 0.087683571934,
+    "initial_error_mha": 1.057057755958,
+    "mol": "H2O_10e",
+    "phi": 0.027301973259380777,
+    "reference_energy": -73.2496211663692,
+    "step": 0,
+    "trajectory_id": 4,
+    "trajectory_local_step": 0,
+    "trajectory_rank": 4,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          0,
+          1,
+          4,
+          5
+        ],
+        1.0,
+        -0.0009689507187289337
+      ]
+    ],
+    "delta_E": 0.0009689507187289337,
+    "energy": -73.24953305932813,
+    "final_error_mha": 0.087683571934,
+    "initial_error_mha": 1.057057755958,
+    "mol": "H2O_10e",
+    "phi": 1.990314426385815,
+    "reference_energy": -73.2496211663692,
+    "step": 1,
+    "trajectory_id": 4,
+    "trajectory_local_step": 1,
+    "trajectory_rank": 4,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      4,
+      5
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          0,
+          2,
+          4,
+          6
+        ],
+        1.0,
+        -0.0003005513645177871
+      ]
+    ],
+    "delta_E": 0.0003005513645177871,
+    "energy": -73.24953305932482,
+    "final_error_mha": 0.087683571934,
+    "initial_error_mha": 1.057057755958,
+    "mol": "H2O_10e",
+    "phi": -0.08033260078820255,
+    "reference_energy": -73.2496211663692,
+    "step": 2,
+    "trajectory_id": 4,
+    "trajectory_local_step": 2,
+    "trajectory_rank": 4,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      2,
+      4,
+      6
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          0,
+          1,
+          3,
+          6
+        ],
+        1.0,
+        -0.00030076346909879703
+      ]
+    ],
+    "delta_E": 0.00030076346909879703,
+    "energy": -73.2495332714294,
+    "final_error_mha": 0.087683571934,
+    "initial_error_mha": 1.057057755958,
+    "mol": "H2O_10e",
+    "phi": 0.06640924101004458,
+    "reference_energy": -73.2496211663692,
+    "step": 3,
+    "trajectory_id": 4,
+    "trajectory_local_step": 3,
+    "trajectory_rank": 4,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      3,
+      6
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        1.0,
+        -0.000300845910956582
+      ]
+    ],
+    "delta_E": 0.000300845910956582,
+    "energy": -73.24953327142937,
+    "final_error_mha": 0.087683571934,
+    "initial_error_mha": 1.057057755958,
+    "mol": "H2O_10e",
+    "phi": 0.030385255149208368,
+    "reference_energy": -73.2496211663692,
+    "step": 4,
+    "trajectory_id": 4,
+    "trajectory_local_step": 4,
+    "trajectory_rank": 4,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          1,
+          2,
+          4,
+          7
+        ],
+        1.0,
+        -0.0003008459109850037
+      ]
+    ],
+    "delta_E": 0.0003008459109850037,
+    "energy": -73.24953327142941,
+    "final_error_mha": 0.087683571934,
+    "initial_error_mha": 1.057057755958,
+    "mol": "H2O_10e",
+    "phi": -0.1744771121418851,
+    "reference_energy": -73.2496211663692,
+    "step": 5,
+    "trajectory_id": 4,
+    "trajectory_local_step": 5,
+    "trajectory_rank": 4,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      2,
+      4,
+      7
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          1,
+          2,
+          5,
+          6
+        ],
+        1.0,
+        -0.00030084591099921454
+      ]
+    ],
+    "delta_E": 0.00030084591099921454,
+    "energy": -73.24953327142941,
+    "final_error_mha": 0.087683571934,
+    "initial_error_mha": 1.057057755958,
+    "mol": "H2O_10e",
+    "phi": 0.1093197336304455,
+    "reference_energy": -73.2496211663692,
+    "step": 6,
+    "trajectory_id": 4,
+    "trajectory_local_step": 6,
+    "trajectory_rank": 4,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      2,
+      5,
+      6
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          1,
+          2,
+          3,
+          6
+        ],
+        1.0,
+        -0.000300845910956582
+      ]
+    ],
+    "delta_E": 0.000300845910956582,
+    "energy": -73.24953327142937,
+    "final_error_mha": 0.087683571934,
+    "initial_error_mha": 1.057057755958,
+    "mol": "H2O_10e",
+    "phi": -4.181886641393939e-07,
+    "reference_energy": -73.2496211663692,
+    "step": 7,
+    "trajectory_id": 4,
+    "trajectory_local_step": 7,
+    "trajectory_rank": 4,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      2,
+      3,
+      6
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          0,
+          1,
+          4,
+          7
+        ],
+        1.0,
+        -0.0003008459103455152
+      ]
+    ],
+    "delta_E": 0.0003008459103455152,
+    "energy": -73.24953327142877,
+    "final_error_mha": 0.087683571934,
+    "initial_error_mha": 1.057057755958,
+    "mol": "H2O_10e",
+    "phi": -1.584445219015833e-05,
+    "reference_energy": -73.2496211663692,
+    "step": 8,
+    "trajectory_id": 4,
+    "trajectory_local_step": 8,
+    "trajectory_rank": 4,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      4,
+      7
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          1,
+          5
+        ],
+        1.0,
+        -0.00030084590908074915
+      ]
+    ],
+    "delta_E": 0.00030084590908074915,
+    "energy": -73.24953327142748,
+    "final_error_mha": 0.087683571934,
+    "initial_error_mha": 1.057057755958,
+    "mol": "H2O_10e",
+    "phi": 1.6199666779524144e-05,
+    "reference_energy": -73.2496211663692,
+    "step": 9,
+    "trajectory_id": 4,
+    "trajectory_local_step": 9,
+    "trajectory_rank": 4,
+    "type": "SingleExcitation",
+    "wires": [
+      1,
+      5
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          0,
+          1,
+          5,
+          6
+        ],
+        1.0,
+        -0.0003008459101323524
+      ]
+    ],
+    "delta_E": 0.0003008459101323524,
+    "energy": -73.24953327142848,
+    "final_error_mha": 0.087683571934,
+    "initial_error_mha": 1.057057755958,
+    "mol": "H2O_10e",
+    "phi": 9.599578865912312e-06,
+    "reference_energy": -73.2496211663692,
+    "step": 10,
+    "trajectory_id": 4,
+    "trajectory_local_step": 10,
+    "trajectory_rank": 4,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      5,
+      6
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          0,
+          1,
+          3,
+          4
+        ],
+        1.0,
+        -0.0003008459105444672
+      ]
+    ],
+    "delta_E": 0.0003008459105444672,
+    "energy": -73.24953327142889,
+    "final_error_mha": 0.087683571934,
+    "initial_error_mha": 1.057057755958,
+    "mol": "H2O_10e",
+    "phi": 3.011141737046769e-06,
+    "reference_energy": -73.2496211663692,
+    "step": 11,
+    "trajectory_id": 4,
+    "trajectory_local_step": 11,
+    "trajectory_rank": 4,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      3,
+      4
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          1,
+          3
+        ],
+        1.0,
+        -0.0003008459103881478
+      ]
+    ],
+    "delta_E": 0.0003008459103881478,
+    "energy": -73.24953327142873,
+    "final_error_mha": 0.087683571934,
+    "initial_error_mha": 1.057057755958,
+    "mol": "H2O_10e",
+    "phi": -1.4729485493142337e-06,
+    "reference_energy": -73.2496211663692,
+    "step": 12,
+    "trajectory_id": 4,
+    "trajectory_local_step": 12,
+    "trajectory_rank": 4,
+    "type": "SingleExcitation",
+    "wires": [
+      1,
+      3
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          2,
+          4
+        ],
+        1.0,
+        -0.0003008459092228577
+      ]
+    ],
+    "delta_E": 0.0003008459092228577,
+    "energy": -73.24953327142757,
+    "final_error_mha": 0.087683571934,
+    "initial_error_mha": 1.057057755958,
+    "mol": "H2O_10e",
+    "phi": -6.29563796742879e-06,
+    "reference_energy": -73.2496211663692,
+    "step": 13,
+    "trajectory_id": 4,
+    "trajectory_local_step": 13,
+    "trajectory_rank": 4,
+    "type": "SingleExcitation",
+    "wires": [
+      2,
+      4
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          2,
+          6
+        ],
+        1.0,
+        -0.0003010572804100775
+      ]
+    ],
+    "delta_E": 0.0003010572804100775,
+    "energy": -73.24953348279874,
+    "final_error_mha": 0.087683571934,
+    "initial_error_mha": 1.057057755958,
+    "mol": "H2O_10e",
+    "phi": -0.0008864027179973031,
+    "reference_energy": -73.2496211663692,
+    "step": 14,
+    "trajectory_id": 4,
+    "trajectory_local_step": 14,
+    "trajectory_rank": 4,
+    "type": "SingleExcitation",
+    "wires": [
+      2,
+      6
+    ]
+  },
+  {
+    "curation_source": "offline_expert",
+    "decision": [
+      [
+        [
+          0,
+          4
+        ],
+        1.0,
+        -0.00030103339848608357
+      ]
+    ],
+    "delta_E": 0.00030103339848608357,
+    "energy": -73.24953348279726,
+    "final_error_mha": 0.087683571934,
+    "initial_error_mha": 1.057057755958,
+    "mol": "H2O_10e",
+    "phi": -7.481979042303524e-06,
+    "reference_energy": -73.2496211663692,
+    "step": 15,
+    "trajectory_id": 4,
+    "trajectory_local_step": 15,
+    "trajectory_rank": 4,
+    "type": "SingleExcitation",
+    "wires": [
+      0,
+      4
+    ]
+  }
+]

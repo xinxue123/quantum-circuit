@@ -1,0 +1,11 @@
+C2H2 (2,2) 4q: FCI=-67.61915 UCCSD=-67.61915 gap=  0.00 mHa  (UCCSD params=3)
+C2H2 (4,4) 8q: FCI=-67.63936 UCCSD=-67.63936 gap=  0.00 mHa  (UCCSD params=26)
+C2H2 (6,6) 12q: FCI=-67.64524 UCCSD=-67.64523 gap=  0.00 mHa  (UCCSD params=117)
+22:00:26 INFO  Loaded /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/seed0/hetero_ppo.pt  missing=0  unexpected=0
+/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/site-packages/pennylane/_grad/grad.py:259: PennyLaneDeprecationWarning: argnum in qml.grad has been renamed to argnums to match jax and catalyst.
+  warnings.warn(
+22:00:52 INFO    C2H2_t22 ref=-67.61915 HF=-67.61079 E_post=-67.61915 err_post=   0.00 mHa chem_acc=True rec=100.0%
+agent C2H2 (2,2) max_steps=10: err=0.000 mHa chem_acc=True
+22:00:52 INFO  Loaded /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/seed0/hetero_ppo.pt  missing=0  unexpected=0
+22:01:21 INFO    C2H2_t44 ref=-67.63936 HF=-67.61079 E_post=-67.63936 err_post=   0.00 mHa chem_acc=True rec=100.0%
+agent C2H2 (4,4) max_steps=25: err=0.003 mHa chem_acc=True

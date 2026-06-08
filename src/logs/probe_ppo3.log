@@ -1,0 +1,17 @@
+[run_ablation_seeded] seed=0
+08:32:45 INFO  Output dir: outputs/probe_ppo3/ablation_2026-05-31_08-32-45
+08:32:45 INFO  
+============================================================
+08:32:45 INFO  PPO Fine-tuning: hetero
+08:32:45 INFO  ============================================================
+08:32:45 INFO  Loaded outputs/probe_ppo/ablation_2026-05-31_08-19-48/hetero_bc.pt  missing=0  unexpected=0
+/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/site-packages/pennylane/_grad/grad.py:259: PennyLaneDeprecationWarning: argnum in qml.grad has been renamed to argnums to match jax and catalyst.
+  warnings.warn(
+08:40:40 INFO  [PPO] cycle 1/1  pg=-0.0018  ent=1.3496  mean_reward=-0.0153  eval_mean_reward=nan  t=465s
+08:40:40 INFO    Best validation score -0.0153 → saved outputs/probe_ppo3/ablation_2026-05-31_08-32-45/hetero_ppo.pt
+08:40:41 INFO    Final model saved → outputs/probe_ppo3/ablation_2026-05-31_08-32-45/hetero_ppo_final.pt
+08:40:41 INFO  PPO history saved → outputs/probe_ppo3/ablation_2026-05-31_08-32-45/hetero_ppo_history.json
+08:40:41 WARNING  No BC checkpoint for homo, skipping PPO
+08:40:41 INFO  Full results → outputs/probe_ppo3/ablation_2026-05-31_08-32-45/full_results.json
+08:40:41 INFO  
+Done. All outputs in outputs/probe_ppo3/ablation_2026-05-31_08-32-45

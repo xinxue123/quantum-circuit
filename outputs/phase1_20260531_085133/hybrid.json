@@ -1,0 +1,202 @@
+[
+  {
+    "mol": "qm9_gdb_9_88",
+    "mode": "static",
+    "K": 16,
+    "n_ops": 58,
+    "err_mHa": 1.546,
+    "chem": true,
+    "sel_cost": 0,
+    "t": 405.8
+  },
+  {
+    "mol": "qm9_gdb_9_88",
+    "mode": "hybrid",
+    "K": 16,
+    "n_ops": 56,
+    "err_mHa": 1.564,
+    "chem": true,
+    "sel_cost": 896,
+    "t": 833.1
+  },
+  {
+    "mol": "qm9_gdb_10_88",
+    "mode": "static",
+    "K": 16,
+    "n_ops": 56,
+    "err_mHa": 1.594,
+    "chem": true,
+    "sel_cost": 0,
+    "t": 406.3
+  },
+  {
+    "mol": "qm9_gdb_10_88",
+    "mode": "hybrid",
+    "K": 16,
+    "n_ops": 53,
+    "err_mHa": 1.587,
+    "chem": true,
+    "sel_cost": 848,
+    "t": 808.1
+  },
+  {
+    "mol": "qm9_gdb_11_88",
+    "mode": "static",
+    "K": 16,
+    "n_ops": 32,
+    "err_mHa": 1.579,
+    "chem": true,
+    "sel_cost": 0,
+    "t": 231.5
+  },
+  {
+    "mol": "qm9_gdb_11_88",
+    "mode": "hybrid",
+    "K": 16,
+    "n_ops": 31,
+    "err_mHa": 1.595,
+    "chem": true,
+    "sel_cost": 496,
+    "t": 475.1
+  },
+  {
+    "mol": "qm9_gdb_12_88",
+    "mode": "static",
+    "K": 16,
+    "n_ops": 31,
+    "err_mHa": 1.587,
+    "chem": true,
+    "sel_cost": 0,
+    "t": 209.0
+  },
+  {
+    "mol": "qm9_gdb_12_88",
+    "mode": "hybrid",
+    "K": 16,
+    "n_ops": 31,
+    "err_mHa": 1.558,
+    "chem": true,
+    "sel_cost": 496,
+    "t": 445.6
+  },
+  {
+    "mol": "qm9_gdb_13_88",
+    "mode": "static",
+    "K": 16,
+    "n_ops": 27,
+    "err_mHa": 1.518,
+    "chem": true,
+    "sel_cost": 0,
+    "t": 192.1
+  },
+  {
+    "mol": "qm9_gdb_13_88",
+    "mode": "hybrid",
+    "K": 16,
+    "n_ops": 24,
+    "err_mHa": 1.499,
+    "chem": true,
+    "sel_cost": 384,
+    "t": 359.4
+  },
+  {
+    "mol": "qm9_gdb_14_88",
+    "mode": "static",
+    "K": 16,
+    "n_ops": 35,
+    "err_mHa": 1.561,
+    "chem": true,
+    "sel_cost": 0,
+    "t": 246.5
+  },
+  {
+    "mol": "qm9_gdb_14_88",
+    "mode": "hybrid",
+    "K": 16,
+    "n_ops": 28,
+    "err_mHa": 1.57,
+    "chem": true,
+    "sel_cost": 448,
+    "t": 469.8
+  },
+  {
+    "mol": "qm9_gdb_15_88",
+    "mode": "static",
+    "K": 16,
+    "n_ops": 24,
+    "err_mHa": 1.588,
+    "chem": true,
+    "sel_cost": 0,
+    "t": 163.0
+  },
+  {
+    "mol": "qm9_gdb_15_88",
+    "mode": "hybrid",
+    "K": 16,
+    "n_ops": 17,
+    "err_mHa": 1.578,
+    "chem": true,
+    "sel_cost": 272,
+    "t": 256.8
+  },
+  {
+    "mol": "qm9_gdb_16_88",
+    "mode": "static",
+    "K": 16,
+    "n_ops": 36,
+    "err_mHa": 1.548,
+    "chem": true,
+    "sel_cost": 0,
+    "t": 256.9
+  },
+  {
+    "mol": "qm9_gdb_16_88",
+    "mode": "hybrid",
+    "K": 16,
+    "n_ops": 34,
+    "err_mHa": 1.535,
+    "chem": true,
+    "sel_cost": 544,
+    "t": 510.5
+  },
+  {
+    "mol": "qm9_gdb_17_88",
+    "mode": "static",
+    "K": 16,
+    "n_ops": 33,
+    "err_mHa": 1.532,
+    "chem": true,
+    "sel_cost": 0,
+    "t": 256.2
+  },
+  {
+    "mol": "qm9_gdb_17_88",
+    "mode": "hybrid",
+    "K": 16,
+    "n_ops": 29,
+    "err_mHa": 1.57,
+    "chem": true,
+    "sel_cost": 464,
+    "t": 449.2
+  },
+  {
+    "mol": "qm9_gdb_18_88",
+    "mode": "static",
+    "K": 16,
+    "n_ops": 7,
+    "err_mHa": 1.485,
+    "chem": true,
+    "sel_cost": 0,
+    "t": 49.2
+  },
+  {
+    "mol": "qm9_gdb_18_88",
+    "mode": "hybrid",
+    "K": 16,
+    "n_ops": 7,
+    "err_mHa": 1.485,
+    "chem": true,
+    "sel_cost": 112,
+    "t": 100.2
+  }
+]

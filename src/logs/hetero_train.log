@@ -1,0 +1,44 @@
+Output directory: /home/ucas/workspace/QC_base_graph/src/model/../outputs/ablation_2026-05-12_18-20-56
+Device: cuda:0
+
+======================================================================
+PHASE 0: Shapley Overhead Analysis (R2-2)
+======================================================================
+
+============================================================
+Shapley Overhead Analysis: H2O
+============================================================
+  [WARN] Could not build H2O: 'list' object has no attribute 'flatten'
+
+============================================================
+Shapley Overhead Analysis: CH4
+============================================================
+  [WARN] Could not build CH4: 'list' object has no attribute 'flatten'
+  Shapley analysis saved: /home/ucas/workspace/QC_base_graph/src/model/../outputs/ablation_2026-05-12_18-20-56/shapley_overhead.txt
+
+======================================================================
+PHASE 1: Training hetero (Full heterogeneous (orb/occ_pair/virt_pair))
+======================================================================
+--- Loading Expert Trajectories from JSON files ---
+Successfully loaded trajectory for C2H2 from /home/ucas/workspace/QC_base_graph/src/model/C2H2_4e_4o.json
+Successfully loaded trajectory for CH2O from /home/ucas/workspace/QC_base_graph/src/model/CH2O_4e_4o.json
+Successfully loaded trajectory for CH4 from /home/ucas/workspace/QC_base_graph/src/model/CH4_4e_4o.json
+Successfully loaded trajectory for CHN from /home/ucas/workspace/QC_base_graph/src/model/CHN_4e_4o.json
+Successfully loaded trajectory for H2O from /home/ucas/workspace/QC_base_graph/src/model/H2O_2e_2o.json
+Successfully loaded trajectory for H3N from /home/ucas/workspace/QC_base_graph/src/model/H3N_4e_4o.json
+Successfully loaded distributed for C2H2 from /home/ucas/workspace/QC_base_graph/src/model/C2H2_history.json
+Successfully loaded distributed for CH2O from /home/ucas/workspace/QC_base_graph/src/model/CH2O_history.json
+Successfully loaded distributed for CH4 from /home/ucas/workspace/QC_base_graph/src/model/CH4_history.json
+Successfully loaded distributed for CHN from /home/ucas/workspace/QC_base_graph/src/model/CHN_history.json
+Successfully loaded distributed for H2O from /home/ucas/workspace/QC_base_graph/src/model/H2O_history.json
+Successfully loaded distributed for H3N from /home/ucas/workspace/QC_base_graph/src/model/H3N_history.json
+--- Expert distributed Loading Complete ---
+Traceback (most recent call last):
+  File "/home/ucas/workspace/QC_base_graph/src/model/run_ablation_experiment.py", line 572, in <module>
+    main()
+  File "/home/ucas/workspace/QC_base_graph/src/model/run_ablation_experiment.py", line 481, in main
+    agent, history = run_bc_training(
+                     ^^^^^^^^^^^^^^^^
+  File "/home/ucas/workspace/QC_base_graph/src/model/run_ablation_experiment.py", line 196, in run_bc_training
+    from behavioral_cloning_for_graph import load_expert_trajectories, generate_expert_dataset
+ImportError: cannot import name 'generate_expert_dataset' from 'behavioral_cloning_for_graph' (/home/ucas/workspace/QC_base_graph/src/model/behavioral_cloning_for_graph.py). Did you mean: 'generate_expert_dataset_ase'?

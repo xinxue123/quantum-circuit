@@ -1,0 +1,15 @@
+train mols=9 ex=58 | val mols=3 ex=10
+coupling-only top1: train=0.810 val=0.700
+ep 0: loss=4.0266 train-acc=0.810 VAL-acc=0.700
+ep 50: loss=2.0518 train-acc=0.638 VAL-acc=0.500
+ep 100: loss=0.7836 train-acc=0.759 VAL-acc=0.800
+ep 150: loss=0.6402 train-acc=0.793 VAL-acc=0.700
+ep 200: loss=0.5759 train-acc=0.862 VAL-acc=0.700
+ep 250: loss=0.5439 train-acc=0.862 VAL-acc=0.700
+ep 299: loss=0.5295 train-acc=0.862 VAL-acc=0.600
+BEST val-acc=0.800 at ep 3 (coupling val=0.700)
+
+=== FEASIBILITY: C2H6 (10,10), no VQE ===
+  #cands=825  step-0 picks max-coupling? True  top-10 overlap=10/10
+  step-0 mean|residual|=0.0246 (should be small at empty context)
+WROTE residual_model.pt

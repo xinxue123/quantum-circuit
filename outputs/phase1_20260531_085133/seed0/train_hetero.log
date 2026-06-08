@@ -1,0 +1,146 @@
+[train_one] seed=0 variant=hetero mols=['H2O', 'CH4', 'NH3', 'LiH', 'HF', 'C2H2'] bc_epochs=40 ppo_cycles=12 device=cuda:0
+08:51:59 INFO  ADAPTTrajectoryDataset: 606 total samples from 6 molecule files | per-mol: {'LiH': 30, 'CH4': 180, 'H2O': 60, 'HF': 48, 'NH3': 122, 'C2H2': 166}
+08:52:00 INFO  ADAPTTrajectoryDataset: 2585 total samples from 25 molecule files | per-mol: {'H2': 30, 'HCl': 6, 'LiH': 30, 'CH3Cl': 90, 'CH3F': 90, 'CH4': 180, 'H2O': 60, 'H2S': 23, 'HF': 48, 'NH3': 122, 'PH3': 90, 'C2H2_6e': 71, 'C2H2': 166, 'C2H4': 166, 'CH2O': 129, 'CH4O': 300, 'CH4_10e': 96, 'CO2': 88, 'CO': 241, 'H2CO': 96, 'H2O_10e': 96, 'HCOOH': 96, 'HF_10e': 96, 'N2': 79, 'O3': 96}
+08:52:00 WARNING  BCTrainer forcing num_workers=0 because PyG graph collation in worker subprocesses is unstable in this setup
+08:52:02 INFO  Epoch 1/40: loss=4.1493 gate=0.6462 ce=2.1780 phi=0.0045 ent=1.7104
+08:52:02 INFO    val_loss=3.7411
+08:52:02 INFO    ★ new best val_loss=3.7411
+08:52:03 INFO  Epoch 2/40: loss=2.5878 gate=0.0819 ce=1.6786 phi=0.0014 ent=1.7041
+08:52:03 INFO    val_loss=2.9827
+08:52:03 INFO    ★ new best val_loss=2.9827
+08:52:05 INFO  Epoch 3/40: loss=2.3566 gate=0.0084 ce=1.5386 phi=0.0014 ent=1.4595
+08:52:05 INFO    val_loss=4.2789
+08:52:05 INFO    no improvement (1/10)
+08:52:06 INFO  Epoch 4/40: loss=2.3204 gate=0.0023 ce=1.5785 phi=0.0017 ent=1.6793
+08:52:06 INFO    val_loss=2.9075
+08:52:06 INFO    ★ new best val_loss=2.9075
+08:52:07 INFO  Epoch 5/40: loss=2.1156 gate=0.0012 ce=1.4138 phi=0.0015 ent=1.4280
+08:52:07 INFO    val_loss=2.7607
+08:52:07 INFO    ★ new best val_loss=2.7607
+08:52:08 INFO  Epoch 6/40: loss=2.0585 gate=0.0007 ce=1.3967 phi=0.0015 ent=1.4730
+08:52:08 INFO    val_loss=3.0968
+08:52:08 INFO    no improvement (1/10)
+08:52:09 INFO  Epoch 7/40: loss=2.0194 gate=0.0006 ce=1.3750 phi=0.0013 ent=1.4636
+08:52:09 INFO    val_loss=3.4214
+08:52:09 INFO    no improvement (2/10)
+08:52:11 INFO  Epoch 8/40: loss=2.0339 gate=0.0004 ce=1.3963 phi=0.0010 ent=1.5190
+08:52:11 INFO    val_loss=2.8708
+08:52:11 INFO    no improvement (3/10)
+08:52:12 INFO  Epoch 9/40: loss=1.9717 gate=0.0004 ce=1.3597 phi=0.0007 ent=1.4968
+08:52:12 INFO    val_loss=2.5422
+08:52:12 INFO    ★ new best val_loss=2.5422
+08:52:13 INFO  Epoch 10/40: loss=1.9656 gate=0.0003 ce=1.3295 phi=0.0008 ent=1.3882
+08:52:13 INFO    val_loss=3.4730
+08:52:13 INFO    no improvement (1/10)
+08:52:14 INFO  Epoch 11/40: loss=2.0582 gate=0.0003 ce=1.4133 phi=0.0013 ent=1.5386
+08:52:14 INFO    val_loss=2.9822
+08:52:14 INFO    no improvement (2/10)
+08:52:15 INFO  Epoch 12/40: loss=2.1265 gate=0.0003 ce=1.4617 phi=0.0007 ent=1.5951
+08:52:16 INFO    val_loss=2.9282
+08:52:16 INFO    no improvement (3/10)
+08:52:17 INFO  Epoch 13/40: loss=2.0300 gate=0.0003 ce=1.3750 phi=0.0008 ent=1.4412
+08:52:17 INFO    val_loss=2.3954
+08:52:17 INFO    ★ new best val_loss=2.3954
+08:52:18 INFO  Epoch 14/40: loss=1.9828 gate=0.0003 ce=1.3322 phi=0.0009 ent=1.3647
+08:52:18 INFO    val_loss=3.1132
+08:52:18 INFO    no improvement (1/10)
+08:52:19 INFO  Epoch 15/40: loss=2.0337 gate=0.0003 ce=1.4134 phi=0.0010 ent=1.5879
+08:52:19 INFO    val_loss=2.6567
+08:52:19 INFO    no improvement (2/10)
+08:52:20 INFO  Epoch 16/40: loss=1.9572 gate=0.0003 ce=1.3416 phi=0.0016 ent=1.4541
+08:52:20 INFO    val_loss=2.6218
+08:52:20 INFO    no improvement (3/10)
+08:52:21 INFO  Epoch 17/40: loss=1.9117 gate=0.0003 ce=1.2948 phi=0.0016 ent=1.3579
+08:52:22 INFO    val_loss=2.3884
+08:52:22 INFO    ★ new best val_loss=2.3884
+08:52:23 INFO  Epoch 18/40: loss=1.8815 gate=0.0003 ce=1.2907 phi=0.0009 ent=1.4015
+08:52:23 INFO    val_loss=2.6381
+08:52:23 INFO    no improvement (1/10)
+08:52:24 INFO  Epoch 19/40: loss=1.9033 gate=0.0002 ce=1.3190 phi=0.0006 ent=1.4703
+08:52:24 INFO    val_loss=2.2105
+08:52:24 INFO    ★ new best val_loss=2.2105
+08:52:25 INFO  Epoch 20/40: loss=1.8957 gate=0.0002 ce=1.2949 phi=0.0007 ent=1.3895
+08:52:25 INFO    val_loss=2.3833
+08:52:25 INFO    no improvement (1/10)
+08:52:26 INFO  Epoch 21/40: loss=1.8753 gate=0.0002 ce=1.2939 phi=0.0007 ent=1.4262
+08:52:26 INFO    val_loss=2.3651
+08:52:26 INFO    no improvement (2/10)
+08:52:27 INFO  Epoch 22/40: loss=1.8376 gate=0.0002 ce=1.2651 phi=0.0007 ent=1.3863
+08:52:28 INFO    val_loss=2.4783
+08:52:28 INFO    no improvement (3/10)
+08:52:29 INFO  Epoch 23/40: loss=1.8296 gate=0.0002 ce=1.2581 phi=0.0006 ent=1.3743
+08:52:29 INFO    val_loss=2.1400
+08:52:29 INFO    ★ new best val_loss=2.1400
+08:52:30 INFO  Epoch 24/40: loss=1.8021 gate=0.0002 ce=1.2477 phi=0.0007 ent=1.3875
+08:52:30 INFO    val_loss=2.1310
+08:52:30 INFO    ★ new best val_loss=2.1310
+08:52:31 INFO  Epoch 25/40: loss=1.7751 gate=0.0002 ce=1.2313 phi=0.0006 ent=1.3758
+08:52:31 INFO    val_loss=2.1721
+08:52:31 INFO    no improvement (1/10)
+08:52:32 INFO  Epoch 26/40: loss=1.7884 gate=0.0002 ce=1.2313 phi=0.0006 ent=1.3492
+08:52:32 INFO    val_loss=2.2562
+08:52:32 INFO    no improvement (2/10)
+08:52:33 INFO  Epoch 27/40: loss=1.7694 gate=0.0002 ce=1.2265 phi=0.0006 ent=1.3683
+08:52:33 INFO    val_loss=2.1217
+08:52:33 INFO    ★ new best val_loss=2.1217
+08:52:34 INFO  Epoch 28/40: loss=1.7615 gate=0.0002 ce=1.2219 phi=0.0006 ent=1.3657
+08:52:34 INFO    val_loss=2.1427
+08:52:34 INFO    no improvement (1/10)
+08:52:35 INFO  Epoch 29/40: loss=1.7434 gate=0.0002 ce=1.2112 phi=0.0006 ent=1.3589
+08:52:35 INFO    val_loss=2.1130
+08:52:35 INFO    ★ new best val_loss=2.1130
+08:52:36 INFO  Epoch 30/40: loss=1.7527 gate=0.0002 ce=1.2155 phi=0.0006 ent=1.3572
+08:52:36 INFO    val_loss=2.0938
+08:52:37 INFO    ★ new best val_loss=2.0938
+08:52:38 INFO  Epoch 31/40: loss=1.7348 gate=0.0002 ce=1.2046 phi=0.0006 ent=1.3497
+08:52:38 INFO    val_loss=2.0104
+08:52:38 INFO    ★ new best val_loss=2.0104
+08:52:39 INFO  Epoch 32/40: loss=1.7358 gate=0.0002 ce=1.2014 phi=0.0005 ent=1.3348
+08:52:39 INFO    val_loss=2.0306
+08:52:39 INFO    no improvement (1/10)
+08:52:40 INFO  Epoch 33/40: loss=1.7182 gate=0.0002 ce=1.1909 phi=0.0006 ent=1.3282
+08:52:40 INFO    val_loss=2.0016
+08:52:40 INFO    ★ new best val_loss=2.0016
+08:52:41 INFO  Epoch 34/40: loss=1.7222 gate=0.0002 ce=1.1919 phi=0.0006 ent=1.3239
+08:52:41 INFO    val_loss=2.0161
+08:52:41 INFO    no improvement (1/10)
+08:52:42 INFO  Epoch 35/40: loss=1.7128 gate=0.0002 ce=1.1870 phi=0.0005 ent=1.3234
+08:52:42 INFO    val_loss=2.0308
+08:52:42 INFO    no improvement (2/10)
+08:52:43 INFO  Epoch 36/40: loss=1.7131 gate=0.0002 ce=1.1866 phi=0.0006 ent=1.3214
+08:52:43 INFO    val_loss=2.0002
+08:52:43 INFO    ★ new best val_loss=2.0002
+08:52:44 INFO  Epoch 37/40: loss=1.7138 gate=0.0002 ce=1.1867 phi=0.0006 ent=1.3199
+08:52:44 INFO    val_loss=2.0046
+08:52:44 INFO    no improvement (1/10)
+08:52:45 INFO  Epoch 38/40: loss=1.7079 gate=0.0002 ce=1.1838 phi=0.0005 ent=1.3202
+08:52:45 INFO    val_loss=2.0202
+08:52:45 INFO    no improvement (2/10)
+08:52:46 INFO  Epoch 39/40: loss=1.7082 gate=0.0002 ce=1.1840 phi=0.0005 ent=1.3206
+08:52:46 INFO    val_loss=2.0184
+08:52:46 INFO    no improvement (3/10)
+08:52:47 INFO  Epoch 40/40: loss=1.7075 gate=0.0002 ce=1.1837 phi=0.0005 ent=1.3207
+08:52:47 INFO    val_loss=2.0146
+08:52:47 INFO    no improvement (4/10)
+08:52:47 INFO  Final checkpoint → outputs/phase1_20260531_085133/seed0/hetero_bc.pt
+[train_one] BC done -> outputs/phase1_20260531_085133/seed0/hetero_bc.pt
+08:52:47 INFO  Loaded outputs/phase1_20260531_085133/seed0/hetero_bc.pt  missing=0  unexpected=0
+/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/site-packages/pennylane/_grad/grad.py:259: PennyLaneDeprecationWarning: argnum in qml.grad has been renamed to argnums to match jax and catalyst.
+  warnings.warn(
+08:58:28 INFO  [PPO] cycle 1/12  pg=0.0033  ent=1.2400  mean_reward=-0.0095  eval_mean_reward=nan  t=319s
+08:58:28 INFO    Best validation score -0.0095 → saved outputs/phase1_20260531_085133/seed0/hetero_ppo.pt
+09:02:55 INFO  [PPO] cycle 2/12  pg=-0.0020  ent=1.2400  mean_reward=-0.0097  eval_mean_reward=nan  t=586s
+09:07:18 INFO  [PPO] cycle 3/12  pg=0.0075  ent=1.2400  mean_reward=-0.0091  eval_mean_reward=nan  t=849s
+09:07:18 INFO    Best validation score -0.0091 → saved outputs/phase1_20260531_085133/seed0/hetero_ppo.pt
+09:12:22 INFO  [PPO] cycle 4/12  pg=0.0010  ent=1.2400  mean_reward=-0.0102  eval_mean_reward=nan  t=1154s
+09:17:53 INFO  [PPO] cycle 5/12  pg=0.0071  ent=1.2400  mean_reward=-0.0105  eval_mean_reward=nan  t=1485s
+09:23:43 INFO  [PPO] cycle 6/12  pg=0.0026  ent=1.2400  mean_reward=-0.0101  eval_mean_reward=nan  t=1835s
+09:29:29 INFO  [PPO] cycle 7/12  pg=0.0006  ent=1.2400  mean_reward=-0.0095  eval_mean_reward=nan  t=2180s
+09:35:05 INFO  [PPO] cycle 8/12  pg=0.0024  ent=1.2400  mean_reward=-0.0091  eval_mean_reward=nan  t=2516s
+09:35:05 INFO    Best validation score -0.0091 → saved outputs/phase1_20260531_085133/seed0/hetero_ppo.pt
+09:40:27 INFO  [PPO] cycle 9/12  pg=0.0008  ent=1.2400  mean_reward=-0.0094  eval_mean_reward=nan  t=2839s
+09:44:58 INFO  [PPO] cycle 10/12  pg=0.0011  ent=1.2400  mean_reward=-0.0094  eval_mean_reward=nan  t=3110s
+09:49:10 INFO  [PPO] cycle 11/12  pg=-0.0004  ent=1.2400  mean_reward=-0.0094  eval_mean_reward=nan  t=3361s
+09:53:23 INFO  [PPO] cycle 12/12  pg=-0.0017  ent=1.2400  mean_reward=-0.0099  eval_mean_reward=nan  t=3615s
+09:53:23 INFO    Final model saved → outputs/phase1_20260531_085133/seed0/hetero_ppo_final.pt
+[train_one] PPO done -> outputs/phase1_20260531_085133/seed0/hetero_ppo.pt

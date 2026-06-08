@@ -1,0 +1,56 @@
+{"mol": "qm9_gdb_9", "mode": "gradient", "n_ops": 6, "err_mHa": 0.5207886946152485, "chem": true, "nfev": 28, "sel_cost": 141, "pool": 26, "t": 1.8386261463165283}
+11:49:06 INFO  Loaded /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/seed0/hetero_ppo.pt  missing=0  unexpected=0
+/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/site-packages/pennylane/_grad/grad.py:259: PennyLaneDeprecationWarning: argnum in qml.grad has been renamed to argnums to match jax and catalyst.
+  warnings.warn(
+{"mol": "qm9_gdb_9", "mode": "policy", "n_ops": 17, "err_mHa": 0.12613733919408787, "chem": true, "nfev": 72, "sel_cost": 17, "pool": 30, "t": 1.4684317111968994}
+{"mol": "qm9_gdb_9", "mode": "random", "n_ops": 22, "err_mHa": 0.21918914258378663, "chem": true, "nfev": 100, "sel_cost": 22, "pool": 26, "t": 1.946864366531372}
+{"mol": "qm9_gdb_10", "mode": "gradient", "n_ops": 2, "err_mHa": 1.3353419976738223, "chem": true, "nfev": 8, "sel_cost": 51, "pool": 26, "t": 0.6548964977264404}
+11:49:13 INFO  Loaded /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/seed0/hetero_ppo.pt  missing=0  unexpected=0
+{"mol": "qm9_gdb_10", "mode": "policy", "n_ops": 18, "err_mHa": 1.252050198957022, "chem": true, "nfev": 58, "sel_cost": 18, "pool": 30, "t": 1.2303903102874756}
+{"mol": "qm9_gdb_10", "mode": "random", "n_ops": 13, "err_mHa": 1.2548087612032077, "chem": true, "nfev": 45, "sel_cost": 13, "pool": 26, "t": 0.918083906173706}
+{"mol": "qm9_gdb_11", "mode": "gradient", "n_ops": 1, "err_mHa": 0.7041642269030035, "chem": true, "nfev": 4, "sel_cost": 26, "pool": 26, "t": 0.34856081008911133}
+11:49:19 INFO  Loaded /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/seed0/hetero_ppo.pt  missing=0  unexpected=0
+{"mol": "qm9_gdb_11", "mode": "policy", "n_ops": 4, "err_mHa": 0.6817476445917237, "chem": true, "nfev": 16, "sel_cost": 4, "pool": 30, "t": 0.33165788650512695}
+{"mol": "qm9_gdb_11", "mode": "random", "n_ops": 13, "err_mHa": 0.4637918764274218, "chem": true, "nfev": 39, "sel_cost": 13, "pool": 26, "t": 0.7584404945373535}
+{"mol": "qm9_gdb_12", "mode": "gradient", "n_ops": 3, "err_mHa": 1.4608938123501503, "chem": true, "nfev": 13, "sel_cost": 75, "pool": 26, "t": 0.9943606853485107}
+11:49:24 INFO  Loaded /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/seed0/hetero_ppo.pt  missing=0  unexpected=0
+{"mol": "qm9_gdb_12", "mode": "policy", "n_ops": 8, "err_mHa": 1.5680685962706775, "chem": true, "nfev": 30, "sel_cost": 8, "pool": 30, "t": 0.8644254207611084}
+{"mol": "qm9_gdb_12", "mode": "random", "n_ops": 13, "err_mHa": 1.0329778951359003, "chem": true, "nfev": 43, "sel_cost": 13, "pool": 26, "t": 0.8445398807525635}
+{"mol": "qm9_gdb_13", "mode": "gradient", "n_ops": 2, "err_mHa": 1.3702544375462367, "chem": true, "nfev": 9, "sel_cost": 51, "pool": 26, "t": 0.663644552230835}
+11:49:29 INFO  Loaded /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/seed0/hetero_ppo.pt  missing=0  unexpected=0
+{"mol": "qm9_gdb_13", "mode": "policy", "n_ops": 17, "err_mHa": 0.254689653544915, "chem": true, "nfev": 71, "sel_cost": 17, "pool": 30, "t": 1.5069217681884766}
+{"mol": "qm9_gdb_13", "mode": "random", "n_ops": 5, "err_mHa": 1.2562849535129317, "chem": true, "nfev": 17, "sel_cost": 5, "pool": 26, "t": 0.35745763778686523}
+{"mol": "qm9_gdb_14", "mode": "gradient", "n_ops": 1, "err_mHa": 0.6886265241234923, "chem": true, "nfev": 4, "sel_cost": 26, "pool": 26, "t": 0.346904993057251}
+11:49:35 INFO  Loaded /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/seed0/hetero_ppo.pt  missing=0  unexpected=0
+{"mol": "qm9_gdb_14", "mode": "policy", "n_ops": 1, "err_mHa": 1.3102081844920122, "chem": true, "nfev": 2, "sel_cost": 1, "pool": 30, "t": 0.04286837577819824}
+{"mol": "qm9_gdb_14", "mode": "random", "n_ops": 1, "err_mHa": 1.3013956146039618, "chem": true, "nfev": 3, "sel_cost": 1, "pool": 26, "t": 0.07468152046203613}
+{"mol": "qm9_gdb_15", "mode": "gradient", "n_ops": 1, "err_mHa": 1.1887160655135176, "chem": true, "nfev": 4, "sel_cost": 26, "pool": 26, "t": 0.35289573669433594}
+11:49:38 INFO  Loaded /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/seed0/hetero_ppo.pt  missing=0  unexpected=0
+{"mol": "qm9_gdb_15", "mode": "policy", "n_ops": 3, "err_mHa": 0.8998161661963877, "chem": true, "nfev": 13, "sel_cost": 3, "pool": 30, "t": 0.28737878799438477}
+{"mol": "qm9_gdb_15", "mode": "random", "n_ops": 4, "err_mHa": 1.1770814650731154, "chem": true, "nfev": 10, "sel_cost": 4, "pool": 26, "t": 0.23780274391174316}
+{"mol": "qm9_gdb_16", "mode": "gradient", "n_ops": 1, "err_mHa": 0.9100859501813829, "chem": true, "nfev": 4, "sel_cost": 26, "pool": 26, "t": 0.3127453327178955}
+11:49:42 INFO  Loaded /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/seed0/hetero_ppo.pt  missing=0  unexpected=0
+{"mol": "qm9_gdb_16", "mode": "policy", "n_ops": 4, "err_mHa": 0.8401442899383937, "chem": true, "nfev": 14, "sel_cost": 4, "pool": 30, "t": 0.28998661041259766}
+{"mol": "qm9_gdb_16", "mode": "random", "n_ops": 5, "err_mHa": 1.5764830990434575, "chem": true, "nfev": 15, "sel_cost": 5, "pool": 26, "t": 0.2937319278717041}
+{"mol": "qm9_gdb_17", "mode": "gradient", "n_ops": 1, "err_mHa": 0.6273003561148016, "chem": true, "nfev": 4, "sel_cost": 26, "pool": 26, "t": 0.37666916847229004}
+11:49:46 INFO  Loaded /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/seed0/hetero_ppo.pt  missing=0  unexpected=0
+{"mol": "qm9_gdb_17", "mode": "policy", "n_ops": 4, "err_mHa": 0.5428509037983531, "chem": true, "nfev": 14, "sel_cost": 4, "pool": 30, "t": 0.2949094772338867}
+{"mol": "qm9_gdb_17", "mode": "random", "n_ops": 5, "err_mHa": 1.5903460996753438, "chem": true, "nfev": 13, "sel_cost": 5, "pool": 26, "t": 0.2650270462036133}
+{"mol": "qm9_gdb_18", "mode": "gradient", "n_ops": 1, "err_mHa": 0.5937221700946793, "chem": true, "nfev": 4, "sel_cost": 26, "pool": 26, "t": 0.33392882347106934}
+11:49:50 INFO  Loaded /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/seed0/hetero_ppo.pt  missing=0  unexpected=0
+{"mol": "qm9_gdb_18", "mode": "policy", "n_ops": 7, "err_mHa": 0.5937221677356774, "chem": true, "nfev": 11, "sel_cost": 7, "pool": 30, "t": 0.23399019241333008}
+{"mol": "qm9_gdb_18", "mode": "random", "n_ops": 13, "err_mHa": 0.4928327122115661, "chem": true, "nfev": 31, "sel_cost": 13, "pool": 26, "t": 0.6212239265441895}
+{"mol": "qm9_gdb_19", "mode": "gradient", "n_ops": 1, "err_mHa": 0.9784673744661632, "chem": true, "nfev": 4, "sel_cost": 26, "pool": 26, "t": 0.36260056495666504}
+11:49:55 INFO  Loaded /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/seed0/hetero_ppo.pt  missing=0  unexpected=0
+{"mol": "qm9_gdb_19", "mode": "policy", "n_ops": 4, "err_mHa": 0.8391336407669314, "chem": true, "nfev": 19, "sel_cost": 4, "pool": 30, "t": 0.42167091369628906}
+{"mol": "qm9_gdb_19", "mode": "random", "n_ops": 13, "err_mHa": 0.5259284617409321, "chem": true, "nfev": 59, "sel_cost": 13, "pool": 26, "t": 1.1673626899719238}
+{"mol": "qm9_gdb_20", "mode": "gradient", "n_ops": 1, "err_mHa": 0.27067112654322045, "chem": true, "nfev": 4, "sel_cost": 26, "pool": 26, "t": 0.33172130584716797}
+11:50:00 INFO  Loaded /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/seed0/hetero_ppo.pt  missing=0  unexpected=0
+{"mol": "qm9_gdb_20", "mode": "policy", "n_ops": 2, "err_mHa": 0.2706710368158838, "chem": true, "nfev": 7, "sel_cost": 2, "pool": 30, "t": 0.14658880233764648}
+{"mol": "qm9_gdb_20", "mode": "random", "n_ops": 13, "err_mHa": 0.17549535775174263, "chem": true, "nfev": 43, "sel_cost": 13, "pool": 26, "t": 1.026848316192627}
+
+=== AGGREGATE ===
+gradient : chem-acc 12/12  mean_ops=1.8  mean_sel_cost=44  mean_t=0.6s
+policy   : chem-acc 12/12  mean_ops=7.4  mean_sel_cost=7  mean_t=0.6s
+random   : chem-acc 12/12  mean_ops=10.0  mean_sel_cost=10  mean_t=0.7s
+Wrote outputs/phase1_20260531_085133/adapt_44.json

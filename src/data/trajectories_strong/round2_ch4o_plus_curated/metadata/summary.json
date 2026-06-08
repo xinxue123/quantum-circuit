@@ -1,0 +1,54 @@
+{
+  "uses_ppo_rollouts": false,
+  "source": "offline_adapt_vqe",
+  "rows": [
+    {
+      "mol": "CH4O",
+      "trajectory_id": 3,
+      "n_steps": 15,
+      "final_energy": -106.9386393138367,
+      "reference_energy": -106.94295620430049,
+      "final_error_mha": 4.316890463783807,
+      "success_1p6mha": false,
+      "optimizer_method": "BFGS",
+      "optimizer_maxiter": 160,
+      "optimizer_nit": 8,
+      "optimizer_success": true,
+      "optimizer_message": "Optimization terminated successfully.",
+      "input_dir": "src/data/trajectories_curated/curated_train",
+      "trajectory_rank": 0
+    },
+    {
+      "mol": "CH4O",
+      "trajectory_id": 4,
+      "n_steps": 15,
+      "final_energy": -106.93863931380379,
+      "reference_energy": -106.94295620430049,
+      "final_error_mha": 4.316890496696146,
+      "success_1p6mha": false,
+      "optimizer_method": "BFGS",
+      "optimizer_maxiter": 160,
+      "optimizer_nit": 7,
+      "optimizer_success": true,
+      "optimizer_message": "Optimization terminated successfully.",
+      "input_dir": "src/data/trajectories_curated/curated_train",
+      "trajectory_rank": 1
+    },
+    {
+      "mol": "CH4O",
+      "trajectory_id": 0,
+      "n_steps": 15,
+      "final_energy": -106.93863931379059,
+      "reference_energy": -106.94295620430049,
+      "final_error_mha": 4.31689050989803,
+      "success_1p6mha": false,
+      "optimizer_method": "BFGS",
+      "optimizer_maxiter": 160,
+      "optimizer_nit": 6,
+      "optimizer_success": true,
+      "optimizer_message": "Optimization terminated successfully.",
+      "input_dir": "src/data/trajectories_curated/curated_train",
+      "trajectory_rank": 2
+    }
+  ]
+}

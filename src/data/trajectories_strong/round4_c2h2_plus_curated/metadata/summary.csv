@@ -1,0 +1,5 @@
+final_energy,final_error_mha,input_dir,mol,n_steps,optimizer_maxiter,optimizer_message,optimizer_method,optimizer_nit,optimizer_success,reference_energy,success_1p6mha,trajectory_id,trajectory_rank
+-67.64466056804292,0.5771426535403634,src/data/trajectories_adapt_strong_round4_c2h2_min24,C2H2,24,400,Optimization terminated successfully.,BFGS,7,True,-67.64523771069646,True,0,0
+-67.64320933479242,2.0283759040466975,src/data/trajectories_adapt_strong_round3_c2h2_min18,C2H2,18,400,Optimization terminated successfully.,BFGS,9,True,-67.64523771069646,False,0,1
+-67.6412594346492,3.978276047263307,src/data/trajectories_adapt_strong_round1_hard,C2H2,10,400,Optimization terminated successfully.,BFGS,9,True,-67.64523771069646,False,0,2
+-67.62142240067091,23.81531002555448,src/data/trajectories_curated/curated_train,C2H2,15,400,Optimization terminated successfully.,BFGS,46,True,-67.64523771069646,False,20,3

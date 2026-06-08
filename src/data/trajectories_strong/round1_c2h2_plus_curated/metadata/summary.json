@@ -1,0 +1,38 @@
+{
+  "uses_ppo_rollouts": false,
+  "source": "offline_adapt_vqe",
+  "rows": [
+    {
+      "mol": "C2H2",
+      "trajectory_id": 0,
+      "n_steps": 10,
+      "final_energy": -67.64125943461003,
+      "reference_energy": -67.64523771069646,
+      "final_error_mha": 3.978276086428423,
+      "success_1p6mha": false,
+      "optimizer_method": "BFGS",
+      "optimizer_maxiter": 160,
+      "optimizer_nit": 8,
+      "optimizer_success": true,
+      "optimizer_message": "Optimization terminated successfully.",
+      "input_dir": "src/data/trajectories_adapt_strong_round1_hard",
+      "trajectory_rank": 0
+    },
+    {
+      "mol": "C2H2",
+      "trajectory_id": 20,
+      "n_steps": 15,
+      "final_energy": -67.62142128708791,
+      "reference_energy": -67.64523771069646,
+      "final_error_mha": 23.816423608550963,
+      "success_1p6mha": false,
+      "optimizer_method": "BFGS",
+      "optimizer_maxiter": 160,
+      "optimizer_nit": 29,
+      "optimizer_success": true,
+      "optimizer_message": "Optimization terminated successfully.",
+      "input_dir": "src/data/trajectories_curated/curated_train",
+      "trajectory_rank": 1
+    }
+  ]
+}

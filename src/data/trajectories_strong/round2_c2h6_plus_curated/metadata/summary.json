@@ -1,0 +1,38 @@
+{
+  "uses_ppo_rollouts": false,
+  "source": "offline_adapt_vqe",
+  "rows": [
+    {
+      "mol": "C2H6",
+      "trajectory_id": 1,
+      "n_steps": 2,
+      "final_energy": -71.10653756777214,
+      "reference_energy": -71.1209041719627,
+      "final_error_mha": 14.366604190570342,
+      "success_1p6mha": false,
+      "optimizer_method": "BFGS",
+      "optimizer_maxiter": 160,
+      "optimizer_nit": 3,
+      "optimizer_success": true,
+      "optimizer_message": "Optimization terminated successfully.",
+      "input_dir": "src/data/trajectories_adapt_strong_round2_hard_pool24",
+      "trajectory_rank": 0
+    },
+    {
+      "mol": "C2H6",
+      "trajectory_id": 0,
+      "n_steps": 1,
+      "final_energy": -71.10529628099813,
+      "reference_energy": -71.1209041719627,
+      "final_error_mha": 15.607890964574267,
+      "success_1p6mha": false,
+      "optimizer_method": "BFGS",
+      "optimizer_maxiter": 160,
+      "optimizer_nit": 2,
+      "optimizer_success": true,
+      "optimizer_message": "Optimization terminated successfully.",
+      "input_dir": "src/data/trajectories_adapt_strong_round2_hard_pool24",
+      "trajectory_rank": 1
+    }
+  ]
+}

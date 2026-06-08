@@ -1,0 +1,142 @@
+[
+  {
+    "mol": "H2O",
+    "method": "DQAS-style(ours)",
+    "n_ops": 2,
+    "err_mHa": 0.174,
+    "chem": true,
+    "sel_cost": 965,
+    "pool": 26,
+    "t": 6.7
+  },
+  {
+    "mol": "H2O",
+    "method": "gradient",
+    "n_ops": 1,
+    "err_mHa": 1.166,
+    "chem": true,
+    "sel_cost": 26,
+    "pool": 26
+  },
+  {
+    "mol": "H2O",
+    "method": "graph",
+    "n_ops": 1,
+    "err_mHa": 1.166,
+    "chem": true,
+    "sel_cost": 1,
+    "pool": 26
+  },
+  {
+    "mol": "CH4",
+    "method": "DQAS-style(ours)",
+    "n_ops": 3,
+    "err_mHa": 3.152,
+    "chem": false,
+    "sel_cost": 967,
+    "pool": 26,
+    "t": 20.2
+  },
+  {
+    "mol": "CH4",
+    "method": "gradient",
+    "n_ops": 5,
+    "err_mHa": 1.468,
+    "chem": true,
+    "sel_cost": 120,
+    "pool": 26
+  },
+  {
+    "mol": "CH4",
+    "method": "graph",
+    "n_ops": 5,
+    "err_mHa": 1.468,
+    "chem": true,
+    "sel_cost": 5,
+    "pool": 26
+  },
+  {
+    "mol": "NH3",
+    "method": "DQAS-style(ours)",
+    "n_ops": 3,
+    "err_mHa": 0.327,
+    "chem": true,
+    "sel_cost": 968,
+    "pool": 26,
+    "t": 12.5
+  },
+  {
+    "mol": "NH3",
+    "method": "gradient",
+    "n_ops": 1,
+    "err_mHa": 1.38,
+    "chem": true,
+    "sel_cost": 26,
+    "pool": 26
+  },
+  {
+    "mol": "NH3",
+    "method": "graph",
+    "n_ops": 1,
+    "err_mHa": 1.38,
+    "chem": true,
+    "sel_cost": 1,
+    "pool": 26
+  },
+  {
+    "mol": "H2S",
+    "method": "DQAS-style(ours)",
+    "n_ops": 1,
+    "err_mHa": 2.923,
+    "chem": false,
+    "sel_cost": 964,
+    "pool": 26,
+    "t": 4.9
+  },
+  {
+    "mol": "H2S",
+    "method": "gradient",
+    "n_ops": 2,
+    "err_mHa": 0.37,
+    "chem": true,
+    "sel_cost": 51,
+    "pool": 26
+  },
+  {
+    "mol": "H2S",
+    "method": "graph",
+    "n_ops": 2,
+    "err_mHa": 0.37,
+    "chem": true,
+    "sel_cost": 2,
+    "pool": 26
+  },
+  {
+    "mol": "CH3F",
+    "method": "DQAS-style(ours)",
+    "n_ops": 2,
+    "err_mHa": 1.631,
+    "chem": false,
+    "sel_cost": 965,
+    "pool": 26,
+    "t": 22.4
+  },
+  {
+    "mol": "CH3F",
+    "method": "gradient",
+    "n_ops": 2,
+    "err_mHa": 1.142,
+    "chem": true,
+    "sel_cost": 51,
+    "pool": 26
+  },
+  {
+    "mol": "CH3F",
+    "method": "graph",
+    "n_ops": 2,
+    "err_mHa": 1.142,
+    "chem": true,
+    "sel_cost": 2,
+    "pool": 26
+  }
+]

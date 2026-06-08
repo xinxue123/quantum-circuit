@@ -1,0 +1,127 @@
+07:57:46 INFO  Output dir: /home/ucas/workspace/QC_base_graph/outputs/ablation_2026-05-31_07-57-46
+07:57:46 INFO  
+============================================================
+07:57:46 INFO  BC Training: hetero (hetero_mode=True)
+07:57:46 INFO  ============================================================
+07:57:52 INFO  ADAPTTrajectoryDataset: 470 total samples from 6 molecule files | per-mol: {'H2': 30, 'LiH': 30, 'CH4': 180, 'H2O': 60, 'HF': 48, 'NH3': 122}
+07:57:53 INFO  ADAPTTrajectoryDataset: 2585 total samples from 25 molecule files | per-mol: {'H2': 30, 'HCl': 6, 'LiH': 30, 'CH3Cl': 90, 'CH3F': 90, 'CH4': 180, 'H2O': 60, 'H2S': 23, 'HF': 48, 'NH3': 122, 'PH3': 90, 'C2H2_6e': 71, 'C2H2': 166, 'C2H4': 166, 'CH2O': 129, 'CH4O': 300, 'CH4_10e': 96, 'CO2': 88, 'CO': 241, 'H2CO': 96, 'H2O_10e': 96, 'HCOOH': 96, 'HF_10e': 96, 'N2': 79, 'O3': 96}
+07:57:53 WARNING  BCTrainer forcing num_workers=0 because PyG graph collation in worker subprocesses is unstable in this setup
+07:57:54 INFO  Epoch 1/2: loss=3.1441 gate=0.5972 ce=1.4677 phi=0.3295 ent=1.1066
+07:57:54 INFO    val_loss=2.7475
+07:57:54 INFO    ★ new best val_loss=2.7475
+07:57:54 INFO  Epoch 2/2: loss=2.6559 gate=0.1798 ce=1.5093 phi=0.0110 ent=1.0961
+07:57:54 INFO    val_loss=2.3688
+07:57:54 INFO    ★ new best val_loss=2.3688
+07:57:54 INFO  Final checkpoint → /home/ucas/workspace/QC_base_graph/outputs/ablation_2026-05-31_07-57-46/hetero_bc.pt
+07:57:54 INFO  BC history saved → /home/ucas/workspace/QC_base_graph/outputs/ablation_2026-05-31_07-57-46/hetero_bc_history.json
+07:57:54 INFO  
+============================================================
+07:57:54 INFO  BC Training: homo (hetero_mode=False)
+07:57:54 INFO  ============================================================
+07:58:00 INFO  ADAPTTrajectoryDataset: 470 total samples from 6 molecule files | per-mol: {'H2': 30, 'LiH': 30, 'CH4': 180, 'H2O': 60, 'HF': 48, 'NH3': 122}
+07:58:01 INFO  ADAPTTrajectoryDataset: 2585 total samples from 25 molecule files | per-mol: {'H2': 30, 'HCl': 6, 'LiH': 30, 'CH3Cl': 90, 'CH3F': 90, 'CH4': 180, 'H2O': 60, 'H2S': 23, 'HF': 48, 'NH3': 122, 'PH3': 90, 'C2H2_6e': 71, 'C2H2': 166, 'C2H4': 166, 'CH2O': 129, 'CH4O': 300, 'CH4_10e': 96, 'CO2': 88, 'CO': 241, 'H2CO': 96, 'H2O_10e': 96, 'HCOOH': 96, 'HF_10e': 96, 'N2': 79, 'O3': 96}
+07:58:01 WARNING  BCTrainer forcing num_workers=0 because PyG graph collation in worker subprocesses is unstable in this setup
+07:58:01 INFO  Epoch 1/2: loss=3.1690 gate=0.5079 ce=1.6257 phi=0.1078 ent=1.2883
+07:58:01 INFO    val_loss=2.4412
+07:58:01 INFO    ★ new best val_loss=2.4412
+07:58:01 INFO  Epoch 2/2: loss=2.4753 gate=0.1438 ce=1.4324 phi=0.0050 ent=1.0717
+07:58:01 INFO    val_loss=2.8417
+07:58:01 INFO    no improvement (1/10)
+07:58:01 INFO  Final checkpoint → /home/ucas/workspace/QC_base_graph/outputs/ablation_2026-05-31_07-57-46/homo_bc.pt
+07:58:01 INFO  BC history saved → /home/ucas/workspace/QC_base_graph/outputs/ablation_2026-05-31_07-57-46/homo_bc_history.json
+07:58:01 INFO  
+============================================================
+Evaluation
+============================================================
+07:58:01 INFO  Loaded /home/ucas/workspace/QC_base_graph/outputs/ablation_2026-05-31_07-57-46/hetero_bc.pt  missing=0  unexpected=0
+07:58:01 INFO  
+[hetero] Evaluating …
+/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/site-packages/pennylane/_grad/grad.py:259: PennyLaneDeprecationWarning: argnum in qml.grad has been renamed to argnums to match jax and catalyst.
+  warnings.warn(
+07:58:16 INFO    H2          reward=-0.4400  ΔE=0.0096  success=0.00
+07:58:49 INFO    LiH         reward=-0.0298  ΔE=0.0027  success=0.00
+07:59:09 INFO    HF          reward=-0.0423  ΔE=0.0010  success=0.00
+07:59:42 INFO    H2O         reward=-0.0027  ΔE=0.0026  success=0.00
+08:00:32 INFO    NH3         reward= 0.0789  ΔE=0.0020  success=0.00
+08:02:00 INFO    CH4         reward= 0.0786  ΔE=0.0033  success=0.00
+08:09:19 INFO    C2H6        reward= 0.0791  ΔE=0.0020  success=0.00
+08:22:54 INFO    CH3OH       reward= 0.0793  ΔE=0.0002  success=0.00
+08:27:35 INFO    CH3F        reward= 0.0797  ΔE=0.0035  success=0.00
+08:31:15 INFO    HCl         reward=-0.0605  ΔE=0.0009  success=0.00
+08:33:45 INFO    H2S         reward=-0.0005  ΔE=0.0081  success=0.00
+08:37:20 INFO    PH3         reward= 0.0799  ΔE=0.0093  success=0.00
+08:40:39 INFO    CH3Cl       reward= 0.0799  ΔE=0.0014  success=0.00
+08:44:39 INFO    O3          reward= 0.0799  ΔE=0.0199  success=1.00
+08:58:22 INFO    HCOOH       reward= 0.0796  ΔE=0.0001  success=0.00
+09:05:24 INFO    H2CO        reward= 0.0793  ΔE=0.0009  success=0.00
+09:10:47 INFO    C2H2_6e     reward= 0.0791  ΔE=0.0015  success=0.00
+09:15:25 INFO    CH4_10e     reward= 0.0785  ΔE=0.0047  success=0.00
+09:19:00 INFO    H2O_10e     reward=-0.0224  ΔE=0.0016  success=0.00
+09:22:34 INFO    HF_10e      reward=-0.0223  ΔE=0.0019  success=0.00
+09:22:35 INFO  Loaded /home/ucas/workspace/QC_base_graph/outputs/ablation_2026-05-31_07-57-46/homo_bc.pt  missing=0  unexpected=0
+09:22:35 INFO  
+[homo] Evaluating …
+09:25:20 INFO    H2          reward=-0.3181  ΔE=0.0096  success=0.00
+09:28:48 INFO    LiH         reward=-0.0272  ΔE=0.0027  success=0.00
+09:31:54 INFO    HF          reward=-0.0424  ΔE=0.0010  success=0.00
+09:35:20 INFO    H2O         reward=-0.0025  ΔE=0.0026  success=0.00
+09:39:12 INFO    NH3         reward= 0.0795  ΔE=0.0020  success=0.00
+09:43:48 INFO    CH4         reward= 0.0792  ΔE=0.0033  success=0.00
+09:54:38 INFO    C2H6        reward= 0.0794  ΔE=0.0033  success=0.00
+10:06:53 INFO    CH3OH       reward= 0.0795  ΔE=0.0006  success=0.00
+10:08:10 INFO    CH3F        reward= 0.0798  ΔE=0.0012  success=0.00
+10:08:26 INFO    HCl         reward=-0.0606  ΔE=0.0009  success=0.00
+10:09:02 INFO    H2S         reward=-0.0002  ΔE=0.0081  success=0.00
+10:09:53 INFO    PH3         reward= 0.0800  ΔE=0.0072  success=0.00
+10:10:44 INFO    CH3Cl       reward= 0.0799  ΔE=0.0010  success=0.00
+10:14:18 INFO    O3          reward= 0.0800  ΔE=0.0197  success=1.00
+10:24:24 INFO    HCOOH       reward= 0.0799  ΔE=0.0063  success=0.00
+10:27:58 INFO    H2CO        reward= 0.0795  ΔE=0.0025  success=0.00
+10:30:14 INFO    C2H2_6e     reward= 0.0793  ΔE=0.0008  success=0.00
+10:31:43 INFO    CH4_10e     reward= 0.0791  ΔE=0.0047  success=0.00
+10:32:22 INFO    H2O_10e     reward=-0.0226  ΔE=0.0016  success=0.00
+10:32:59 INFO    HF_10e      reward=-0.0227  ΔE=0.0019  success=0.00
+10:32:59 INFO  
+============================================================
+Ablation Summary
+============================================================
+Molecule     hetero_reward   homo_reward  hetero_success  homo_success
+----------------------------------------------------------------------
+C2H2_6e             0.0791        0.0793            0.00          0.00
+C2H6                0.0791        0.0794            0.00          0.00
+CH3Cl               0.0799        0.0799            0.00          0.00
+CH3F                0.0797        0.0798            0.00          0.00
+CH3OH               0.0793        0.0795            0.00          0.00
+CH4                 0.0786        0.0792            0.00          0.00
+CH4_10e             0.0785        0.0791            0.00          0.00
+H2                 -0.4400       -0.3181            0.00          0.00
+H2CO                0.0793        0.0795            0.00          0.00
+H2O                -0.0027       -0.0025            0.00          0.00
+H2O_10e            -0.0224       -0.0226            0.00          0.00
+H2S                -0.0005       -0.0002            0.00          0.00
+HCOOH               0.0796        0.0799            0.00          0.00
+HCl                -0.0605       -0.0606            0.00          0.00
+HF                 -0.0423       -0.0424            0.00          0.00
+HF_10e             -0.0223       -0.0227            0.00          0.00
+LiH                -0.0298       -0.0272            0.00          0.00
+NH3                 0.0789        0.0795            0.00          0.00
+O3                  0.0799        0.0800            1.00          1.00
+PH3                 0.0799        0.0800            0.00          0.00
+  C2H6: Δreward=-0.0003  Δsuccess=+0.00
+  CH3OH: Δreward=-0.0002  Δsuccess=+0.00
+  CH3F: Δreward=-0.0001  Δsuccess=+0.00
+  HCl: Δreward=+0.0000  Δsuccess=+0.00
+  H2S: Δreward=-0.0003  Δsuccess=+0.00
+  PH3: Δreward=-0.0000  Δsuccess=+0.00
+  CH3Cl: Δreward=-0.0000  Δsuccess=+0.00
+  O3: Δreward=-0.0000  Δsuccess=+0.00
+  HCOOH: Δreward=-0.0003  Δsuccess=+0.00
+  H2CO: Δreward=-0.0002  Δsuccess=+0.00
+  C2H2_6e: Δreward=-0.0001  Δsuccess=+0.00
+  CH4_10e: Δreward=-0.0006  Δsuccess=+0.00
+  H2O_10e: Δreward=+0.0002  Δsuccess=+0.00
+  HF_10e: Δreward=+0.0004  Δsuccess=+0.00
+10:32:59 INFO  Comparison saved → /home/ucas/workspace/QC_base_graph/outputs/ablation_2026-05-31_07-57-46/comparison.txt
+10:32:59 INFO  Full results → /home/ucas/workspace/QC_base_graph/outputs/ablation_2026-05-31_07-57-46/full_results.json
+10:32:59 INFO  
+Done. All outputs in /home/ucas/workspace/QC_base_graph/outputs/ablation_2026-05-31_07-57-46

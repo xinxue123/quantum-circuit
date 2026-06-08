@@ -1,0 +1,24 @@
+======================================================================
+PPO Fine-tuning for VQE Quantum Circuit Discovery
+======================================================================
+  Checkpoint : homo_bc_26mol.pt
+  Cycles     : 30
+  Episodes/mol/cycle: 3
+  Device     : cuda:0
+  Molecules  : ['H2O CH4 CH2O H3N CHN C2H2']
+
+Loading BC checkpoint...
+Detected hetero_mode=True from checkpoint
+
+Starting PPO fine-tuning for 30 cycles...
+======================================================================
+Traceback (most recent call last):
+  File "/home/ucas/workspace/QC_base_graph/src/model/run_ppo_finetune.py", line 496, in <module>
+    main()
+  File "/home/ucas/workspace/QC_base_graph/src/model/run_ppo_finetune.py", line 444, in main
+    env, _ = build_env(mol_name, max_steps=args.max_steps, is_eval=False)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ucas/workspace/QC_base_graph/src/model/run_ppo_finetune.py", line 55, in build_env
+    mol = MOLECULE_DB[mol_name]
+          ~~~~~~~~~~~^^^^^^^^^^
+KeyError: 'H2O CH4 CH2O H3N CHN C2H2'

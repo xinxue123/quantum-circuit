@@ -1,0 +1,114 @@
+[
+ {
+  "mol": "qm9_gdb_10_66",
+  "set_ops": 14,
+  "set_chem": true,
+  "coup_ops": 14,
+  "coup_chem": true
+ },
+ {
+  "mol": "qm9_gdb_178_66",
+  "set_ops": 9,
+  "set_chem": true,
+  "coup_ops": 9,
+  "coup_chem": true
+ },
+ {
+  "mol": "qm9_gdb_180_66",
+  "set_ops": 2,
+  "set_chem": true,
+  "coup_ops": 2,
+  "coup_chem": true
+ },
+ {
+  "mol": "qm9_gdb_182_66",
+  "set_ops": 8,
+  "set_chem": true,
+  "coup_ops": 8,
+  "coup_chem": true
+ },
+ {
+  "mol": "qm9_gdb_197_66",
+  "set_ops": 3,
+  "set_chem": true,
+  "coup_ops": 3,
+  "coup_chem": true
+ },
+ {
+  "mol": "qm9_gdb_21993_66",
+  "set_ops": 4,
+  "set_chem": true,
+  "coup_ops": 4,
+  "coup_chem": true
+ },
+ {
+  "mol": "qm9_gdb_21995_66",
+  "set_ops": 1,
+  "set_chem": true,
+  "coup_ops": 1,
+  "coup_chem": true
+ },
+ {
+  "mol": "qm9_gdb_22_66",
+  "set_ops": 2,
+  "set_chem": true,
+  "coup_ops": 2,
+  "coup_chem": true
+ },
+ {
+  "mol": "qm9_gdb_3965_66",
+  "set_ops": 1,
+  "set_chem": true,
+  "coup_ops": 1,
+  "coup_chem": true
+ },
+ {
+  "mol": "qm9_gdb_3979_66",
+  "set_ops": 17,
+  "set_chem": true,
+  "coup_ops": 20,
+  "coup_chem": true
+ },
+ {
+  "mol": "qm9_gdb_4092_66",
+  "set_ops": 7,
+  "set_chem": true,
+  "coup_ops": 11,
+  "coup_chem": true
+ },
+ {
+  "mol": "qm9_gdb_4098_66",
+  "set_ops": 7,
+  "set_chem": true,
+  "coup_ops": 7,
+  "coup_chem": true
+ },
+ {
+  "mol": "qm9_gdb_59_66",
+  "set_ops": 23,
+  "set_chem": true,
+  "coup_ops": 15,
+  "coup_chem": true
+ },
+ {
+  "mol": "qm9_gdb_62_66",
+  "set_ops": 6,
+  "set_chem": true,
+  "coup_ops": 6,
+  "coup_chem": true
+ },
+ {
+  "mol": "qm9_gdb_806_66",
+  "set_ops": 8,
+  "set_chem": true,
+  "coup_ops": 8,
+  "coup_chem": true
+ },
+ {
+  "mol": "qm9_gdb_808_66",
+  "set_ops": 2,
+  "set_chem": true,
+  "coup_ops": 2,
+  "coup_chem": true
+ }
+]

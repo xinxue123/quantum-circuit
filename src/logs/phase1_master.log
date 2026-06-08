@@ -1,0 +1,10 @@
+BASE=outputs/phase1_20260531_085133
+start=2026年 05月 31日 星期日 08:51:33 CST
+launched seed=0 variant=hetero gpu=0 pid=3720475 -> outputs/phase1_20260531_085133/seed0/train_hetero.log
+launched seed=0 variant=homo gpu=2 pid=3720477 -> outputs/phase1_20260531_085133/seed0/train_homo.log
+launched seed=1 variant=hetero gpu=0 pid=3720479 -> outputs/phase1_20260531_085133/seed1/train_hetero.log
+launched seed=1 variant=homo gpu=2 pid=3720481 -> outputs/phase1_20260531_085133/seed1/train_homo.log
+launched seed=2 variant=hetero gpu=0 pid=3720483 -> outputs/phase1_20260531_085133/seed2/train_hetero.log
+launched seed=2 variant=homo gpu=2 pid=3720485 -> outputs/phase1_20260531_085133/seed2/train_homo.log
+waiting for 6 training jobs...
+=== TRAINING DONE (failures=0) 2026年 05月 31日 星期日 09:53:57 CST ===

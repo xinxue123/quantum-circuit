@@ -1,0 +1,1 @@
+{"mol": "CH2O", "mode": "graph", "n_ops": 3, "err_mHa": 1.3209814275967346, "chem": true, "nfev": 11, "sel_cost": 3, "pool": 117, "t": 1.7745516300201416, "wall_s": 14.8, "basis": "cc-pvdz", "active": "(6,6)"}

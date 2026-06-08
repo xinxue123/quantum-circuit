@@ -1,0 +1,16 @@
+======================================================================
+PPO Fine-tuning for VQE Quantum Circuit Discovery
+======================================================================
+  Checkpoint : hetero_bc_new.pt
+  Cycles     : 50
+  Episodes/mol/cycle: 5
+  Device     : cuda:0
+  Molecules  : ['H2O', 'C2H2', 'CH4']
+
+Loading BC checkpoint...
+Detected hetero_mode=True from checkpoint
+
+Starting PPO fine-tuning for 50 cycles...
+======================================================================
+/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/site-packages/pennylane/_grad/grad.py:259: PennyLaneDeprecationWarning: argnum in qml.grad has been renamed to argnums to match jax and catalyst.
+  warnings.warn(

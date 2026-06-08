@@ -1,0 +1,68 @@
+[
+  {
+    "type": "SingleExcitation",
+    "phi": -0.04500601721655155,
+    "wires": [
+      0,
+      2
+    ],
+    "decision": [
+      [
+        [
+          0,
+          2
+        ],
+        0.0,
+        -0.0
+      ]
+    ],
+    "mol": "LiH",
+    "step": 0,
+    "energy": -7.6618767648017,
+    "delta_E": 0.0
+  },
+  {
+    "type": "SingleExcitation",
+    "phi": 0.08702458611082016,
+    "wires": [
+      0,
+      2
+    ],
+    "decision": [
+      [
+        [
+          0,
+          2
+        ],
+        0.0,
+        -0.0
+      ]
+    ],
+    "mol": "LiH",
+    "step": 0,
+    "energy": -7.661685160119381,
+    "delta_E": 0.0
+  },
+  {
+    "type": "SingleExcitation",
+    "phi": 0.12895227833720044,
+    "wires": [
+      0,
+      2
+    ],
+    "decision": [
+      [
+        [
+          0,
+          2
+        ],
+        0.0,
+        -0.0
+      ]
+    ],
+    "mol": "LiH",
+    "step": 0,
+    "energy": -7.661372797475007,
+    "delta_E": 0.0
+  }
+]

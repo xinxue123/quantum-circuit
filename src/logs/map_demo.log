@@ -1,0 +1,10 @@
+{"mol": "H2O", "mapping": "jordan_wigner", "nq": 8, "fci": -73.250614, "n_ops": 1, "err_mHa": 1.166, "chem": true}
+{"mol": "H2O", "mapping": "bravyi_kitaev", "nq": 8, "fci": -73.250614, "n_ops": 1, "err_mHa": 1.166, "chem": true}
+{"mol": "H2O", "mapping": "parity", "nq": 8, "fci": -73.250614, "n_ops": 1, "err_mHa": 1.166, "chem": true}
+{"mol": "LiH", "mapping": "jordan_wigner", "nq": 8, "fci": -7.664734, "n_ops": 1, "err_mHa": 1.4048, "chem": true}
+{"mol": "LiH", "mapping": "bravyi_kitaev", "nq": 8, "fci": -7.664734, "n_ops": 1, "err_mHa": 1.4048, "chem": true}
+{"mol": "LiH", "mapping": "parity", "nq": 8, "fci": -7.664734, "n_ops": 1, "err_mHa": 1.4048, "chem": true}
+{"mol": "NH3", "mapping": "jordan_wigner", "nq": 8, "fci": -53.167194, "n_ops": 1, "err_mHa": 1.3799, "chem": true}
+{"mol": "NH3", "mapping": "bravyi_kitaev", "nq": 8, "fci": -53.167194, "n_ops": 1, "err_mHa": 1.3799, "chem": true}
+{"mol": "NH3", "mapping": "parity", "nq": 8, "fci": -53.167194, "n_ops": 1, "err_mHa": 1.3799, "chem": true}
+WROTE map_demo.json

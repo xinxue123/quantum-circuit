@@ -1,0 +1,2 @@
+[2026-05-09 07:50:00,248][__main__][INFO] - [Scheduler] Cycle 0: ActLR=1.00e-06, CriLR=3.00e-05, Entropy=0.001, Beta_BC=0.1, KL_BC=None
+[2026-05-09 07:50:00,249][root][INFO] - CH4:0.3745401188473625

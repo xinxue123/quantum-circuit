@@ -1,0 +1,186 @@
+{
+  "results": {
+    "hetero": {
+      "CH2O": {
+        "reference": -107.61786089346384,
+        "hf_energy": -107.6092511,
+        "best_pre_opt_energy": -107.5462956,
+        "best_post_opt_energy": -107.6178376,
+        "err_pre_mHa": 71.56529346384843,
+        "err_post_mHa": 0.02329346384044584,
+        "chem_acc_pre": false,
+        "chem_acc_post": true,
+        "corr_recovery_post": 0.9972945386044095,
+        "n_eps": 1
+      },
+      "CO": {
+        "reference": -109.39088564614997,
+        "hf_energy": -109.3637309,
+        "best_pre_opt_energy": -109.340173,
+        "best_post_opt_energy": -109.3885977,
+        "err_pre_mHa": 50.71264614997517,
+        "err_post_mHa": 2.2879461499627496,
+        "chem_acc_pre": false,
+        "chem_acc_post": false,
+        "corr_recovery_post": 0.9157441525202823,
+        "n_eps": 1
+      },
+      "N2": {
+        "reference": -103.44680401060639,
+        "hf_energy": -103.4242879,
+        "best_pre_opt_energy": -103.3954706,
+        "best_post_opt_energy": -103.4466778,
+        "err_pre_mHa": 51.33341060638941,
+        "err_post_mHa": 0.12621060638196013,
+        "chem_acc_pre": false,
+        "chem_acc_post": true,
+        "corr_recovery_post": 0.9943946532956653,
+        "n_eps": 1
+      },
+      "C2H4": {
+        "reference": -72.37071465975495,
+        "hf_energy": -72.3483804,
+        "best_pre_opt_energy": -72.287017,
+        "best_post_opt_energy": -72.3667517,
+        "err_pre_mHa": 83.69765975494659,
+        "err_post_mHa": 3.962959754957751,
+        "chem_acc_pre": false,
+        "chem_acc_post": false,
+        "corr_recovery_post": 0.8225614012535896,
+        "n_eps": 1
+      },
+      "CH4O": {
+        "reference": -106.94295620430049,
+        "hf_energy": -106.926681,
+        "best_pre_opt_energy": -106.8730243,
+        "best_post_opt_energy": -106.9306168,
+        "err_pre_mHa": 69.93190430048912,
+        "err_post_mHa": 12.339404300490742,
+        "chem_acc_pre": false,
+        "chem_acc_post": false,
+        "corr_recovery_post": 0.24182799351259,
+        "n_eps": 1
+      },
+      "C2H6": {
+        "reference": -71.1209041719627,
+        "hf_energy": -71.1052963,
+        "best_pre_opt_energy": -71.0787787,
+        "best_post_opt_energy": -71.1109205,
+        "err_pre_mHa": 42.125471962705774,
+        "err_post_mHa": 9.983671962700669,
+        "chem_acc_pre": false,
+        "chem_acc_post": false,
+        "corr_recovery_post": 0.36034380685851475,
+        "n_eps": 1
+      },
+      "CO2": {
+        "reference": -178.3384250132545,
+        "hf_energy": -178.3021341,
+        "best_pre_opt_energy": -178.2092847,
+        "best_post_opt_energy": -178.3260297,
+        "err_pre_mHa": 129.1403132544815,
+        "err_post_mHa": 12.395313254501161,
+        "chem_acc_pre": false,
+        "chem_acc_post": false,
+        "corr_recovery_post": 0.658445816241267,
+        "n_eps": 1
+      }
+    },
+    "homo": {
+      "CH2O": {
+        "reference": -107.61786089346384,
+        "hf_energy": -107.6092511,
+        "best_pre_opt_energy": -107.5323062,
+        "best_post_opt_energy": -107.6178376,
+        "err_pre_mHa": 85.55469346384825,
+        "err_post_mHa": 0.02329346384044584,
+        "chem_acc_pre": false,
+        "chem_acc_post": true,
+        "corr_recovery_post": 0.9972945386044095,
+        "n_eps": 1
+      },
+      "CO": {
+        "reference": -109.39088564614997,
+        "hf_energy": -109.3637309,
+        "best_pre_opt_energy": -109.3248876,
+        "best_post_opt_energy": -109.3887526,
+        "err_pre_mHa": 65.9980461499714,
+        "err_post_mHa": 2.133046149964457,
+        "chem_acc_pre": false,
+        "chem_acc_post": false,
+        "corr_recovery_post": 0.9214484960314602,
+        "n_eps": 1
+      },
+      "N2": {
+        "reference": -103.44680401060639,
+        "hf_energy": -103.4242879,
+        "best_pre_opt_energy": -103.3324368,
+        "best_post_opt_energy": -103.4466778,
+        "err_pre_mHa": 114.36721060638888,
+        "err_post_mHa": 0.12621060638196013,
+        "chem_acc_pre": false,
+        "chem_acc_post": true,
+        "corr_recovery_post": 0.9943946532956653,
+        "n_eps": 1
+      },
+      "C2H4": {
+        "reference": -72.37071465975495,
+        "hf_energy": -72.3483804,
+        "best_pre_opt_energy": -72.2880255,
+        "best_post_opt_energy": -72.3679863,
+        "err_pre_mHa": 82.68915975494906,
+        "err_post_mHa": 2.7283597549541128,
+        "chem_acc_pre": false,
+        "chem_acc_post": false,
+        "corr_recovery_post": 0.8778397052381072,
+        "n_eps": 1
+      },
+      "CH4O": {
+        "reference": -106.94295620430049,
+        "hf_energy": -106.926681,
+        "best_pre_opt_energy": -106.863571,
+        "best_post_opt_energy": -106.934161,
+        "err_pre_mHa": 79.38520430049323,
+        "err_post_mHa": 8.795204300483306,
+        "chem_acc_pre": false,
+        "chem_acc_post": false,
+        "corr_recovery_post": 0.45959484513373744,
+        "n_eps": 1
+      },
+      "C2H6": {
+        "reference": -71.1209041719627,
+        "hf_energy": -71.1052963,
+        "best_pre_opt_energy": -71.0185558,
+        "best_post_opt_energy": -71.1113879,
+        "err_pre_mHa": 102.34837196270519,
+        "err_post_mHa": 9.516271962709766,
+        "chem_acc_pre": false,
+        "chem_acc_post": false,
+        "corr_recovery_post": 0.39029023396324064,
+        "n_eps": 1
+      },
+      "CO2": {
+        "reference": -178.3384250132545,
+        "hf_energy": -178.3021341,
+        "best_pre_opt_energy": -178.1723437,
+        "best_post_opt_energy": -178.3293884,
+        "err_pre_mHa": 166.0813132544945,
+        "err_post_mHa": 9.036613254494341,
+        "chem_acc_pre": false,
+        "chem_acc_post": false,
+        "corr_recovery_post": 0.7509951543208194,
+        "n_eps": 1
+      }
+    }
+  },
+  "molecules": [
+    "CH2O",
+    "CO",
+    "N2",
+    "C2H4",
+    "CH4O",
+    "C2H6",
+    "CO2"
+  ],
+  "chem_acc_mHa": 1.6
+}

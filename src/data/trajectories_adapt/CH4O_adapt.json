@@ -1,0 +1,4802 @@
+[
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.01,
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 0,
+    "energy": -106.929599,
+    "delta_E": 0.002918,
+    "traj_id": 0
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.01,
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 1,
+    "energy": -106.932481,
+    "delta_E": 0.0028819999999999996,
+    "traj_id": 0
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.01,
+    "wires": [
+      2,
+      5,
+      9,
+      10
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 2,
+    "energy": -106.933392,
+    "delta_E": 0.0009110000000000005,
+    "traj_id": 0
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.01,
+    "wires": [
+      3,
+      4,
+      8,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 3,
+    "energy": -106.934307,
+    "delta_E": 0.000915,
+    "traj_id": 0
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.01,
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 4,
+    "energy": -106.935305,
+    "delta_E": 0.0009980000000000002,
+    "traj_id": 0
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.01,
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 5,
+    "energy": -106.936243,
+    "delta_E": 0.0009379999999999988,
+    "traj_id": 0
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.01,
+    "wires": [
+      1,
+      3,
+      7,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 6,
+    "energy": -106.936784,
+    "delta_E": 0.0005410000000000004,
+    "traj_id": 0
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.01,
+    "wires": [
+      0,
+      2,
+      6,
+      10
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 7,
+    "energy": -106.937326,
+    "delta_E": 0.0005419999999999998,
+    "traj_id": 0
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.01,
+    "wires": [
+      1,
+      4,
+      7,
+      8
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 8,
+    "energy": -106.937625,
+    "delta_E": 0.00029900000000000125,
+    "traj_id": 0
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.01,
+    "wires": [
+      0,
+      5,
+      6,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 9,
+    "energy": -106.93792499999999,
+    "delta_E": 0.00029999999999999894,
+    "traj_id": 0
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.01,
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 10,
+    "energy": -106.938148,
+    "delta_E": 0.00022300000000000076,
+    "traj_id": 0
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.01,
+    "wires": [
+      0,
+      1,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 11,
+    "energy": -106.938285,
+    "delta_E": 0.00013699999999999867,
+    "traj_id": 0
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.01,
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 12,
+    "energy": -106.93841699999999,
+    "delta_E": 0.00013200000000000145,
+    "traj_id": 0
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.01,
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 13,
+    "energy": -106.93852799999999,
+    "delta_E": 0.00011099999999999888,
+    "traj_id": 0
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.01,
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 14,
+    "energy": -106.938639,
+    "delta_E": 0.00011100000000000065,
+    "traj_id": 0
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.007204516478896418,
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 0,
+    "energy": -106.929599,
+    "delta_E": 0.002918,
+    "traj_id": 1
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.008645180016575965,
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 1,
+    "energy": -106.932481,
+    "delta_E": 0.0028819999999999996,
+    "traj_id": 1
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.005565793078383123,
+    "wires": [
+      2,
+      5,
+      9,
+      10
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 2,
+    "energy": -106.933392,
+    "delta_E": 0.0009110000000000005,
+    "traj_id": 1
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.035099186254943154,
+    "wires": [
+      3,
+      4,
+      8,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 3,
+    "energy": -106.934307,
+    "delta_E": 0.000915,
+    "traj_id": 1
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.006379414189144355,
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 4,
+    "energy": -106.935305,
+    "delta_E": 0.0009980000000000002,
+    "traj_id": 1
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.07486767071704788,
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 5,
+    "energy": -106.936243,
+    "delta_E": 0.0009379999999999988,
+    "traj_id": 1
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.016615917203385764,
+    "wires": [
+      1,
+      3,
+      7,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 6,
+    "energy": -106.936784,
+    "delta_E": 0.0005410000000000004,
+    "traj_id": 1
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.013366873924858412,
+    "wires": [
+      0,
+      2,
+      6,
+      10
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 7,
+    "energy": -106.937326,
+    "delta_E": 0.0005419999999999998,
+    "traj_id": 1
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.010847934207259751,
+    "wires": [
+      1,
+      4,
+      7,
+      8
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 8,
+    "energy": -106.937625,
+    "delta_E": 0.00029900000000000125,
+    "traj_id": 1
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.005794239335042754,
+    "wires": [
+      0,
+      5,
+      6,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 9,
+    "energy": -106.93792499999999,
+    "delta_E": 0.00029999999999999894,
+    "traj_id": 1
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.011614886845336044,
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 10,
+    "energy": -106.938148,
+    "delta_E": 0.00022300000000000076,
+    "traj_id": 1
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.05817793432995715,
+    "wires": [
+      0,
+      1,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 11,
+    "energy": -106.938285,
+    "delta_E": 0.00013699999999999867,
+    "traj_id": 1
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.032831825339933444,
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 12,
+    "energy": -106.93841699999999,
+    "delta_E": 0.00013200000000000145,
+    "traj_id": 1
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.005525358872191598,
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 13,
+    "energy": -106.93852799999999,
+    "delta_E": 0.00011099999999999888,
+    "traj_id": 1
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.03691608011724103,
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 14,
+    "energy": -106.938639,
+    "delta_E": 0.00011100000000000065,
+    "traj_id": 1
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.050733118374385856,
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 0,
+    "energy": -106.929599,
+    "delta_E": 0.002918,
+    "traj_id": 2
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.012317109760560099,
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 1,
+    "energy": -106.932481,
+    "delta_E": 0.0028819999999999996,
+    "traj_id": 2
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.06555404136020242,
+    "wires": [
+      2,
+      5,
+      9,
+      10
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 2,
+    "energy": -106.933392,
+    "delta_E": 0.0009110000000000005,
+    "traj_id": 2
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.0020828431951691946,
+    "wires": [
+      3,
+      4,
+      8,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 3,
+    "energy": -106.934307,
+    "delta_E": 0.000915,
+    "traj_id": 2
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.0053161646885392135,
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 4,
+    "energy": -106.935305,
+    "delta_E": 0.0009980000000000002,
+    "traj_id": 2
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.026588811020043464,
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 5,
+    "energy": -106.936243,
+    "delta_E": 0.0009379999999999988,
+    "traj_id": 2
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.0726772649004339,
+    "wires": [
+      1,
+      3,
+      7,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 6,
+    "energy": -106.936784,
+    "delta_E": 0.0005410000000000004,
+    "traj_id": 2
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.015613865857227991,
+    "wires": [
+      0,
+      2,
+      6,
+      10
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 7,
+    "energy": -106.937326,
+    "delta_E": 0.0005419999999999998,
+    "traj_id": 2
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.02451812662967624,
+    "wires": [
+      1,
+      4,
+      7,
+      8
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 8,
+    "energy": -106.937625,
+    "delta_E": 0.00029900000000000125,
+    "traj_id": 2
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.04367021926897234,
+    "wires": [
+      0,
+      5,
+      6,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 9,
+    "energy": -106.93792499999999,
+    "delta_E": 0.00029999999999999894,
+    "traj_id": 2
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.012031483632756771,
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 10,
+    "energy": -106.938148,
+    "delta_E": 0.00022300000000000076,
+    "traj_id": 2
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.01882999293439551,
+    "wires": [
+      0,
+      1,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 11,
+    "energy": -106.938285,
+    "delta_E": 0.00013699999999999867,
+    "traj_id": 2
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.012410672466420724,
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 12,
+    "energy": -106.93841699999999,
+    "delta_E": 0.00013200000000000145,
+    "traj_id": 2
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.03911634043518211,
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 13,
+    "energy": -106.93852799999999,
+    "delta_E": 0.00011099999999999888,
+    "traj_id": 2
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.05566111071240864,
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 14,
+    "energy": -106.938639,
+    "delta_E": 0.00011100000000000065,
+    "traj_id": 2
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.02841253437926929,
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 0,
+    "energy": -106.929599,
+    "delta_E": 0.002918,
+    "traj_id": 3
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.07572601958625699,
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 1,
+    "energy": -106.932481,
+    "delta_E": 0.0028819999999999996,
+    "traj_id": 3
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.1309972711109426,
+    "wires": [
+      2,
+      5,
+      9,
+      10
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 2,
+    "energy": -106.933392,
+    "delta_E": 0.0009110000000000005,
+    "traj_id": 3
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.030344536409975132,
+    "wires": [
+      3,
+      4,
+      8,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 3,
+    "energy": -106.934307,
+    "delta_E": 0.000915,
+    "traj_id": 3
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.04579050231729974,
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 4,
+    "energy": -106.935305,
+    "delta_E": 0.0009980000000000002,
+    "traj_id": 3
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.04380061215282032,
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 5,
+    "energy": -106.936243,
+    "delta_E": 0.0009379999999999988,
+    "traj_id": 3
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.03321329498064475,
+    "wires": [
+      1,
+      3,
+      7,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 6,
+    "energy": -106.936784,
+    "delta_E": 0.0005410000000000004,
+    "traj_id": 3
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.06095373706478477,
+    "wires": [
+      0,
+      2,
+      6,
+      10
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 7,
+    "energy": -106.937326,
+    "delta_E": 0.0005419999999999998,
+    "traj_id": 3
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.04236807116740002,
+    "wires": [
+      1,
+      4,
+      7,
+      8
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 8,
+    "energy": -106.937625,
+    "delta_E": 0.00029900000000000125,
+    "traj_id": 3
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.05011014121211749,
+    "wires": [
+      0,
+      5,
+      6,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 9,
+    "energy": -106.93792499999999,
+    "delta_E": 0.00029999999999999894,
+    "traj_id": 3
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.004312192316814209,
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 10,
+    "energy": -106.938148,
+    "delta_E": 0.00022300000000000076,
+    "traj_id": 3
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.014694988897826609,
+    "wires": [
+      0,
+      1,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 11,
+    "energy": -106.938285,
+    "delta_E": 0.00013699999999999867,
+    "traj_id": 3
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.005720992873046061,
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 12,
+    "energy": -106.93841699999999,
+    "delta_E": 0.00013200000000000145,
+    "traj_id": 3
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.04093181557718835,
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 13,
+    "energy": -106.93852799999999,
+    "delta_E": 0.00011099999999999888,
+    "traj_id": 3
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.031920689539622175,
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 14,
+    "energy": -106.938639,
+    "delta_E": 0.00011100000000000065,
+    "traj_id": 3
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.017494255093460434,
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 0,
+    "energy": -106.929599,
+    "delta_E": 0.002918,
+    "traj_id": 4
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.03249740489031493,
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 1,
+    "energy": -106.932481,
+    "delta_E": 0.0028819999999999996,
+    "traj_id": 4
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.02392460188250592,
+    "wires": [
+      2,
+      5,
+      9,
+      10
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 2,
+    "energy": -106.933392,
+    "delta_E": 0.0009110000000000005,
+    "traj_id": 4
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.03134927326097999,
+    "wires": [
+      3,
+      4,
+      8,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 3,
+    "energy": -106.934307,
+    "delta_E": 0.000915,
+    "traj_id": 4
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.03586855469082888,
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 4,
+    "energy": -106.935305,
+    "delta_E": 0.0009980000000000002,
+    "traj_id": 4
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.023498413706800697,
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 5,
+    "energy": -106.936243,
+    "delta_E": 0.0009379999999999988,
+    "traj_id": 4
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.024966320023839077,
+    "wires": [
+      1,
+      3,
+      7,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 6,
+    "energy": -106.936784,
+    "delta_E": 0.0005410000000000004,
+    "traj_id": 4
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.01250577854986921,
+    "wires": [
+      0,
+      2,
+      6,
+      10
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 7,
+    "energy": -106.937326,
+    "delta_E": 0.0005419999999999998,
+    "traj_id": 4
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.1167877111240274,
+    "wires": [
+      1,
+      4,
+      7,
+      8
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 8,
+    "energy": -106.937625,
+    "delta_E": 0.00029900000000000125,
+    "traj_id": 4
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.04096462710932468,
+    "wires": [
+      0,
+      5,
+      6,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 9,
+    "energy": -106.93792499999999,
+    "delta_E": 0.00029999999999999894,
+    "traj_id": 4
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.054943729995107916,
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 10,
+    "energy": -106.938148,
+    "delta_E": 0.00022300000000000076,
+    "traj_id": 4
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.03842367577348482,
+    "wires": [
+      0,
+      1,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 11,
+    "energy": -106.938285,
+    "delta_E": 0.00013699999999999867,
+    "traj_id": 4
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.07109249906717328,
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 12,
+    "energy": -106.93841699999999,
+    "delta_E": 0.00013200000000000145,
+    "traj_id": 4
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.025284634541963,
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 13,
+    "energy": -106.93852799999999,
+    "delta_E": 0.00011099999999999888,
+    "traj_id": 4
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.04179086729838367,
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 14,
+    "energy": -106.938639,
+    "delta_E": 0.00011100000000000065,
+    "traj_id": 4
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.07131724887210812,
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 0,
+    "energy": -106.929599,
+    "delta_E": 0.002918,
+    "traj_id": 5
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.004701373800815195,
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 1,
+    "energy": -106.932481,
+    "delta_E": 0.0028819999999999996,
+    "traj_id": 5
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.07114794665694886,
+    "wires": [
+      2,
+      5,
+      9,
+      10
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 2,
+    "energy": -106.933392,
+    "delta_E": 0.0009110000000000005,
+    "traj_id": 5
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.026603827415935633,
+    "wires": [
+      3,
+      4,
+      8,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 3,
+    "energy": -106.934307,
+    "delta_E": 0.000915,
+    "traj_id": 5
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.047644787865828826,
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 4,
+    "energy": -106.935305,
+    "delta_E": 0.0009980000000000002,
+    "traj_id": 5
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.0721839203039144,
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 5,
+    "energy": -106.936243,
+    "delta_E": 0.0009379999999999988,
+    "traj_id": 5
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.0016765660393630675,
+    "wires": [
+      1,
+      3,
+      7,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 6,
+    "energy": -106.936784,
+    "delta_E": 0.0005410000000000004,
+    "traj_id": 5
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.012661867967103094,
+    "wires": [
+      0,
+      2,
+      6,
+      10
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 7,
+    "energy": -106.937326,
+    "delta_E": 0.0005419999999999998,
+    "traj_id": 5
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.01577960824068353,
+    "wires": [
+      1,
+      4,
+      7,
+      8
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 8,
+    "energy": -106.937625,
+    "delta_E": 0.00029900000000000125,
+    "traj_id": 5
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.03618159931840483,
+    "wires": [
+      0,
+      5,
+      6,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 9,
+    "energy": -106.93792499999999,
+    "delta_E": 0.00029999999999999894,
+    "traj_id": 5
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.029038987076328317,
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 10,
+    "energy": -106.938148,
+    "delta_E": 0.00022300000000000076,
+    "traj_id": 5
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.11607042584503656,
+    "wires": [
+      0,
+      1,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 11,
+    "energy": -106.938285,
+    "delta_E": 0.00013699999999999867,
+    "traj_id": 5
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.030998388388656775,
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 12,
+    "energy": -106.93841699999999,
+    "delta_E": 0.00013200000000000145,
+    "traj_id": 5
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.03047017293215311,
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 13,
+    "energy": -106.93852799999999,
+    "delta_E": 0.00011099999999999888,
+    "traj_id": 5
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.028089879616701532,
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 14,
+    "energy": -106.938639,
+    "delta_E": 0.00011100000000000065,
+    "traj_id": 5
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.04157905506210033,
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 0,
+    "energy": -106.929599,
+    "delta_E": 0.002918,
+    "traj_id": 6
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.04761367799079103,
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 1,
+    "energy": -106.932481,
+    "delta_E": 0.0028819999999999996,
+    "traj_id": 6
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.02834164174068505,
+    "wires": [
+      2,
+      5,
+      9,
+      10
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 2,
+    "energy": -106.933392,
+    "delta_E": 0.0009110000000000005,
+    "traj_id": 6
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.0035130386850298827,
+    "wires": [
+      3,
+      4,
+      8,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 3,
+    "energy": -106.934307,
+    "delta_E": 0.000915,
+    "traj_id": 6
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.037465130964483756,
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 4,
+    "energy": -106.935305,
+    "delta_E": 0.0009980000000000002,
+    "traj_id": 6
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.03617314953257034,
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 5,
+    "energy": -106.936243,
+    "delta_E": 0.0009379999999999988,
+    "traj_id": 6
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.01468289818088593,
+    "wires": [
+      1,
+      3,
+      7,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 6,
+    "energy": -106.936784,
+    "delta_E": 0.0005410000000000004,
+    "traj_id": 6
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.0920643132801958,
+    "wires": [
+      0,
+      2,
+      6,
+      10
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 7,
+    "energy": -106.937326,
+    "delta_E": 0.0005419999999999998,
+    "traj_id": 6
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.05412393095193566,
+    "wires": [
+      1,
+      4,
+      7,
+      8
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 8,
+    "energy": -106.937625,
+    "delta_E": 0.00029900000000000125,
+    "traj_id": 6
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.02838682060959249,
+    "wires": [
+      0,
+      5,
+      6,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 9,
+    "energy": -106.93792499999999,
+    "delta_E": 0.00029999999999999894,
+    "traj_id": 6
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.02078804942583358,
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 10,
+    "energy": -106.938148,
+    "delta_E": 0.00022300000000000076,
+    "traj_id": 6
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.059674663622164864,
+    "wires": [
+      0,
+      1,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 11,
+    "energy": -106.938285,
+    "delta_E": 0.00013699999999999867,
+    "traj_id": 6
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.0009233406581855817,
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 12,
+    "energy": -106.93841699999999,
+    "delta_E": 0.00013200000000000145,
+    "traj_id": 6
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.013068213959990145,
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 13,
+    "energy": -106.93852799999999,
+    "delta_E": 0.00011099999999999888,
+    "traj_id": 6
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.008398468427361607,
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 14,
+    "energy": -106.938639,
+    "delta_E": 0.00011100000000000065,
+    "traj_id": 6
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.054237055672680196,
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 0,
+    "energy": -106.929599,
+    "delta_E": 0.002918,
+    "traj_id": 7
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.04466775993691033,
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 1,
+    "energy": -106.932481,
+    "delta_E": 0.0028819999999999996,
+    "traj_id": 7
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.013684665770377115,
+    "wires": [
+      2,
+      5,
+      9,
+      10
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 2,
+    "energy": -106.933392,
+    "delta_E": 0.0009110000000000005,
+    "traj_id": 7
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.0505472151722656,
+    "wires": [
+      3,
+      4,
+      8,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 3,
+    "energy": -106.934307,
+    "delta_E": 0.000915,
+    "traj_id": 7
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.045169265717229734,
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 4,
+    "energy": -106.935305,
+    "delta_E": 0.0009980000000000002,
+    "traj_id": 7
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.01905235639778761,
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 5,
+    "energy": -106.936243,
+    "delta_E": 0.0009379999999999988,
+    "traj_id": 7
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.06134707748571101,
+    "wires": [
+      1,
+      3,
+      7,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 6,
+    "energy": -106.936784,
+    "delta_E": 0.0005410000000000004,
+    "traj_id": 7
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.001495329634060673,
+    "wires": [
+      0,
+      2,
+      6,
+      10
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 7,
+    "energy": -106.937326,
+    "delta_E": 0.0005419999999999998,
+    "traj_id": 7
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.0976550462241923,
+    "wires": [
+      1,
+      4,
+      7,
+      8
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 8,
+    "energy": -106.937625,
+    "delta_E": 0.00029900000000000125,
+    "traj_id": 7
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.01794381701609113,
+    "wires": [
+      0,
+      5,
+      6,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 9,
+    "energy": -106.93792499999999,
+    "delta_E": 0.00029999999999999894,
+    "traj_id": 7
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.07965302071315217,
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 10,
+    "energy": -106.938148,
+    "delta_E": 0.00022300000000000076,
+    "traj_id": 7
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.005755948630361642,
+    "wires": [
+      0,
+      1,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 11,
+    "energy": -106.938285,
+    "delta_E": 0.00013699999999999867,
+    "traj_id": 7
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.025813450462275137,
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 12,
+    "energy": -106.93841699999999,
+    "delta_E": 0.00013200000000000145,
+    "traj_id": 7
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.056422393639619775,
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 13,
+    "energy": -106.93852799999999,
+    "delta_E": 0.00011099999999999888,
+    "traj_id": 7
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.007551527576941829,
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 14,
+    "energy": -106.938639,
+    "delta_E": 0.00011100000000000065,
+    "traj_id": 7
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.07116605130835921,
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 0,
+    "energy": -106.929599,
+    "delta_E": 0.002918,
+    "traj_id": 8
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.04081872483073642,
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 1,
+    "energy": -106.932481,
+    "delta_E": 0.0028819999999999996,
+    "traj_id": 8
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.03444419321330015,
+    "wires": [
+      2,
+      5,
+      9,
+      10
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 2,
+    "energy": -106.933392,
+    "delta_E": 0.0009110000000000005,
+    "traj_id": 8
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.11879362865455989,
+    "wires": [
+      3,
+      4,
+      8,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 3,
+    "energy": -106.934307,
+    "delta_E": 0.000915,
+    "traj_id": 8
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.035548210228501936,
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 4,
+    "energy": -106.935305,
+    "delta_E": 0.0009980000000000002,
+    "traj_id": 8
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.02779262054599209,
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 5,
+    "energy": -106.936243,
+    "delta_E": 0.0009379999999999988,
+    "traj_id": 8
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.027496314220266355,
+    "wires": [
+      1,
+      3,
+      7,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 6,
+    "energy": -106.936784,
+    "delta_E": 0.0005410000000000004,
+    "traj_id": 8
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.03136921830901981,
+    "wires": [
+      0,
+      2,
+      6,
+      10
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 7,
+    "energy": -106.937326,
+    "delta_E": 0.0005419999999999998,
+    "traj_id": 8
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.0001155225906790532,
+    "wires": [
+      1,
+      4,
+      7,
+      8
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 8,
+    "energy": -106.937625,
+    "delta_E": 0.00029900000000000125,
+    "traj_id": 8
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.0862438131574366,
+    "wires": [
+      0,
+      5,
+      6,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 9,
+    "energy": -106.93792499999999,
+    "delta_E": 0.00029999999999999894,
+    "traj_id": 8
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.05275503497111622,
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 10,
+    "energy": -106.938148,
+    "delta_E": 0.00022300000000000076,
+    "traj_id": 8
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.021390251736814244,
+    "wires": [
+      0,
+      1,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 11,
+    "energy": -106.938285,
+    "delta_E": 0.00013699999999999867,
+    "traj_id": 8
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.0680892375175292,
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 12,
+    "energy": -106.93841699999999,
+    "delta_E": 0.00013200000000000145,
+    "traj_id": 8
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.022307539971387527,
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 13,
+    "energy": -106.93852799999999,
+    "delta_E": 0.00011099999999999888,
+    "traj_id": 8
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.01821257379304701,
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 14,
+    "energy": -106.938639,
+    "delta_E": 0.00011100000000000065,
+    "traj_id": 8
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.004888817364433835,
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 0,
+    "energy": -106.929599,
+    "delta_E": 0.002918,
+    "traj_id": 9
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.062064468831784785,
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 1,
+    "energy": -106.932481,
+    "delta_E": 0.0028819999999999996,
+    "traj_id": 9
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.010997271507500643,
+    "wires": [
+      2,
+      5,
+      9,
+      10
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 2,
+    "energy": -106.933392,
+    "delta_E": 0.0009110000000000005,
+    "traj_id": 9
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.06048087984868174,
+    "wires": [
+      3,
+      4,
+      8,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 3,
+    "energy": -106.934307,
+    "delta_E": 0.000915,
+    "traj_id": 9
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.04425991551790723,
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 4,
+    "energy": -106.935305,
+    "delta_E": 0.0009980000000000002,
+    "traj_id": 9
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.00015904113789947774,
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 5,
+    "energy": -106.936243,
+    "delta_E": 0.0009379999999999988,
+    "traj_id": 9
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.11417157334238753,
+    "wires": [
+      1,
+      3,
+      7,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 6,
+    "energy": -106.936784,
+    "delta_E": 0.0005410000000000004,
+    "traj_id": 9
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.014042025676551738,
+    "wires": [
+      0,
+      2,
+      6,
+      10
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 7,
+    "energy": -106.937326,
+    "delta_E": 0.0005419999999999998,
+    "traj_id": 9
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.06828447452163743,
+    "wires": [
+      1,
+      4,
+      7,
+      8
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 8,
+    "energy": -106.937625,
+    "delta_E": 0.00029900000000000125,
+    "traj_id": 9
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.0651631985858682,
+    "wires": [
+      0,
+      5,
+      6,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 9,
+    "energy": -106.93792499999999,
+    "delta_E": 0.00029999999999999894,
+    "traj_id": 9
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.006106967176093273,
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 10,
+    "energy": -106.938148,
+    "delta_E": 0.00022300000000000076,
+    "traj_id": 9
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.016157282700705152,
+    "wires": [
+      0,
+      1,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 11,
+    "energy": -106.938285,
+    "delta_E": 0.00013699999999999867,
+    "traj_id": 9
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.08728604591855244,
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 12,
+    "energy": -106.93841699999999,
+    "delta_E": 0.00013200000000000145,
+    "traj_id": 9
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.0840457969010482,
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 13,
+    "energy": -106.93852799999999,
+    "delta_E": 0.00011099999999999888,
+    "traj_id": 9
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.04953098399044113,
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 14,
+    "energy": -106.938639,
+    "delta_E": 0.00011100000000000065,
+    "traj_id": 9
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.029567700690795826,
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 0,
+    "energy": -106.929599,
+    "delta_E": 0.002918,
+    "traj_id": 10
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.07667730978690651,
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 1,
+    "energy": -106.932481,
+    "delta_E": 0.0028819999999999996,
+    "traj_id": 10
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.03561927590393602,
+    "wires": [
+      2,
+      5,
+      9,
+      10
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 2,
+    "energy": -106.933392,
+    "delta_E": 0.0009110000000000005,
+    "traj_id": 10
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.002603559255197415,
+    "wires": [
+      3,
+      4,
+      8,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 3,
+    "energy": -106.934307,
+    "delta_E": 0.000915,
+    "traj_id": 10
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.02608248252090797,
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 4,
+    "energy": -106.935305,
+    "delta_E": 0.0009980000000000002,
+    "traj_id": 10
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.062408985892136004,
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 5,
+    "energy": -106.936243,
+    "delta_E": 0.0009379999999999988,
+    "traj_id": 10
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.009771138245148522,
+    "wires": [
+      1,
+      3,
+      7,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 6,
+    "energy": -106.936784,
+    "delta_E": 0.0005410000000000004,
+    "traj_id": 10
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.009584838449765553,
+    "wires": [
+      0,
+      2,
+      6,
+      10
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 7,
+    "energy": -106.937326,
+    "delta_E": 0.0005419999999999998,
+    "traj_id": 10
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.10101336690398209,
+    "wires": [
+      1,
+      4,
+      7,
+      8
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 8,
+    "energy": -106.937625,
+    "delta_E": 0.00029900000000000125,
+    "traj_id": 10
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.030551241399242368,
+    "wires": [
+      0,
+      5,
+      6,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 9,
+    "energy": -106.93792499999999,
+    "delta_E": 0.00029999999999999894,
+    "traj_id": 10
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.016019592260255636,
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 10,
+    "energy": -106.938148,
+    "delta_E": 0.00022300000000000076,
+    "traj_id": 10
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.07845007098378648,
+    "wires": [
+      0,
+      1,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 11,
+    "energy": -106.938285,
+    "delta_E": 0.00013699999999999867,
+    "traj_id": 10
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.01977312891630893,
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 12,
+    "energy": -106.93841699999999,
+    "delta_E": 0.00013200000000000145,
+    "traj_id": 10
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.013057394004554954,
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 13,
+    "energy": -106.93852799999999,
+    "delta_E": 0.00011099999999999888,
+    "traj_id": 10
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.041198000625975256,
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 14,
+    "energy": -106.938639,
+    "delta_E": 0.00011100000000000065,
+    "traj_id": 10
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.07240508434140504,
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 0,
+    "energy": -106.929599,
+    "delta_E": 0.002918,
+    "traj_id": 11
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.0022074088164634655,
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 1,
+    "energy": -106.932481,
+    "delta_E": 0.0028819999999999996,
+    "traj_id": 11
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.055862243953044316,
+    "wires": [
+      2,
+      5,
+      9,
+      10
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 2,
+    "energy": -106.933392,
+    "delta_E": 0.0009110000000000005,
+    "traj_id": 11
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.022892519974576996,
+    "wires": [
+      3,
+      4,
+      8,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 3,
+    "energy": -106.934307,
+    "delta_E": 0.000915,
+    "traj_id": 11
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.02584935492068967,
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 4,
+    "energy": -106.935305,
+    "delta_E": 0.0009980000000000002,
+    "traj_id": 11
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.02458291714191349,
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 5,
+    "energy": -106.936243,
+    "delta_E": 0.0009379999999999988,
+    "traj_id": 11
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.035014384958736655,
+    "wires": [
+      1,
+      3,
+      7,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 6,
+    "energy": -106.936784,
+    "delta_E": 0.0005410000000000004,
+    "traj_id": 11
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.056669219879344396,
+    "wires": [
+      0,
+      2,
+      6,
+      10
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 7,
+    "energy": -106.937326,
+    "delta_E": 0.0005419999999999998,
+    "traj_id": 11
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.004394795545225748,
+    "wires": [
+      1,
+      4,
+      7,
+      8
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 8,
+    "energy": -106.937625,
+    "delta_E": 0.00029900000000000125,
+    "traj_id": 11
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.03499123108579929,
+    "wires": [
+      0,
+      5,
+      6,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 9,
+    "energy": -106.93792499999999,
+    "delta_E": 0.00029999999999999894,
+    "traj_id": 11
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.06370366200472238,
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 10,
+    "energy": -106.938148,
+    "delta_E": 0.00022300000000000076,
+    "traj_id": 11
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.03046361602829256,
+    "wires": [
+      0,
+      1,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 11,
+    "energy": -106.938285,
+    "delta_E": 0.00013699999999999867,
+    "traj_id": 11
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.014325801399088529,
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 12,
+    "energy": -106.93841699999999,
+    "delta_E": 0.00013200000000000145,
+    "traj_id": 11
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.10763976175502621,
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 13,
+    "energy": -106.93852799999999,
+    "delta_E": 0.00011099999999999888,
+    "traj_id": 11
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.012185152048607505,
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 14,
+    "energy": -106.938639,
+    "delta_E": 0.00011100000000000065,
+    "traj_id": 11
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.014798211638604071,
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 0,
+    "energy": -106.929599,
+    "delta_E": 0.002918,
+    "traj_id": 12
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.005598351879151496,
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 1,
+    "energy": -106.932481,
+    "delta_E": 0.0028819999999999996,
+    "traj_id": 12
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.07413843342185676,
+    "wires": [
+      2,
+      5,
+      9,
+      10
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 2,
+    "energy": -106.933392,
+    "delta_E": 0.0009110000000000005,
+    "traj_id": 12
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.005935624344340012,
+    "wires": [
+      3,
+      4,
+      8,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 3,
+    "energy": -106.934307,
+    "delta_E": 0.000915,
+    "traj_id": 12
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.025968882756960604,
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 4,
+    "energy": -106.935305,
+    "delta_E": 0.0009980000000000002,
+    "traj_id": 12
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.05978657201660817,
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 5,
+    "energy": -106.936243,
+    "delta_E": 0.0009379999999999988,
+    "traj_id": 12
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.025642930511341474,
+    "wires": [
+      1,
+      3,
+      7,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 6,
+    "energy": -106.936784,
+    "delta_E": 0.0005410000000000004,
+    "traj_id": 12
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.08632848846268228,
+    "wires": [
+      0,
+      2,
+      6,
+      10
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 7,
+    "energy": -106.937326,
+    "delta_E": 0.0005419999999999998,
+    "traj_id": 12
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.014971157610822048,
+    "wires": [
+      1,
+      4,
+      7,
+      8
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 8,
+    "energy": -106.937625,
+    "delta_E": 0.00029900000000000125,
+    "traj_id": 12
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.011486739726198451,
+    "wires": [
+      0,
+      5,
+      6,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 9,
+    "energy": -106.93792499999999,
+    "delta_E": 0.00029999999999999894,
+    "traj_id": 12
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.03040050892804072,
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 10,
+    "energy": -106.938148,
+    "delta_E": 0.00022300000000000076,
+    "traj_id": 12
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.04355431905212084,
+    "wires": [
+      0,
+      1,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 11,
+    "energy": -106.938285,
+    "delta_E": 0.00013699999999999867,
+    "traj_id": 12
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.030378368849228496,
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 12,
+    "energy": -106.93841699999999,
+    "delta_E": 0.00013200000000000145,
+    "traj_id": 12
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.049749621079970816,
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 13,
+    "energy": -106.93852799999999,
+    "delta_E": 0.00011099999999999888,
+    "traj_id": 12
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.02591092220106014,
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 14,
+    "energy": -106.938639,
+    "delta_E": 0.00011100000000000065,
+    "traj_id": 12
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.009805247945128765,
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 0,
+    "energy": -106.929599,
+    "delta_E": 0.002918,
+    "traj_id": 13
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.07415126351036405,
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 1,
+    "energy": -106.932481,
+    "delta_E": 0.0028819999999999996,
+    "traj_id": 13
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.022647511653298428,
+    "wires": [
+      2,
+      5,
+      9,
+      10
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 2,
+    "energy": -106.933392,
+    "delta_E": 0.0009110000000000005,
+    "traj_id": 13
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.0022607313339695462,
+    "wires": [
+      3,
+      4,
+      8,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 3,
+    "energy": -106.934307,
+    "delta_E": 0.000915,
+    "traj_id": 13
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.03726414495949338,
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 4,
+    "energy": -106.935305,
+    "delta_E": 0.0009980000000000002,
+    "traj_id": 13
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.02614727934483741,
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 5,
+    "energy": -106.936243,
+    "delta_E": 0.0009379999999999988,
+    "traj_id": 13
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.024404663609618956,
+    "wires": [
+      1,
+      3,
+      7,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 6,
+    "energy": -106.936784,
+    "delta_E": 0.0005410000000000004,
+    "traj_id": 13
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.028876859197214905,
+    "wires": [
+      0,
+      2,
+      6,
+      10
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 7,
+    "energy": -106.937326,
+    "delta_E": 0.0005419999999999998,
+    "traj_id": 13
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.02001760952673387,
+    "wires": [
+      1,
+      4,
+      7,
+      8
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 8,
+    "energy": -106.937625,
+    "delta_E": 0.00029900000000000125,
+    "traj_id": 13
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.050753246809622204,
+    "wires": [
+      0,
+      5,
+      6,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 9,
+    "energy": -106.93792499999999,
+    "delta_E": 0.00029999999999999894,
+    "traj_id": 13
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.03563333178428509,
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 10,
+    "energy": -106.938148,
+    "delta_E": 0.00022300000000000076,
+    "traj_id": 13
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.019044501370079632,
+    "wires": [
+      0,
+      1,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 11,
+    "energy": -106.938285,
+    "delta_E": 0.00013699999999999867,
+    "traj_id": 13
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.00013778752406535462,
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 12,
+    "energy": -106.93841699999999,
+    "delta_E": 0.00013200000000000145,
+    "traj_id": 13
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.11330051553254422,
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 13,
+    "energy": -106.93852799999999,
+    "delta_E": 0.00011099999999999888,
+    "traj_id": 13
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.09311514853890936,
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 14,
+    "energy": -106.938639,
+    "delta_E": 0.00011100000000000065,
+    "traj_id": 13
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.03476419657032313,
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 0,
+    "energy": -106.929599,
+    "delta_E": 0.002918,
+    "traj_id": 14
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.01531225098906078,
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 1,
+    "energy": -106.932481,
+    "delta_E": 0.0028819999999999996,
+    "traj_id": 14
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.005009877441491632,
+    "wires": [
+      2,
+      5,
+      9,
+      10
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 2,
+    "energy": -106.933392,
+    "delta_E": 0.0009110000000000005,
+    "traj_id": 14
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.09507944881916348,
+    "wires": [
+      3,
+      4,
+      8,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 3,
+    "energy": -106.934307,
+    "delta_E": 0.000915,
+    "traj_id": 14
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.00042865756303970507,
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 4,
+    "energy": -106.935305,
+    "delta_E": 0.0009980000000000002,
+    "traj_id": 14
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.11204718518877839,
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 5,
+    "energy": -106.936243,
+    "delta_E": 0.0009379999999999988,
+    "traj_id": 14
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.02210739827067734,
+    "wires": [
+      1,
+      3,
+      7,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 6,
+    "energy": -106.936784,
+    "delta_E": 0.0005410000000000004,
+    "traj_id": 14
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.01752560206740548,
+    "wires": [
+      0,
+      2,
+      6,
+      10
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 7,
+    "energy": -106.937326,
+    "delta_E": 0.0005419999999999998,
+    "traj_id": 14
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.02454237508374458,
+    "wires": [
+      1,
+      4,
+      7,
+      8
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 8,
+    "energy": -106.937625,
+    "delta_E": 0.00029900000000000125,
+    "traj_id": 14
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.0345344006308942,
+    "wires": [
+      0,
+      5,
+      6,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 9,
+    "energy": -106.93792499999999,
+    "delta_E": 0.00029999999999999894,
+    "traj_id": 14
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.003124156322576591,
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 10,
+    "energy": -106.938148,
+    "delta_E": 0.00022300000000000076,
+    "traj_id": 14
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.014128576267455117,
+    "wires": [
+      0,
+      1,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 11,
+    "energy": -106.938285,
+    "delta_E": 0.00013699999999999867,
+    "traj_id": 14
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.01012457919932138,
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 12,
+    "energy": -106.93841699999999,
+    "delta_E": 0.00013200000000000145,
+    "traj_id": 14
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.1052513933862082,
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 13,
+    "energy": -106.93852799999999,
+    "delta_E": 0.00011099999999999888,
+    "traj_id": 14
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.10012338443047997,
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 14,
+    "energy": -106.938639,
+    "delta_E": 0.00011100000000000065,
+    "traj_id": 14
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.008349845439063941,
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 0,
+    "energy": -106.929599,
+    "delta_E": 0.002918,
+    "traj_id": 15
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.08714527531169965,
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 1,
+    "energy": -106.932481,
+    "delta_E": 0.0028819999999999996,
+    "traj_id": 15
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.05035560630532392,
+    "wires": [
+      2,
+      5,
+      9,
+      10
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 2,
+    "energy": -106.933392,
+    "delta_E": 0.0009110000000000005,
+    "traj_id": 15
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.014626785236213427,
+    "wires": [
+      3,
+      4,
+      8,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 3,
+    "energy": -106.934307,
+    "delta_E": 0.000915,
+    "traj_id": 15
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.1582471050738443,
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 4,
+    "energy": -106.935305,
+    "delta_E": 0.0009980000000000002,
+    "traj_id": 15
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.04348645915531446,
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 5,
+    "energy": -106.936243,
+    "delta_E": 0.0009379999999999988,
+    "traj_id": 15
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.07476498865541328,
+    "wires": [
+      1,
+      3,
+      7,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 6,
+    "energy": -106.936784,
+    "delta_E": 0.0005410000000000004,
+    "traj_id": 15
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.02732547676683203,
+    "wires": [
+      0,
+      2,
+      6,
+      10
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 7,
+    "energy": -106.937326,
+    "delta_E": 0.0005419999999999998,
+    "traj_id": 15
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.023624421366130285,
+    "wires": [
+      1,
+      4,
+      7,
+      8
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 8,
+    "energy": -106.937625,
+    "delta_E": 0.00029900000000000125,
+    "traj_id": 15
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.034667002003064815,
+    "wires": [
+      0,
+      5,
+      6,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 9,
+    "energy": -106.93792499999999,
+    "delta_E": 0.00029999999999999894,
+    "traj_id": 15
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.06451833440107133,
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 10,
+    "energy": -106.938148,
+    "delta_E": 0.00022300000000000076,
+    "traj_id": 15
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.01285061991966576,
+    "wires": [
+      0,
+      1,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 11,
+    "energy": -106.938285,
+    "delta_E": 0.00013699999999999867,
+    "traj_id": 15
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.08011253797501511,
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 12,
+    "energy": -106.93841699999999,
+    "delta_E": 0.00013200000000000145,
+    "traj_id": 15
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.021751490223754284,
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 13,
+    "energy": -106.93852799999999,
+    "delta_E": 0.00011099999999999888,
+    "traj_id": 15
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.062011134740087875,
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 14,
+    "energy": -106.938639,
+    "delta_E": 0.00011100000000000065,
+    "traj_id": 15
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.02328313265856457,
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 0,
+    "energy": -106.929599,
+    "delta_E": 0.002918,
+    "traj_id": 16
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.09784693926875018,
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 1,
+    "energy": -106.932481,
+    "delta_E": 0.0028819999999999996,
+    "traj_id": 16
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.0017525755844078152,
+    "wires": [
+      2,
+      5,
+      9,
+      10
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 2,
+    "energy": -106.933392,
+    "delta_E": 0.0009110000000000005,
+    "traj_id": 16
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.0699084045661065,
+    "wires": [
+      3,
+      4,
+      8,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 3,
+    "energy": -106.934307,
+    "delta_E": 0.000915,
+    "traj_id": 16
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.10632740684752176,
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 4,
+    "energy": -106.935305,
+    "delta_E": 0.0009980000000000002,
+    "traj_id": 16
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.028084331939238878,
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 5,
+    "energy": -106.936243,
+    "delta_E": 0.0009379999999999988,
+    "traj_id": 16
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.015465115639975106,
+    "wires": [
+      1,
+      3,
+      7,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 6,
+    "energy": -106.936784,
+    "delta_E": 0.0005410000000000004,
+    "traj_id": 16
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.06201028339928645,
+    "wires": [
+      0,
+      2,
+      6,
+      10
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 7,
+    "energy": -106.937326,
+    "delta_E": 0.0005419999999999998,
+    "traj_id": 16
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.042162143698375266,
+    "wires": [
+      1,
+      4,
+      7,
+      8
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 8,
+    "energy": -106.937625,
+    "delta_E": 0.00029900000000000125,
+    "traj_id": 16
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.00234579287530829,
+    "wires": [
+      0,
+      5,
+      6,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 9,
+    "energy": -106.93792499999999,
+    "delta_E": 0.00029999999999999894,
+    "traj_id": 16
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.025159887040676454,
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 10,
+    "energy": -106.938148,
+    "delta_E": 0.00022300000000000076,
+    "traj_id": 16
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.029009209555988243,
+    "wires": [
+      0,
+      1,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 11,
+    "energy": -106.938285,
+    "delta_E": 0.00013699999999999867,
+    "traj_id": 16
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.023910427756706806,
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 12,
+    "energy": -106.93841699999999,
+    "delta_E": 0.00013200000000000145,
+    "traj_id": 16
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.057597111421175774,
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 13,
+    "energy": -106.93852799999999,
+    "delta_E": 0.00011099999999999888,
+    "traj_id": 16
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.03888909205499566,
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 14,
+    "energy": -106.938639,
+    "delta_E": 0.00011100000000000065,
+    "traj_id": 16
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.057848719712988064,
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 0,
+    "energy": -106.929599,
+    "delta_E": 0.002918,
+    "traj_id": 17
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.03217045913819966,
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 1,
+    "energy": -106.932481,
+    "delta_E": 0.0028819999999999996,
+    "traj_id": 17
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.11561405530228303,
+    "wires": [
+      2,
+      5,
+      9,
+      10
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 2,
+    "energy": -106.933392,
+    "delta_E": 0.0009110000000000005,
+    "traj_id": 17
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.01666390128047468,
+    "wires": [
+      3,
+      4,
+      8,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 3,
+    "energy": -106.934307,
+    "delta_E": 0.000915,
+    "traj_id": 17
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.02249391660506056,
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 4,
+    "energy": -106.935305,
+    "delta_E": 0.0009980000000000002,
+    "traj_id": 17
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.07610063623324702,
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 5,
+    "energy": -106.936243,
+    "delta_E": 0.0009379999999999988,
+    "traj_id": 17
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.003564983752548592,
+    "wires": [
+      1,
+      3,
+      7,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 6,
+    "energy": -106.936784,
+    "delta_E": 0.0005410000000000004,
+    "traj_id": 17
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.0500641969757055,
+    "wires": [
+      0,
+      2,
+      6,
+      10
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 7,
+    "energy": -106.937326,
+    "delta_E": 0.0005419999999999998,
+    "traj_id": 17
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.01995020358905461,
+    "wires": [
+      1,
+      4,
+      7,
+      8
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 8,
+    "energy": -106.937625,
+    "delta_E": 0.00029900000000000125,
+    "traj_id": 17
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.03722019932660454,
+    "wires": [
+      0,
+      5,
+      6,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 9,
+    "energy": -106.93792499999999,
+    "delta_E": 0.00029999999999999894,
+    "traj_id": 17
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.033719651921873296,
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 10,
+    "energy": -106.938148,
+    "delta_E": 0.00022300000000000076,
+    "traj_id": 17
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.07636678909509162,
+    "wires": [
+      0,
+      1,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 11,
+    "energy": -106.938285,
+    "delta_E": 0.00013699999999999867,
+    "traj_id": 17
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.04971105719488729,
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 12,
+    "energy": -106.93841699999999,
+    "delta_E": 0.00013200000000000145,
+    "traj_id": 17
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.024369896323130767,
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 13,
+    "energy": -106.93852799999999,
+    "delta_E": 0.00011099999999999888,
+    "traj_id": 17
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.16651344317808858,
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 14,
+    "energy": -106.938639,
+    "delta_E": 0.00011100000000000065,
+    "traj_id": 17
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.0016170686263074709,
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 0,
+    "energy": -106.929599,
+    "delta_E": 0.002918,
+    "traj_id": 18
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.03101748255144007,
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 1,
+    "energy": -106.932481,
+    "delta_E": 0.0028819999999999996,
+    "traj_id": 18
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.015379577627925564,
+    "wires": [
+      2,
+      5,
+      9,
+      10
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 2,
+    "energy": -106.933392,
+    "delta_E": 0.0009110000000000005,
+    "traj_id": 18
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.011094284506207997,
+    "wires": [
+      3,
+      4,
+      8,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 3,
+    "energy": -106.934307,
+    "delta_E": 0.000915,
+    "traj_id": 18
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.11580856738857587,
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 4,
+    "energy": -106.935305,
+    "delta_E": 0.0009980000000000002,
+    "traj_id": 18
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.07533024015185569,
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 5,
+    "energy": -106.936243,
+    "delta_E": 0.0009379999999999988,
+    "traj_id": 18
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.06997398173102773,
+    "wires": [
+      1,
+      3,
+      7,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 6,
+    "energy": -106.936784,
+    "delta_E": 0.0005410000000000004,
+    "traj_id": 18
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.01999231611426077,
+    "wires": [
+      0,
+      2,
+      6,
+      10
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 7,
+    "energy": -106.937326,
+    "delta_E": 0.0005419999999999998,
+    "traj_id": 18
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.021416826918414365,
+    "wires": [
+      1,
+      4,
+      7,
+      8
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 8,
+    "energy": -106.937625,
+    "delta_E": 0.00029900000000000125,
+    "traj_id": 18
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.03915916075210238,
+    "wires": [
+      0,
+      5,
+      6,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 9,
+    "energy": -106.93792499999999,
+    "delta_E": 0.00029999999999999894,
+    "traj_id": 18
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.06742235349066898,
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 10,
+    "energy": -106.938148,
+    "delta_E": 0.00022300000000000076,
+    "traj_id": 18
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.11277807935109015,
+    "wires": [
+      0,
+      1,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 11,
+    "energy": -106.938285,
+    "delta_E": 0.00013699999999999867,
+    "traj_id": 18
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.09531834843808912,
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 12,
+    "energy": -106.93841699999999,
+    "delta_E": 0.00013200000000000145,
+    "traj_id": 18
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.003555573167060953,
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 13,
+    "energy": -106.93852799999999,
+    "delta_E": 0.00011099999999999888,
+    "traj_id": 18
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.005160158951983872,
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 14,
+    "energy": -106.938639,
+    "delta_E": 0.00011100000000000065,
+    "traj_id": 18
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.01726096880572572,
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 0,
+    "energy": -106.929599,
+    "delta_E": 0.002918,
+    "traj_id": 19
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.03848373889395292,
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 1,
+    "energy": -106.932481,
+    "delta_E": 0.0028819999999999996,
+    "traj_id": 19
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.061211883795303124,
+    "wires": [
+      2,
+      5,
+      9,
+      10
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 2,
+    "energy": -106.933392,
+    "delta_E": 0.0009110000000000005,
+    "traj_id": 19
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.10115225287896748,
+    "wires": [
+      3,
+      4,
+      8,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 3,
+    "energy": -106.934307,
+    "delta_E": 0.000915,
+    "traj_id": 19
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.01645936793737184,
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 4,
+    "energy": -106.935305,
+    "delta_E": 0.0009980000000000002,
+    "traj_id": 19
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.018502697924388828,
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 5,
+    "energy": -106.936243,
+    "delta_E": 0.0009379999999999988,
+    "traj_id": 19
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.049649683517785564,
+    "wires": [
+      1,
+      3,
+      7,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 6,
+    "energy": -106.936784,
+    "delta_E": 0.0005410000000000004,
+    "traj_id": 19
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.039539784398961636,
+    "wires": [
+      0,
+      2,
+      6,
+      10
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 7,
+    "energy": -106.937326,
+    "delta_E": 0.0005419999999999998,
+    "traj_id": 19
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.00953577904684712,
+    "wires": [
+      1,
+      4,
+      7,
+      8
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 8,
+    "energy": -106.937625,
+    "delta_E": 0.00029900000000000125,
+    "traj_id": 19
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": 0.06746304813767427,
+    "wires": [
+      0,
+      5,
+      6,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 9,
+    "energy": -106.93792499999999,
+    "delta_E": 0.00029999999999999894,
+    "traj_id": 19
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.006818345576327472,
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 10,
+    "energy": -106.938148,
+    "delta_E": 0.00022300000000000076,
+    "traj_id": 19
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.03304181931590362,
+    "wires": [
+      0,
+      1,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 11,
+    "energy": -106.938285,
+    "delta_E": 0.00013699999999999867,
+    "traj_id": 19
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.026028922165178405,
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 12,
+    "energy": -106.93841699999999,
+    "delta_E": 0.00013200000000000145,
+    "traj_id": 19
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.02924058223526968,
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 13,
+    "energy": -106.93852799999999,
+    "delta_E": 0.00011099999999999888,
+    "traj_id": 19
+  },
+  {
+    "type": "DoubleExcitation",
+    "phi": -0.10828683597501708,
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "decision": [],
+    "mol": "CH4O",
+    "step": 14,
+    "energy": -106.938639,
+    "delta_E": 0.00011100000000000065,
+    "traj_id": 19
+  }
+]

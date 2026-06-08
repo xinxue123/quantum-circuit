@@ -1,0 +1,24 @@
+[
+ {
+  "mol": "qm9_gdb_9_88",
+  "mode": "graph",
+  "n_ops": 58,
+  "err_mHa": 1.5464991362534874,
+  "chem": true,
+  "nfev": 409,
+  "sel_cost": 58,
+  "pool": 360,
+  "t": 433.3227241039276
+ },
+ {
+  "mol": "qm9_gdb_10_88",
+  "mode": "graph",
+  "n_ops": 56,
+  "err_mHa": 1.5937271203512182,
+  "chem": true,
+  "nfev": 409,
+  "sel_cost": 56,
+  "pool": 360,
+  "t": 436.52564668655396
+ }
+]

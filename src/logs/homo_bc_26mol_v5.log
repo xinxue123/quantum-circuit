@@ -1,0 +1,41 @@
+--- Loading Expert Trajectories from JSON files ---
+Warning: Expert trajectory file not found for C2H2 at /home/ucas/workspace/QC_base_graph/src/model/C2H2_4e_4o.json. Skipping.
+Warning: Expert trajectory file not found for CH2O at /home/ucas/workspace/QC_base_graph/src/model/CH2O_4e_4o.json. Skipping.
+Warning: Expert trajectory file not found for CH4 at /home/ucas/workspace/QC_base_graph/src/model/CH4_4e_4o.json. Skipping.
+Warning: Expert trajectory file not found for CHN at /home/ucas/workspace/QC_base_graph/src/model/CHN_4e_4o.json. Skipping.
+Warning: Expert trajectory file not found for H2O at /home/ucas/workspace/QC_base_graph/src/model/H2O_2e_2o.json. Skipping.
+Warning: Expert trajectory file not found for H3N at /home/ucas/workspace/QC_base_graph/src/model/H3N_4e_4o.json. Skipping.
+Successfully loaded distributed for C2H2 from /home/ucas/workspace/QC_base_graph/src/model/C2H2_history.json
+Successfully loaded distributed for CH2O from /home/ucas/workspace/QC_base_graph/src/model/CH2O_history.json
+Successfully loaded distributed for CH4 from /home/ucas/workspace/QC_base_graph/src/model/CH4_history.json
+Successfully loaded distributed for CHN from /home/ucas/workspace/QC_base_graph/src/model/CHN_history.json
+Successfully loaded distributed for H2O from /home/ucas/workspace/QC_base_graph/src/model/H2O_history.json
+Successfully loaded distributed for H3N from /home/ucas/workspace/QC_base_graph/src/model/H3N_history.json
+--- Expert distributed Loading Complete ---
+Using device: cuda
+--- Generating Expert Dataset ---
+Error executing job with overrides: ['training=train_homo_26mol']
+Traceback (most recent call last):
+  File "/home/ucas/workspace/QC_base_graph/src/model/behavioral_cloning_for_graph.py", line 1816, in main
+    expert_dataset, obs_rms, train_env, eval_dataset = generate_expert_dataset(EXPERT_TRAJECTORIE_DATABASE, config)
+                                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ucas/workspace/QC_base_graph/src/model/behavioral_cloning_for_graph.py", line 452, in generate_expert_dataset
+    datamodule.setup()
+  File "/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/site-packages/schnetpack/data/datamodule.py", line 184, in setup
+    self.dataset = load_dataset(
+                   ^^^^^^^^^^^^^
+  File "/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/site-packages/schnetpack/data/atoms.py", line 614, in load_dataset
+    dataset = ASEAtomsData(datapath=datapath, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/site-packages/schnetpack/data/atoms.py", line 230, in __init__
+    md = self.metadata
+         ^^^^^^^^^^^^^
+  File "/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/site-packages/schnetpack/data/atoms.py", line 380, in metadata
+    return self.conn.metadata
+           ^^^^^^^^^^^^^^^^^^
+  File "/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/site-packages/ase/db/sqlite.py", line 862, in metadata
+    assert self.connection is not None
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+Set the environment variable HYDRA_FULL_ERROR=1 for a complete stack trace.

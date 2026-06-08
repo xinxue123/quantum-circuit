@@ -1,0 +1,37 @@
+======================================================================
+PPO Fine-tuning for VQE Quantum Circuit Discovery
+======================================================================
+  Checkpoint : hetero_bc_new.pt
+  Cycles     : 50
+  Episodes/mol/cycle: 5
+  Device     : cuda:0
+  Molecules  : ['H2O', 'C2H2', 'CH4', 'H3N']
+
+Loading BC checkpoint...
+Detected hetero_mode=True from checkpoint
+
+Starting PPO fine-tuning for 50 cycles...
+======================================================================
+/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/site-packages/pennylane/_grad/grad.py:259: PennyLaneDeprecationWarning: argnum in qml.grad has been renamed to argnums to match jax and catalyst.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/home/ucas/workspace/QC_base_graph/src/model/run_ppo_finetune.py", line 491, in <module>
+    main()
+  File "/home/ucas/workspace/QC_base_graph/src/model/run_ppo_finetune.py", line 439, in main
+    env, _ = build_env(mol_name, max_steps=args.max_steps, is_eval=False)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ucas/workspace/QC_base_graph/src/model/run_ppo_finetune.py", line 56, in build_env
+    H, _ = qchem.molecular_hamiltonian(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/site-packages/pennylane/qchem/hamiltonian.py", line 379, in molecular_hamiltonian
+    return _molecular_hamiltonian_dispatch(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/functools.py", line 912, in wrapper
+    return dispatch(args[0].__class__)(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/site-packages/pennylane/qchem/hamiltonian.py", line 524, in _
+    return _molecular_hamiltonian(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/site-packages/pennylane/qchem/hamiltonian.py", line 594, in _molecular_hamiltonian
+    raise ValueError(
+ValueError: Open-shell systems are not supported for the requested backend. Use method = 'openfermion' or change the charge or spin multiplicity of the molecule.

@@ -1,0 +1,16 @@
+dataset: 140 molecules, 1053 steps
+train ex=809 | val ex=244  (FDIM=12, with 2-body <ZZ>)
+coupling-only val top1=0.463 (prev occupation-only residual best val~0.48)
+ep 0: loss=4.3746 train=0.480 VAL=0.459
+ep 25: loss=3.9646 train=0.400 VAL=0.328
+ep 50: loss=2.8347 train=0.414 VAL=0.352
+ep 75: loss=2.7802 train=0.439 VAL=0.393
+ep 100: loss=2.7336 train=0.435 VAL=0.389
+ep 125: loss=2.6510 train=0.441 VAL=0.385
+ep 150: loss=2.4965 train=0.447 VAL=0.393
+ep 175: loss=2.2926 train=0.447 VAL=0.434
+ep 200: loss=2.0899 train=0.464 VAL=0.455
+ep 225: loss=1.9528 train=0.473 VAL=0.443
+ep 249: loss=1.8860 train=0.488 VAL=0.443
+BEST val=0.480 at ep 5 | coupling-only val=0.463
+DONE retrain_2body

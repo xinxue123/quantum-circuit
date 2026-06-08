@@ -1,0 +1,91 @@
+======================================================================
+VQE Trajectory Regeneration — 21 molecules
+  50 trajs/mol, 50 steps/traj
+======================================================================
+
+--- H2 (active_e=4, n_orbs=4, 8 qubits) ---
+  singles=2, doubles=1
+  ERROR: The number of active electrons (4) can not be greater than the total number of electrons (2).
+Traceback (most recent call last):
+  File "/home/ucas/workspace/QC_base_graph/src/model/regenerate_trajectories.py", line 180, in main
+    trajectories, energies = generate_trajectories(
+                             ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ucas/workspace/QC_base_graph/src/model/regenerate_trajectories.py", line 64, in generate_trajectories
+    H, n_qubits = qchem.molecular_hamiltonian(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/site-packages/pennylane/qchem/hamiltonian.py", line 379, in molecular_hamiltonian
+    return _molecular_hamiltonian_dispatch(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/functools.py", line 912, in wrapper
+    return dispatch(args[0].__class__)(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/site-packages/pennylane/qchem/hamiltonian.py", line 524, in _
+    return _molecular_hamiltonian(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/site-packages/pennylane/qchem/hamiltonian.py", line 600, in _molecular_hamiltonian
+    return _dhf_molecular_hamiltonian(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/site-packages/pennylane/qchem/hamiltonian.py", line 463, in _dhf_molecular_hamiltonian
+    core, active = qml.qchem.active_space(
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/site-packages/pennylane/qchem/structure.py", line 141, in active_space
+    raise ValueError(
+ValueError: The number of active electrons (4) can not be greater than the total number of electrons (2).
+--- H2O (active_e=4, n_orbs=4, 8 qubits) ---
+  singles=2, doubles=1
+  Saved 7500 gates, energy range: [-73.2177, -73.2163]
+  -> H2O_synthetic.json
+--- CH4 (active_e=4, n_orbs=4, 8 qubits) ---
+  singles=2, doubles=1
+  Saved 7500 gates, energy range: [-36.5656, -36.5640]
+  -> CH4_synthetic.json
+--- NH3 (active_e=4, n_orbs=4, 8 qubits) ---
+  singles=2, doubles=1
+  Saved 7500 gates, energy range: [-53.1711, -53.1693]
+  -> NH3_synthetic.json
+--- HF (active_e=4, n_orbs=4, 8 qubits) ---
+  singles=2, doubles=1
+  ERROR: The number of core (3) + active orbitals (4) cannot be greater than the total number of orbitals (6)
+Traceback (most recent call last):
+  File "/home/ucas/workspace/QC_base_graph/src/model/regenerate_trajectories.py", line 180, in main
+    trajectories, energies = generate_trajectories(
+                             ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ucas/workspace/QC_base_graph/src/model/regenerate_trajectories.py", line 64, in generate_trajectories
+    H, n_qubits = qchem.molecular_hamiltonian(
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/site-packages/pennylane/qchem/hamiltonian.py", line 379, in molecular_hamiltonian
+    return _molecular_hamiltonian_dispatch(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/functools.py", line 912, in wrapper
+    return dispatch(args[0].__class__)(*args, **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/site-packages/pennylane/qchem/hamiltonian.py", line 524, in _
+    return _molecular_hamiltonian(
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/site-packages/pennylane/qchem/hamiltonian.py", line 600, in _molecular_hamiltonian
+    return _dhf_molecular_hamiltonian(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/site-packages/pennylane/qchem/hamiltonian.py", line 463, in _dhf_molecular_hamiltonian
+    core, active = qml.qchem.active_space(
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/site-packages/pennylane/qchem/structure.py", line 179, in active_space
+    raise ValueError(
+ValueError: The number of core (3) + active orbitals (4) cannot be greater than the total number of orbitals (6)
+--- CO (active_e=4, n_orbs=4, 8 qubits) ---
+  singles=2, doubles=1
+  Saved 7500 gates, energy range: [-109.3637, -109.3629]
+  -> CO_synthetic.json
+--- N2 (active_e=4, n_orbs=4, 8 qubits) ---
+  singles=2, doubles=1
+  Saved 7500 gates, energy range: [-103.4243, -103.4234]
+  -> N2_synthetic.json
+--- C2H2 (active_e=6, n_orbs=6, 12 qubits) ---
+  singles=4, doubles=4
+  Saved 20000 gates, energy range: [-67.6137, -67.6108]
+  -> C2H2_synthetic.json
+--- C2H4 (active_e=6, n_orbs=6, 12 qubits) ---
+  singles=4, doubles=4
+  Saved 20000 gates, energy range: [-72.3906, -72.3882]
+  -> C2H4_synthetic.json
+--- O3 (active_e=6, n_orbs=6, 12 qubits) ---
+  singles=4, doubles=4

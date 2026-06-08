@@ -1,0 +1,37 @@
+{
+  "coupling": {
+    "mean": 8.23,
+    "std": 0.16,
+    "med": 8.3,
+    "maxspread": 10,
+    "K": 5
+  },
+  "mp2_amp": {
+    "mean": 8.13,
+    "std": 0.17,
+    "med": 8.07,
+    "maxspread": 9,
+    "K": 5
+  },
+  "mp2_energy": {
+    "mean": 8.37,
+    "std": 0.15,
+    "med": 8.3,
+    "maxspread": 8,
+    "K": 5
+  },
+  "fci_amp": {
+    "mean": 7.75,
+    "std": 0.14,
+    "med": 7.77,
+    "maxspread": 7,
+    "K": 5
+  },
+  "gradient": {
+    "mean": 7.66,
+    "std": 0.09,
+    "med": 7.67,
+    "maxspread": 4,
+    "K": 3
+  }
+}

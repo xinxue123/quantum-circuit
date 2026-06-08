@@ -1,0 +1,3 @@
+final_energy,final_error_mha,input_dir,mol,n_steps,optimizer_maxiter,optimizer_message,optimizer_method,optimizer_nit,optimizer_success,reference_energy,success_1p6mha,trajectory_id,trajectory_rank
+-71.10653756777214,14.366604190570342,src/data/trajectories_adapt_strong_round2_hard_pool24,C2H6,2,160,Optimization terminated successfully.,BFGS,3,True,-71.1209041719627,False,1,0
+-71.10529628099813,15.607890964574267,src/data/trajectories_adapt_strong_round2_hard_pool24,C2H6,1,160,Optimization terminated successfully.,BFGS,2,True,-71.1209041719627,False,0,1

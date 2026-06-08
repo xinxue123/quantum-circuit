@@ -1,0 +1,68 @@
+--- Loading Expert Trajectories from JSON files ---
+Successfully loaded trajectory for H2O from /home/ucas/workspace/QC_base_graph/src/model/H2O_synthetic.json
+Successfully loaded trajectory for C2H2 from /home/ucas/workspace/QC_base_graph/src/model/C2H2_synthetic.json
+Successfully loaded trajectory for CH4 from /home/ucas/workspace/QC_base_graph/src/model/CH4_synthetic.json
+Successfully loaded trajectory for NH3 from /home/ucas/workspace/QC_base_graph/src/model/NH3_synthetic.json
+Successfully loaded trajectory for HF from /home/ucas/workspace/QC_base_graph/src/model/HF_synthetic.json
+Successfully loaded trajectory for HCl from /home/ucas/workspace/QC_base_graph/src/model/HCl_synthetic.json
+Successfully loaded trajectory for CO from /home/ucas/workspace/QC_base_graph/src/model/CO_synthetic.json
+Successfully loaded trajectory for N2 from /home/ucas/workspace/QC_base_graph/src/model/N2_synthetic.json
+Successfully loaded trajectory for PH3 from /home/ucas/workspace/QC_base_graph/src/model/PH3_synthetic.json
+Successfully loaded trajectory for H2S from /home/ucas/workspace/QC_base_graph/src/model/H2S_synthetic.json
+Successfully loaded trajectory for C2H4 from /home/ucas/workspace/QC_base_graph/src/model/C2H4_synthetic.json
+Successfully loaded trajectory for O3 from /home/ucas/workspace/QC_base_graph/src/model/O3_synthetic.json
+Successfully loaded trajectory for CO2 from /home/ucas/workspace/QC_base_graph/src/model/CO2_synthetic.json
+Successfully loaded trajectory for CH2O from /home/ucas/workspace/QC_base_graph/src/model/CH2O_synthetic.json
+Successfully loaded trajectory for CH3Cl from /home/ucas/workspace/QC_base_graph/src/model/CH3Cl_synthetic.json
+Successfully loaded trajectory for CH3F from /home/ucas/workspace/QC_base_graph/src/model/CH3F_synthetic.json
+Successfully loaded trajectory for C2H2_6e from /home/ucas/workspace/QC_base_graph/src/model/C2H2_6e_synthetic.json
+Successfully loaded trajectory for H2CO from /home/ucas/workspace/QC_base_graph/src/model/H2CO_synthetic.json
+Successfully loaded trajectory for HCOOH from /home/ucas/workspace/QC_base_graph/src/model/HCOOH_synthetic.json
+Successfully loaded trajectory for CH3OH from /home/ucas/workspace/QC_base_graph/src/model/CH3OH_synthetic.json
+Successfully loaded trajectory for H2O_10e from /home/ucas/workspace/QC_base_graph/src/model/H2O_10e_synthetic.json
+Successfully loaded trajectory for NH3_10e from /home/ucas/workspace/QC_base_graph/src/model/NH3_10e_synthetic.json
+Successfully loaded trajectory for CH4_10e from /home/ucas/workspace/QC_base_graph/src/model/CH4_10e_synthetic.json
+Successfully loaded trajectory for HF_10e from /home/ucas/workspace/QC_base_graph/src/model/HF_10e_synthetic.json
+Successfully loaded trajectory for H2 from /home/ucas/workspace/QC_base_graph/src/model/H2_synthetic.json
+Successfully loaded trajectory for LiH from /home/ucas/workspace/QC_base_graph/src/model/LiH_synthetic.json
+Successfully loaded distributed for H2O from /home/ucas/workspace/QC_base_graph/src/model/H2O_history.json
+Successfully loaded distributed for C2H2 from /home/ucas/workspace/QC_base_graph/src/model/C2H2_history.json
+Successfully loaded distributed for CH4 from /home/ucas/workspace/QC_base_graph/src/model/CH4_history.json
+Successfully loaded distributed for NH3 from /home/ucas/workspace/QC_base_graph/src/model/H2O_history.json
+Successfully loaded distributed for HF from /home/ucas/workspace/QC_base_graph/src/model/H2O_history.json
+Successfully loaded distributed for HCl from /home/ucas/workspace/QC_base_graph/src/model/H2O_history.json
+Successfully loaded distributed for CO from /home/ucas/workspace/QC_base_graph/src/model/H2O_history.json
+Successfully loaded distributed for N2 from /home/ucas/workspace/QC_base_graph/src/model/H2O_history.json
+Successfully loaded distributed for PH3 from /home/ucas/workspace/QC_base_graph/src/model/H2O_history.json
+Successfully loaded distributed for H2S from /home/ucas/workspace/QC_base_graph/src/model/H2O_history.json
+Successfully loaded distributed for C2H4 from /home/ucas/workspace/QC_base_graph/src/model/H2O_history.json
+Successfully loaded distributed for O3 from /home/ucas/workspace/QC_base_graph/src/model/H2O_history.json
+Successfully loaded distributed for CO2 from /home/ucas/workspace/QC_base_graph/src/model/CO2_history.json
+Successfully loaded distributed for CH2O from /home/ucas/workspace/QC_base_graph/src/model/CH2O_history.json
+Successfully loaded distributed for CH3Cl from /home/ucas/workspace/QC_base_graph/src/model/CH2O_history.json
+Successfully loaded distributed for CH3F from /home/ucas/workspace/QC_base_graph/src/model/CH2O_history.json
+Successfully loaded distributed for C2H2_6e from /home/ucas/workspace/QC_base_graph/src/model/CO2_history.json
+Successfully loaded distributed for H2CO from /home/ucas/workspace/QC_base_graph/src/model/CH2O_history.json
+Successfully loaded distributed for HCOOH from /home/ucas/workspace/QC_base_graph/src/model/CH2O_history.json
+Successfully loaded distributed for CH3OH from /home/ucas/workspace/QC_base_graph/src/model/CH2O_history.json
+Successfully loaded distributed for H2O_10e from /home/ucas/workspace/QC_base_graph/src/model/H2O_history.json
+Successfully loaded distributed for NH3_10e from /home/ucas/workspace/QC_base_graph/src/model/H2O_history.json
+Successfully loaded distributed for CH4_10e from /home/ucas/workspace/QC_base_graph/src/model/CH4_history.json
+Successfully loaded distributed for HF_10e from /home/ucas/workspace/QC_base_graph/src/model/H2O_history.json
+Successfully loaded distributed for H2 from /home/ucas/workspace/QC_base_graph/src/model/H2O_history.json
+Successfully loaded distributed for LiH from /home/ucas/workspace/QC_base_graph/src/model/H2O_history.json
+--- Expert distributed Loading Complete ---
+Using device: cuda:0
+--- Generating Expert Dataset ---
+Using device: cuda:0
+Error executing job with overrides: ['training.num_epochs=400', 'training.hetero_mode=true', 'training.agent_learning_rate=3e-4']
+Traceback (most recent call last):
+  File "/home/ucas/workspace/QC_base_graph/src/model/behavioral_cloning_for_graph.py", line 1799, in main
+    expert_dataset, obs_rms, train_env = generate_expert_dataset_ase(
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ucas/workspace/QC_base_graph/src/model/behavioral_cloning_for_graph.py", line 612, in generate_expert_dataset_ase
+    gate_type_idx = train_env.gate_types.index(expert_action_dict['type'])
+                                               ~~~~~~~~~~~~~~~~~~^^^^^^^^
+TypeError: list indices must be integers or slices, not str
+
+Set the environment variable HYDRA_FULL_ERROR=1 for a complete stack trace.

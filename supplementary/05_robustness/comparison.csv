@@ -1,0 +1,18 @@
+axis,system,result
+cc-pVDZ basis,"CH2O (6,6)","chem-acc at 3 ops, 1.32 mHa"
+cc-pVDZ basis,"CO (4,4)","chem-acc at 2 ops, 0.13 mHa"
+cc-pVDZ basis,"H2O (4,4)","chem-acc at 1 ops, 0.04 mHa"
+cc-pVDZ basis,"H2O (6,6)","chem-acc at 2 ops, 1.59 mHa"
+cc-pVDZ basis,"N2 (4,4)","chem-acc at 2 ops, 0.62 mHa"
+cc-pVDZ basis,"N2 (6,6)","chem-acc at 5 ops, 1.54 mHa"
+depolarizing noise,"H2O (8q,1ops)",noiseless 1.166 -> p=1e-3: 3.949 mHa
+depolarizing noise,"N2 (12q,9ops)",noiseless 1.5377 -> p=1e-3: 39.716 mHa
+fermion mapping,H2O jordan_wigner,"FCI -73.250614, 1ops, 1.17 mHa"
+fermion mapping,H2O bravyi_kitaev,"FCI -73.250614, 1ops, 1.17 mHa"
+fermion mapping,H2O parity,"FCI -73.250614, 1ops, 1.17 mHa"
+fermion mapping,LiH jordan_wigner,"FCI -7.664734, 1ops, 1.40 mHa"
+fermion mapping,LiH bravyi_kitaev,"FCI -7.664734, 1ops, 1.40 mHa"
+fermion mapping,LiH parity,"FCI -7.664734, 1ops, 1.40 mHa"
+fermion mapping,NH3 jordan_wigner,"FCI -53.167194, 1ops, 1.38 mHa"
+fermion mapping,NH3 bravyi_kitaev,"FCI -53.167194, 1ops, 1.38 mHa"
+fermion mapping,NH3 parity,"FCI -53.167194, 1ops, 1.38 mHa"

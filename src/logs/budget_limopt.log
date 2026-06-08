@@ -1,0 +1,64 @@
+21:48:55 INFO  Loaded /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/seed0/hetero_ppo.pt  missing=0  unexpected=0
+/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/site-packages/pennylane/_grad/grad.py:259: PennyLaneDeprecationWarning: argnum in qml.grad has been renamed to argnums to match jax and catalyst.
+  warnings.warn(
+21:49:13 INFO    C2H2_min ref=-67.63936 HF=-67.61079 E_post=-67.61094 err_post=  28.42 mHa chem_acc=False rec=  0.5%
+21:49:22 INFO    CO_min   ref=-109.37614 HF=-109.36373 E_post=-109.36523 err_post=  10.90 mHa chem_acc=False rec= 12.1%
+21:49:31 INFO    N2_min   ref=-103.43506 HF=-103.42429 E_post=-103.43441 err_post=   0.66 mHa chem_acc=True rec= 93.9%
+21:49:47 INFO    CH2O_min ref=-107.61269 HF=-107.60925 E_post=-107.61109 err_post=   1.60 mHa chem_acc=False rec= 53.4%
+21:50:20 INFO    C2H4_min ref=-72.35210 HF=-72.34838 E_post=-72.35035 err_post=   1.75 mHa chem_acc=False rec= 53.0%
+21:50:52 INFO    CH4O_min ref=-106.93220 HF=-106.92668 E_post=-106.92799 err_post=   4.21 mHa chem_acc=False rec= 23.7%
+21:51:58 INFO    C2H6_min ref=-71.10825 HF=-71.10530 E_post=-71.10694 err_post=   1.32 mHa chem_acc=True rec= 55.5%
+21:52:56 INFO    CO2_min  ref=-178.30319 HF=-178.30213 E_post=-178.30314 err_post=   0.05 mHa chem_acc=True rec= 95.2%
+[hetero] budget= 3: chem-acc 3/8  C2H2 = 28.42 CO   = 10.90 N2   =  0.66 CH2O =  1.60 C2H4 =  1.75 CH4O =  4.21 C2H6 =  1.32 CO2  =  0.05
+21:53:13 INFO    C2H2_min ref=-67.63936 HF=-67.61079 E_post=-67.61865 err_post=  20.71 mHa chem_acc=False rec= 27.5%
+21:53:23 INFO    CO_min   ref=-109.37614 HF=-109.36373 E_post=-109.37100 err_post=   5.13 mHa chem_acc=False rec= 58.6%
+21:53:32 INFO    N2_min   ref=-103.43506 HF=-103.42429 E_post=-103.43506 err_post=   0.00 mHa chem_acc=True rec=100.0%
+21:53:49 INFO    CH2O_min ref=-107.61269 HF=-107.60925 E_post=-107.61269 err_post=   0.00 mHa chem_acc=True rec=100.0%
+21:54:21 INFO    C2H4_min ref=-72.35210 HF=-72.34838 E_post=-72.35210 err_post=   0.00 mHa chem_acc=True rec=100.0%
+21:54:55 INFO    CH4O_min ref=-106.93220 HF=-106.92668 E_post=-106.92820 err_post=   4.00 mHa chem_acc=False rec= 27.5%
+21:56:03 INFO    C2H6_min ref=-71.10825 HF=-71.10530 E_post=-71.10825 err_post=   0.00 mHa chem_acc=True rec=100.0%
+21:57:05 INFO    CO2_min  ref=-178.30319 HF=-178.30213 E_post=-178.30319 err_post=   0.00 mHa chem_acc=True rec=100.0%
+[hetero] budget= 5: chem-acc 5/8  C2H2 = 20.71 CO   =  5.13 N2   =  0.00 CH2O =  0.00 C2H4 =  0.00 CH4O =  4.00 C2H6 =  0.00 CO2  =  0.00
+21:57:23 INFO    C2H2_min ref=-67.63936 HF=-67.61079 E_post=-67.62607 err_post=  13.29 mHa chem_acc=False rec= 53.5%
+21:57:33 INFO    CO_min   ref=-109.37614 HF=-109.36373 E_post=-109.37613 err_post=   0.00 mHa chem_acc=True rec=100.0%
+21:57:43 INFO    N2_min   ref=-103.43506 HF=-103.42429 E_post=-103.43506 err_post=   0.00 mHa chem_acc=True rec=100.0%
+21:58:01 INFO    CH2O_min ref=-107.61269 HF=-107.60925 E_post=-107.61269 err_post=   0.00 mHa chem_acc=True rec=100.0%
+21:58:38 INFO    C2H4_min ref=-72.35210 HF=-72.34838 E_post=-72.35210 err_post=   0.00 mHa chem_acc=True rec=100.0%
+21:59:13 INFO    CH4O_min ref=-106.93220 HF=-106.92668 E_post=-106.93215 err_post=   0.05 mHa chem_acc=True rec= 99.1%
+22:00:21 INFO    C2H6_min ref=-71.10825 HF=-71.10530 E_post=-71.10825 err_post=   0.00 mHa chem_acc=True rec=100.0%
+22:01:23 INFO    CO2_min  ref=-178.30319 HF=-178.30213 E_post=-178.30319 err_post=   0.00 mHa chem_acc=True rec=100.0%
+[hetero] budget= 8: chem-acc 7/8  C2H2 = 13.29 CO   =  0.00 N2   =  0.00 CH2O =  0.00 C2H4 =  0.00 CH4O =  0.05 C2H6 =  0.00 CO2  =  0.00
+22:01:41 INFO    C2H2_min ref=-67.63936 HF=-67.61079 E_post=-67.63382 err_post=   5.54 mHa chem_acc=False rec= 80.6%
+22:01:52 INFO    CO_min   ref=-109.37614 HF=-109.36373 E_post=-109.37613 err_post=   0.00 mHa chem_acc=True rec=100.0%
+22:02:02 INFO    N2_min   ref=-103.43506 HF=-103.42429 E_post=-103.43506 err_post=   0.00 mHa chem_acc=True rec=100.0%
+22:02:20 INFO    CH2O_min ref=-107.61269 HF=-107.60925 E_post=-107.61269 err_post=   0.00 mHa chem_acc=True rec=100.0%
+22:02:53 INFO    C2H4_min ref=-72.35210 HF=-72.34838 E_post=-72.35210 err_post=   0.00 mHa chem_acc=True rec=100.0%
+22:03:28 INFO    CH4O_min ref=-106.93220 HF=-106.92668 E_post=-106.93215 err_post=   0.05 mHa chem_acc=True rec= 99.1%
+22:04:36 INFO    C2H6_min ref=-71.10825 HF=-71.10530 E_post=-71.10825 err_post=   0.00 mHa chem_acc=True rec=100.0%
+22:05:36 INFO    CO2_min  ref=-178.30319 HF=-178.30213 E_post=-178.30319 err_post=   0.00 mHa chem_acc=True rec=100.0%
+[hetero] budget=15: chem-acc 7/8  C2H2 =  5.54 CO   =  0.00 N2   =  0.00 CH2O =  0.00 C2H4 =  0.00 CH4O =  0.05 C2H6 =  0.00 CO2  =  0.00
+22:05:36 INFO  Loaded /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/seed0/homo_ppo.pt  missing=0  unexpected=0
+22:05:54 INFO    C2H2_min ref=-67.63936 HF=-67.61079 E_post=-67.61438 err_post=  24.98 mHa chem_acc=False rec= 12.6%
+22:06:03 INFO    CO_min   ref=-109.37614 HF=-109.36373 E_post=-109.36587 err_post=  10.26 mHa chem_acc=False rec= 17.3%
+22:06:12 INFO    N2_min   ref=-103.43506 HF=-103.42429 E_post=-103.43441 err_post=   0.66 mHa chem_acc=True rec= 93.9%
+22:06:29 INFO    CH2O_min ref=-107.61269 HF=-107.60925 E_post=-107.61109 err_post=   1.60 mHa chem_acc=False rec= 53.4%
+22:07:02 INFO    C2H4_min ref=-72.35210 HF=-72.34838 E_post=-72.35177 err_post=   0.33 mHa chem_acc=True rec= 91.1%
+22:07:35 INFO    CH4O_min ref=-106.93220 HF=-106.92668 E_post=-106.92799 err_post=   4.21 mHa chem_acc=False rec= 23.7%
+22:08:41 INFO    C2H6_min ref=-71.10825 HF=-71.10530 E_post=-71.10694 err_post=   1.32 mHa chem_acc=True rec= 55.5%
+22:09:40 INFO    CO2_min  ref=-178.30319 HF=-178.30213 E_post=-178.30314 err_post=   0.05 mHa chem_acc=True rec= 95.2%
+[homo] budget= 3: chem-acc 4/8  C2H2 = 24.98 CO   = 10.26 N2   =  0.66 CH2O =  1.60 C2H4 =  0.33 CH4O =  4.21 C2H6 =  1.32 CO2  =  0.05
+22:09:58 INFO    C2H2_min ref=-67.63936 HF=-67.61079 E_post=-67.61438 err_post=  24.98 mHa chem_acc=False rec= 12.6%
+22:10:07 INFO    CO_min   ref=-109.37614 HF=-109.36373 E_post=-109.37100 err_post=   5.13 mHa chem_acc=False rec= 58.6%
+22:10:16 INFO    N2_min   ref=-103.43506 HF=-103.42429 E_post=-103.43506 err_post=   0.00 mHa chem_acc=True rec=100.0%
+22:10:33 INFO    CH2O_min ref=-107.61269 HF=-107.60925 E_post=-107.61269 err_post=   0.00 mHa chem_acc=True rec=100.0%
+22:11:06 INFO    C2H4_min ref=-72.35210 HF=-72.34838 E_post=-72.35210 err_post=   0.00 mHa chem_acc=True rec=100.0%
+22:11:39 INFO    CH4O_min ref=-106.93220 HF=-106.92668 E_post=-106.93099 err_post=   1.21 mHa chem_acc=True rec= 78.1%
+22:12:45 INFO    C2H6_min ref=-71.10825 HF=-71.10530 E_post=-71.10825 err_post=   0.00 mHa chem_acc=True rec=100.0%
+22:13:44 INFO    CO2_min  ref=-178.30319 HF=-178.30213 E_post=-178.30319 err_post=   0.00 mHa chem_acc=True rec=100.0%
+[homo] budget= 5: chem-acc 6/8  C2H2 = 24.98 CO   =  5.13 N2   =  0.00 CH2O =  0.00 C2H4 =  0.00 CH4O =  1.21 C2H6 =  0.00 CO2  =  0.00
+22:14:02 INFO    C2H2_min ref=-67.63936 HF=-67.61079 E_post=-67.62607 err_post=  13.29 mHa chem_acc=False rec= 53.5%
+22:14:11 INFO    CO_min   ref=-109.37614 HF=-109.36373 E_post=-109.37613 err_post=   0.00 mHa chem_acc=True rec=100.0%
+22:14:20 INFO    N2_min   ref=-103.43506 HF=-103.42429 E_post=-103.43506 err_post=   0.00 mHa chem_acc=True rec=100.0%
+22:14:38 INFO    CH2O_min ref=-107.61269 HF=-107.60925 E_post=-107.61269 err_post=   0.00 mHa chem_acc=True rec=100.0%
+22:15:11 INFO    C2H4_min ref=-72.35210 HF=-72.34838 E_post=-72.35210 err_post=   0.00 mHa chem_acc=True rec=100.0%
+22:15:45 INFO    CH4O_min ref=-106.93220 HF=-106.92668 E_post=-106.93215 err_post=   0.05 mHa chem_acc=True rec= 99.1%

@@ -1,0 +1,16 @@
+dataset: 140 molecules, 1053 steps
+/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/site-packages/pennylane_lightning/lightning_base/_serialize.py:364: Casting complex values to real discards the imaginary part
+train ex=809 val ex=244 | coupling-only val=0.459 (off-diagonal 1-RDM features)
+ep 0: loss=4.3748 train=0.485 VAL=0.459
+ep 25: loss=3.8682 train=0.382 VAL=0.299
+ep 50: loss=2.7603 train=0.440 VAL=0.398
+ep 75: loss=2.6212 train=0.446 VAL=0.398
+ep 100: loss=2.4462 train=0.459 VAL=0.393
+ep 125: loss=2.1888 train=0.456 VAL=0.406
+ep 150: loss=1.9808 train=0.480 VAL=0.434
+ep 175: loss=1.8679 train=0.493 VAL=0.451
+ep 200: loss=1.8205 train=0.512 VAL=0.451
+ep 225: loss=1.7941 train=0.511 VAL=0.439
+ep 249: loss=1.7769 train=0.511 VAL=0.459
+BEST val=0.475 at ep 1 | coupling-only val=0.459
+DONE retrain_offdiag

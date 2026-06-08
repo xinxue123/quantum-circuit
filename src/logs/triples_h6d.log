@@ -1,0 +1,5 @@
+Hchain6_str: nq=12 FCI=-3.08540 | #S+D=117
+S+D (product UCC) ceiling: err=5.275 mHa  (9s)
+triples screened=400 (61s); added top 12
+JOINT S+D+12T: err=4.231 mHa chem=False  (14s)
+{"mol": "Hchain6_str", "sd_err_mHa": 5.275, "joint_err_mHa": 4.231, "chem_acc": false, "n_triples": 12}

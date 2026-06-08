@@ -1,0 +1,4 @@
+system,ansatz,error_to_FCI_mHa,chem_acc
+"stretched H6 (6,6) 12q",S+D (UCCSD),5.28,no
+"stretched H6 (6,6) 12q",+80 triples,3.32,no
+"stretched H6 (6,6) 12q",+150 quadruples (UCCSDTQ),0.07,yes

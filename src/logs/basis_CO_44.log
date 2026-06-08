@@ -1,0 +1,1 @@
+{"mol": "CO", "mode": "graph", "n_ops": 2, "err_mHa": 0.12867816660389053, "chem": true, "nfev": 9, "sel_cost": 2, "pool": 26, "t": 0.4783487319946289, "wall_s": 11.4, "basis": "cc-pvdz", "active": "(4,4)"}

@@ -1,0 +1,17 @@
+[
+  {
+    "ansatz": "UCCSD",
+    "err_mHa": 5.275,
+    "chem": false
+  },
+  {
+    "ansatz": "+80 triples",
+    "err_mHa": 3.323,
+    "chem": false
+  },
+  {
+    "ansatz": "+150 quadruples (UCCSDTQ)",
+    "err_mHa": 0.068,
+    "chem": true
+  }
+]

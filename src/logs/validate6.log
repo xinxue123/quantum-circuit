@@ -1,0 +1,16 @@
+[train_one] seed=0 variant=hetero mols=['H2', 'LiH', 'HF', 'H2O', 'NH3', 'CH4'] bc_epochs=1 ppo_cycles=1 device=cuda:0
+08:46:05 INFO  ADAPTTrajectoryDataset: 470 total samples from 6 molecule files | per-mol: {'H2': 30, 'LiH': 30, 'CH4': 180, 'H2O': 60, 'HF': 48, 'NH3': 122}
+08:46:06 INFO  ADAPTTrajectoryDataset: 2585 total samples from 25 molecule files | per-mol: {'H2': 30, 'HCl': 6, 'LiH': 30, 'CH3Cl': 90, 'CH3F': 90, 'CH4': 180, 'H2O': 60, 'H2S': 23, 'HF': 48, 'NH3': 122, 'PH3': 90, 'C2H2_6e': 71, 'C2H2': 166, 'C2H4': 166, 'CH2O': 129, 'CH4O': 300, 'CH4_10e': 96, 'CO2': 88, 'CO': 241, 'H2CO': 96, 'H2O_10e': 96, 'HCOOH': 96, 'HF_10e': 96, 'N2': 79, 'O3': 96}
+08:46:06 WARNING  BCTrainer forcing num_workers=0 because PyG graph collation in worker subprocesses is unstable in this setup
+08:46:07 INFO  Epoch 1/1: loss=3.4810 gate=0.7083 ce=1.6361 phi=0.0071 ent=1.0063
+08:46:07 INFO    val_loss=3.0439
+08:46:07 INFO    ★ new best val_loss=3.0439
+08:46:07 INFO  Final checkpoint → outputs/validate_train_one6/hetero_bc.pt
+[train_one] BC done -> outputs/validate_train_one6/hetero_bc.pt
+08:46:07 INFO  Loaded outputs/validate_train_one6/hetero_bc.pt  missing=0  unexpected=0
+/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/site-packages/pennylane/_grad/grad.py:259: PennyLaneDeprecationWarning: argnum in qml.grad has been renamed to argnums to match jax and catalyst.
+  warnings.warn(
+08:47:15 INFO  [PPO] cycle 1/1  pg=-0.0217  ent=1.6742  mean_reward=-0.0093  eval_mean_reward=nan  t=61s
+08:47:15 INFO    Best validation score -0.0093 → saved outputs/validate_train_one6/hetero_ppo.pt
+08:47:15 INFO    Final model saved → outputs/validate_train_one6/hetero_ppo_final.pt
+[train_one] PPO done -> outputs/validate_train_one6/hetero_ppo.pt

@@ -1,0 +1,70 @@
+{
+  "uses_ppo_rollouts": false,
+  "source": "offline_adapt_vqe",
+  "rows": [
+    {
+      "mol": "C2H2",
+      "trajectory_id": 0,
+      "n_steps": 24,
+      "final_energy": -67.64466056804292,
+      "reference_energy": -67.64523771069646,
+      "final_error_mha": 0.5771426535403634,
+      "success_1p6mha": true,
+      "optimizer_method": "BFGS",
+      "optimizer_maxiter": 400,
+      "optimizer_nit": 7,
+      "optimizer_success": true,
+      "optimizer_message": "Optimization terminated successfully.",
+      "input_dir": "src/data/trajectories_adapt_strong_round4_c2h2_min24",
+      "trajectory_rank": 0
+    },
+    {
+      "mol": "C2H2",
+      "trajectory_id": 0,
+      "n_steps": 18,
+      "final_energy": -67.64320933479242,
+      "reference_energy": -67.64523771069646,
+      "final_error_mha": 2.0283759040466975,
+      "success_1p6mha": false,
+      "optimizer_method": "BFGS",
+      "optimizer_maxiter": 400,
+      "optimizer_nit": 9,
+      "optimizer_success": true,
+      "optimizer_message": "Optimization terminated successfully.",
+      "input_dir": "src/data/trajectories_adapt_strong_round3_c2h2_min18",
+      "trajectory_rank": 1
+    },
+    {
+      "mol": "C2H2",
+      "trajectory_id": 0,
+      "n_steps": 10,
+      "final_energy": -67.6412594346492,
+      "reference_energy": -67.64523771069646,
+      "final_error_mha": 3.978276047263307,
+      "success_1p6mha": false,
+      "optimizer_method": "BFGS",
+      "optimizer_maxiter": 400,
+      "optimizer_nit": 9,
+      "optimizer_success": true,
+      "optimizer_message": "Optimization terminated successfully.",
+      "input_dir": "src/data/trajectories_adapt_strong_round1_hard",
+      "trajectory_rank": 2
+    },
+    {
+      "mol": "C2H2",
+      "trajectory_id": 20,
+      "n_steps": 15,
+      "final_energy": -67.62142240067091,
+      "reference_energy": -67.64523771069646,
+      "final_error_mha": 23.81531002555448,
+      "success_1p6mha": false,
+      "optimizer_method": "BFGS",
+      "optimizer_maxiter": 400,
+      "optimizer_nit": 46,
+      "optimizer_success": true,
+      "optimizer_message": "Optimization terminated successfully.",
+      "input_dir": "src/data/trajectories_curated/curated_train",
+      "trajectory_rank": 3
+    }
+  ]
+}

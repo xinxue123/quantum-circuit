@@ -1,0 +1,19 @@
+merged dataset: 140 molecules, 1053 steps
+train mols=120 ex=809 | val mols=20 ex=244
+coupling-only top1: train=0.483 val=0.463
+ep 0: loss=4.3751 train=0.483 VAL=0.463
+ep 25: loss=4.1095 train=0.371 VAL=0.279
+ep 50: loss=3.0107 train=0.391 VAL=0.311
+ep 75: loss=2.6929 train=0.433 VAL=0.381
+ep 100: loss=2.5499 train=0.450 VAL=0.406
+ep 125: loss=2.3950 train=0.457 VAL=0.418
+ep 150: loss=2.1909 train=0.462 VAL=0.443
+ep 175: loss=2.0215 train=0.472 VAL=0.434
+ep 200: loss=1.9095 train=0.486 VAL=0.434
+ep 225: loss=1.8511 train=0.493 VAL=0.459
+ep 249: loss=1.8212 train=0.497 VAL=0.451
+BEST val=0.480 at ep 2 | coupling-only val=0.463
+
+=== FEASIBILITY C2H6 (10,10) ===
+  step-0 picks max-coupling? True  top-10 overlap=10/10  mean|resid|=0.0067
+DONE retrain_residual

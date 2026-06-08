@@ -1,0 +1,4 @@
+BASE=outputs/phase1_20260531_085133
+start=2026年 05月 31日 星期日 08:51:33 CST
+waiting for 6 training jobs...
+=== TRAINING DONE (failures=0) 2026年 05月 31日 星期日 09:53:57 CST ===

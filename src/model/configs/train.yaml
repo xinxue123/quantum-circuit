@@ -1,0 +1,42 @@
+data:
+  _target_: schnetpack.datasets.QM9
+  batch_size: 1
+  datapath: /home/ucas/workspace/QC_base_graph/src/dbs/qm9_subset.db
+  distance_unit: Ang
+  num_train: 10
+  num_val: 10000
+  pin_memory: true
+  property_units:
+    energy_U: Ha
+    energy_U0: Ha
+    enthalpy_H: Ha
+    free_energy: Ha
+    gap: Ha
+    homo: Ha
+    lumo: Ha
+    zpve: Ha
+  remove_uncharacterized: true
+  transforms:
+  - _target_: schnetpack.transform.SubtractCenterOfMass
+  - _target_: schnetpack.transform.MatScipyNeighborList
+    cutoff: ${globals.cutoff}
+  - _target_: schnetpack.transform.CastTo32
+globals:
+  agent_path: /home/ucas/workspace/QC_base_graph/src/model/homo_bc.pt
+  aggregation: sum
+  best_model_path: /home/ucas/workspace/QC_base_graph/test+.pt
+  best_obs_stats_path: /home/ucas/workspace/QC_base_graph/src/model/obs_rms_stats_best.npz
+  cutoff: 5.0
+  lr: 5e-4
+  model_path: /home/ucas/workspace/QC_base_graph/test+.pt
+  obs_stats_path: /home/ucas/workspace/QC_base_graph/src/model/obs_rms_stats.npz
+  obs_stats_path_behav: /home/ucas/workspace/QC_base_graph/src/model/obs_rms_stats_behavioral.npz
+  opti_model_path: /home/ucas/workspace/QC_base_graph/opti_model.pth
+  property: energy_U0
+  root_path: /home/ucas/workspace/QC_base_graph/src/model
+hetero_mode: false
+num_epochs: 400
+training:
+  agent_learning_rate: 3e-4
+  hetero_mode: false
+  num_epochs: 400

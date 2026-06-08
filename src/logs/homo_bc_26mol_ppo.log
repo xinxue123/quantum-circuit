@@ -1,0 +1,7 @@
+usage: run_ppo_finetune.py [-h] --checkpoint CHECKPOINT
+                           [--num-cycles NUM_CYCLES] [--eval-every EVAL_EVERY]
+                           [--num-episodes NUM_EPISODES]
+                           [--molecules MOLECULES] [--max-steps MAX_STEPS]
+                           [--ppo-epochs PPO_EPOCHS] [--clip-eps CLIP_EPS]
+                           [--lr LR] [--output OUTPUT]
+run_ppo_finetune.py: error: unrecognized arguments: CH4 CH2O H3N CHN C2H2

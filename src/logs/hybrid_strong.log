@@ -1,0 +1,13 @@
+{"mol": "Hchain4_eq", "mode": "static", "K": 16, "n_ops": 8, "err_mHa": 0.812, "chem": true, "sel_cost": 0, "t": 1.3}
+{"mol": "Hchain4_eq", "mode": "hybrid", "K": 16, "n_ops": 8, "err_mHa": 0.812, "chem": true, "sel_cost": 113, "t": 2.0}
+{"mol": "Hchain4_mid", "mode": "static", "K": 16, "n_ops": 10, "err_mHa": 0.155, "chem": true, "sel_cost": 0, "t": 1.6}
+{"mol": "Hchain4_mid", "mode": "hybrid", "K": 16, "n_ops": 9, "err_mHa": 1.361, "chem": true, "sel_cost": 123, "t": 2.0}
+{"mol": "Hchain4_str", "mode": "static", "K": 16, "n_ops": 10, "err_mHa": 0.695, "chem": true, "sel_cost": 0, "t": 1.8}
+{"mol": "Hchain4_str", "mode": "hybrid", "K": 16, "n_ops": 10, "err_mHa": 0.695, "chem": true, "sel_cost": 132, "t": 2.6}
+{"mol": "Hchain6_eq", "mode": "static", "K": 16, "n_ops": 36, "err_mHa": 1.585, "chem": true, "sel_cost": 0, "t": 38.8}
+{"mol": "Hchain6_eq", "mode": "hybrid", "K": 16, "n_ops": 35, "err_mHa": 1.322, "chem": true, "sel_cost": 560, "t": 58.6}
+{"mol": "Hchain6_mid", "mode": "static", "K": 16, "n_ops": 47, "err_mHa": 1.42, "chem": true, "sel_cost": 0, "t": 34.0}
+{"mol": "Hchain6_mid", "mode": "hybrid", "K": 16, "n_ops": 47, "err_mHa": 1.42, "chem": true, "sel_cost": 752, "t": 64.3}
+
+=== SUMMARY (K=16): static mean_ops=22.2 (cost 0) | hybrid mean_ops=21.8 cost=336 (5/5 chem) ===
+WROTE hybrid.json

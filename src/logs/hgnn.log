@@ -1,0 +1,15 @@
+train molecules=10 examples=38 | val molecules=2 examples=8
+ep 0: loss=4.5911 train-acc=0.000 VAL-acc=0.000
+ep 50: loss=4.5235 train-acc=0.053 VAL-acc=0.125
+ep 100: loss=4.4444 train-acc=0.053 VAL-acc=0.125
+ep 150: loss=4.4140 train-acc=0.053 VAL-acc=0.125
+ep 200: loss=4.3862 train-acc=0.053 VAL-acc=0.125
+ep 250: loss=4.3506 train-acc=0.053 VAL-acc=0.125
+ep 299: loss=4.3182 train-acc=0.053 VAL-acc=0.125
+
+=== FEASIBILITY: transfer to C2H6 (10,10), no VQE ===
+  #cands=825  no feature explosion: max|score|=10.251
+  step-0 model top-1 coupling=0.0000 (max=0.1116); picks max-coupling? False
+  step-0 top-10 overlap with coupling: 0/10
+  ranking shifts when 2 ops marked selected? mean|Δscore|=0.0595  Kendall-changed top-5: 5
+DONE hgnn feasibility

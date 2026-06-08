@@ -1,0 +1,25 @@
+{"mol": "qm9_gdb_9_66", "mode": "random", "n_ops": 60, "err_mHa": 9.191961076339794, "chem": false, "nfev": 297, "sel_cost": 60, "pool": 117, "t": 31.482017755508423}
+12:47:36 INFO  Loaded /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/seed0/hetero_ppo.pt  missing=0  unexpected=0
+/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/site-packages/pennylane/_grad/grad.py:259: PennyLaneDeprecationWarning: argnum in qml.grad has been renamed to argnums to match jax and catalyst.
+  warnings.warn(
+{"mol": "qm9_gdb_9_66", "mode": "hybrid", "n_ops": 40, "err_mHa": 18.681026209392826, "chem": false, "nfev": 180, "sel_cost": 820, "pool": 40, "t": 59.357019901275635}
+{"mol": "qm9_gdb_10_66", "mode": "random", "n_ops": 60, "err_mHa": 6.438505777694559, "chem": false, "nfev": 266, "sel_cost": 60, "pool": 117, "t": 27.941014528274536}
+12:49:17 INFO  Loaded /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/seed0/hetero_ppo.pt  missing=0  unexpected=0
+{"mol": "qm9_gdb_10_66", "mode": "hybrid", "n_ops": 40, "err_mHa": 11.361567305442577, "chem": false, "nfev": 173, "sel_cost": 820, "pool": 40, "t": 59.287155866622925}
+{"mol": "qm9_gdb_11_66", "mode": "random", "n_ops": 60, "err_mHa": 6.418109874346101, "chem": false, "nfev": 229, "sel_cost": 60, "pool": 117, "t": 23.91222381591797}
+12:50:53 INFO  Loaded /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/seed0/hetero_ppo.pt  missing=0  unexpected=0
+{"mol": "qm9_gdb_11_66", "mode": "hybrid", "n_ops": 40, "err_mHa": 2.2452814510529606, "chem": false, "nfev": 157, "sel_cost": 820, "pool": 40, "t": 57.79685115814209}
+{"mol": "qm9_gdb_12_66", "mode": "random", "n_ops": 60, "err_mHa": 2.7575971662656684, "chem": false, "nfev": 249, "sel_cost": 60, "pool": 117, "t": 26.416394233703613}
+12:52:31 INFO  Loaded /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/seed0/hetero_ppo.pt  missing=0  unexpected=0
+{"mol": "qm9_gdb_12_66", "mode": "hybrid", "n_ops": 40, "err_mHa": 10.229750201148136, "chem": false, "nfev": 145, "sel_cost": 820, "pool": 40, "t": 56.69592261314392}
+{"mol": "qm9_gdb_13_66", "mode": "random", "n_ops": 60, "err_mHa": 3.0405459212801134, "chem": false, "nfev": 195, "sel_cost": 60, "pool": 117, "t": 20.66008234024048}
+12:54:01 INFO  Loaded /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/seed0/hetero_ppo.pt  missing=0  unexpected=0
+{"mol": "qm9_gdb_13_66", "mode": "hybrid", "n_ops": 40, "err_mHa": 3.8685455721179096, "chem": false, "nfev": 134, "sel_cost": 820, "pool": 40, "t": 55.734519481658936}
+{"mol": "qm9_gdb_14_66", "mode": "random", "n_ops": 60, "err_mHa": 2.177687189146127, "chem": false, "nfev": 220, "sel_cost": 60, "pool": 117, "t": 23.22635555267334}
+12:55:33 INFO  Loaded /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/seed0/hetero_ppo.pt  missing=0  unexpected=0
+{"mol": "qm9_gdb_14_66", "mode": "hybrid", "n_ops": 40, "err_mHa": 1.8978984607826987, "chem": false, "nfev": 146, "sel_cost": 820, "pool": 40, "t": 57.23018145561218}
+
+=== AGGREGATE ===
+random   : chem-acc 0/6  mean_ops=nan  mean_sel_cost=nan  mean_t=nans
+hybrid   : chem-acc 0/6  mean_ops=nan  mean_sel_cost=nan  mean_t=nans
+Wrote outputs/phase1_20260531_085133/adapt_66_hybrid.json

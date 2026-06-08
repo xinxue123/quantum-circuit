@@ -1,0 +1,9 @@
+Hchain6_str: nq=12 FCI=-3.08540 #S+D=117
+S+D ceiling: err=5.275 mHa
+triples screened=400
+  S+D+12T: err=4.231 mHa chem=False (14s)
+  S+D+40T: err=3.420 mHa chem=False (18s)
+  S+D+80T: err=3.323 mHa chem=False (27s)
+  S+D+200T: err=3.323 mHa chem=False (38s)
+  S+D+400T: err=3.323 mHa chem=False (56s)
+{"mol": "Hchain6_str", "sd_err_mHa": 5.275, "sweep": [{"K": 12, "err_mHa": 4.231, "chem": false}, {"K": 40, "err_mHa": 3.42, "chem": false}, {"K": 80, "err_mHa": 3.323, "chem": false}, {"K": 200, "err_mHa": 3.323, "chem": false}, {"K": 400, "err_mHa": 3.323, "chem": false}]}

@@ -1,0 +1,3362 @@
+[
+  {
+    "step": 0,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "phi": 0.11507978847285277,
+    "delta_E": 0.008135658579689675,
+    "cumul_delta_E": 0.008135658579689675,
+    "traj_id": 0
+  },
+  {
+    "step": 1,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "phi": 0.11030172058379083,
+    "delta_E": 0.004801323208312169,
+    "cumul_delta_E": 0.012936981788001845,
+    "traj_id": 0
+  },
+  {
+    "step": 2,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "phi": 0.10559603813109815,
+    "delta_E": 0.0043607045656557375,
+    "cumul_delta_E": 0.017297686353657582,
+    "traj_id": 0
+  },
+  {
+    "step": 3,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "phi": 0.019840895158763434,
+    "delta_E": 0.0008368126417934718,
+    "cumul_delta_E": 0.018134498995451054,
+    "traj_id": 0
+  },
+  {
+    "step": 4,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      5,
+      7,
+      11
+    ],
+    "phi": -0.02399001638412222,
+    "delta_E": 0.0007210308946667965,
+    "cumul_delta_E": 0.01885552989011785,
+    "traj_id": 0
+  },
+  {
+    "step": 5,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      4,
+      6,
+      10
+    ],
+    "phi": -0.024114379225176858,
+    "delta_E": 0.0006989495174565263,
+    "cumul_delta_E": 0.019554479407574377,
+    "traj_id": 0
+  },
+  {
+    "step": 6,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "phi": 0.012257809693597622,
+    "delta_E": 0.00038214479344844676,
+    "cumul_delta_E": 0.019936624201022823,
+    "traj_id": 0
+  },
+  {
+    "step": 7,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      4,
+      7,
+      10
+    ],
+    "phi": 0.01967219006458365,
+    "delta_E": 0.00041402964647829776,
+    "cumul_delta_E": 0.02035065384750112,
+    "traj_id": 0
+  },
+  {
+    "step": 8,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      5,
+      6,
+      11
+    ],
+    "phi": 0.018178054717296176,
+    "delta_E": 0.0003904360595754497,
+    "cumul_delta_E": 0.02074108990707657,
+    "traj_id": 0
+  },
+  {
+    "step": 9,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "phi": 0.03945658943895721,
+    "delta_E": 0.000595320737730276,
+    "cumul_delta_E": 0.021336410644806847,
+    "traj_id": 0
+  },
+  {
+    "step": 10,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "phi": 0.04097602360125607,
+    "delta_E": 0.0005084235300643059,
+    "cumul_delta_E": 0.021844834174871153,
+    "traj_id": 0
+  },
+  {
+    "step": 11,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "phi": 0.006731877202645713,
+    "delta_E": -5.432629876622741e-05,
+    "cumul_delta_E": 0.021790507876104925,
+    "traj_id": 0
+  },
+  {
+    "step": 0,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "phi": 0.11507978847285277,
+    "delta_E": 0.008135658579689675,
+    "cumul_delta_E": 0.008135658579689675,
+    "traj_id": 1
+  },
+  {
+    "step": 1,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "phi": 0.11030172058379083,
+    "delta_E": 0.004801323208312169,
+    "cumul_delta_E": 0.012936981788001845,
+    "traj_id": 1
+  },
+  {
+    "step": 2,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "phi": 0.10559603813109815,
+    "delta_E": 0.0043607045656557375,
+    "cumul_delta_E": 0.017297686353657582,
+    "traj_id": 1
+  },
+  {
+    "step": 3,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "phi": 0.019840895158763434,
+    "delta_E": 0.0008368126417934718,
+    "cumul_delta_E": 0.018134498995451054,
+    "traj_id": 1
+  },
+  {
+    "step": 4,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      5,
+      7,
+      11
+    ],
+    "phi": -0.02399001638412222,
+    "delta_E": 0.0007210308946667965,
+    "cumul_delta_E": 0.01885552989011785,
+    "traj_id": 1
+  },
+  {
+    "step": 5,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      4,
+      6,
+      10
+    ],
+    "phi": -0.024114379225176858,
+    "delta_E": 0.0006989495174565263,
+    "cumul_delta_E": 0.019554479407574377,
+    "traj_id": 1
+  },
+  {
+    "step": 6,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "phi": 0.012257809693597622,
+    "delta_E": 0.00038214479344844676,
+    "cumul_delta_E": 0.019936624201022823,
+    "traj_id": 1
+  },
+  {
+    "step": 7,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      4,
+      7,
+      10
+    ],
+    "phi": 0.01967219006458365,
+    "delta_E": 0.00041402964647829776,
+    "cumul_delta_E": 0.02035065384750112,
+    "traj_id": 1
+  },
+  {
+    "step": 8,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      5,
+      6,
+      11
+    ],
+    "phi": 0.018178054717296176,
+    "delta_E": 0.0003904360595754497,
+    "cumul_delta_E": 0.02074108990707657,
+    "traj_id": 1
+  },
+  {
+    "step": 9,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "phi": 0.03945658943895721,
+    "delta_E": 0.000595320737730276,
+    "cumul_delta_E": 0.021336410644806847,
+    "traj_id": 1
+  },
+  {
+    "step": 10,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "phi": 0.04097602360125607,
+    "delta_E": 0.0005084235300643059,
+    "cumul_delta_E": 0.021844834174871153,
+    "traj_id": 1
+  },
+  {
+    "step": 11,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "phi": 0.006731877202645713,
+    "delta_E": -5.432629876622741e-05,
+    "cumul_delta_E": 0.021790507876104925,
+    "traj_id": 1
+  },
+  {
+    "step": 0,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "phi": 0.11507978847285277,
+    "delta_E": 0.008135658579689675,
+    "cumul_delta_E": 0.008135658579689675,
+    "traj_id": 2
+  },
+  {
+    "step": 1,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "phi": 0.11030172058379083,
+    "delta_E": 0.004801323208312169,
+    "cumul_delta_E": 0.012936981788001845,
+    "traj_id": 2
+  },
+  {
+    "step": 2,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "phi": 0.10559603813109815,
+    "delta_E": 0.0043607045656557375,
+    "cumul_delta_E": 0.017297686353657582,
+    "traj_id": 2
+  },
+  {
+    "step": 3,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "phi": 0.019840895158763434,
+    "delta_E": 0.0008368126417934718,
+    "cumul_delta_E": 0.018134498995451054,
+    "traj_id": 2
+  },
+  {
+    "step": 4,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      5,
+      7,
+      11
+    ],
+    "phi": -0.02399001638412222,
+    "delta_E": 0.0007210308946667965,
+    "cumul_delta_E": 0.01885552989011785,
+    "traj_id": 2
+  },
+  {
+    "step": 5,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      4,
+      6,
+      10
+    ],
+    "phi": -0.024114379225176858,
+    "delta_E": 0.0006989495174565263,
+    "cumul_delta_E": 0.019554479407574377,
+    "traj_id": 2
+  },
+  {
+    "step": 6,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "phi": 0.012257809693597622,
+    "delta_E": 0.00038214479344844676,
+    "cumul_delta_E": 0.019936624201022823,
+    "traj_id": 2
+  },
+  {
+    "step": 7,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      4,
+      7,
+      10
+    ],
+    "phi": 0.01967219006458365,
+    "delta_E": 0.00041402964647829776,
+    "cumul_delta_E": 0.02035065384750112,
+    "traj_id": 2
+  },
+  {
+    "step": 8,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      5,
+      6,
+      11
+    ],
+    "phi": 0.018178054717296176,
+    "delta_E": 0.0003904360595754497,
+    "cumul_delta_E": 0.02074108990707657,
+    "traj_id": 2
+  },
+  {
+    "step": 9,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "phi": 0.03945658943895721,
+    "delta_E": 0.000595320737730276,
+    "cumul_delta_E": 0.021336410644806847,
+    "traj_id": 2
+  },
+  {
+    "step": 10,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "phi": 0.04097602360125607,
+    "delta_E": 0.0005084235300643059,
+    "cumul_delta_E": 0.021844834174871153,
+    "traj_id": 2
+  },
+  {
+    "step": 11,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "phi": 0.006731877202645713,
+    "delta_E": -5.432629876622741e-05,
+    "cumul_delta_E": 0.021790507876104925,
+    "traj_id": 2
+  },
+  {
+    "step": 0,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "phi": 0.11507978847285277,
+    "delta_E": 0.008135658579689675,
+    "cumul_delta_E": 0.008135658579689675,
+    "traj_id": 3
+  },
+  {
+    "step": 1,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "phi": 0.11030172058379083,
+    "delta_E": 0.004801323208312169,
+    "cumul_delta_E": 0.012936981788001845,
+    "traj_id": 3
+  },
+  {
+    "step": 2,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "phi": 0.10559603813109815,
+    "delta_E": 0.0043607045656557375,
+    "cumul_delta_E": 0.017297686353657582,
+    "traj_id": 3
+  },
+  {
+    "step": 3,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "phi": 0.019840895158763434,
+    "delta_E": 0.0008368126417934718,
+    "cumul_delta_E": 0.018134498995451054,
+    "traj_id": 3
+  },
+  {
+    "step": 4,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      5,
+      7,
+      11
+    ],
+    "phi": -0.02399001638412222,
+    "delta_E": 0.0007210308946667965,
+    "cumul_delta_E": 0.01885552989011785,
+    "traj_id": 3
+  },
+  {
+    "step": 5,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      4,
+      6,
+      10
+    ],
+    "phi": -0.024114379225176858,
+    "delta_E": 0.0006989495174565263,
+    "cumul_delta_E": 0.019554479407574377,
+    "traj_id": 3
+  },
+  {
+    "step": 6,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "phi": 0.012257809693597622,
+    "delta_E": 0.00038214479344844676,
+    "cumul_delta_E": 0.019936624201022823,
+    "traj_id": 3
+  },
+  {
+    "step": 7,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      4,
+      7,
+      10
+    ],
+    "phi": 0.01967219006458365,
+    "delta_E": 0.00041402964647829776,
+    "cumul_delta_E": 0.02035065384750112,
+    "traj_id": 3
+  },
+  {
+    "step": 8,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      5,
+      6,
+      11
+    ],
+    "phi": 0.018178054717296176,
+    "delta_E": 0.0003904360595754497,
+    "cumul_delta_E": 0.02074108990707657,
+    "traj_id": 3
+  },
+  {
+    "step": 9,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "phi": 0.03945658943895721,
+    "delta_E": 0.000595320737730276,
+    "cumul_delta_E": 0.021336410644806847,
+    "traj_id": 3
+  },
+  {
+    "step": 10,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "phi": 0.04097602360125607,
+    "delta_E": 0.0005084235300643059,
+    "cumul_delta_E": 0.021844834174871153,
+    "traj_id": 3
+  },
+  {
+    "step": 11,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "phi": 0.006731877202645713,
+    "delta_E": -5.432629876622741e-05,
+    "cumul_delta_E": 0.021790507876104925,
+    "traj_id": 3
+  },
+  {
+    "step": 0,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "phi": 0.11507978847285277,
+    "delta_E": 0.008135658579689675,
+    "cumul_delta_E": 0.008135658579689675,
+    "traj_id": 4
+  },
+  {
+    "step": 1,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "phi": 0.11030172058379083,
+    "delta_E": 0.004801323208312169,
+    "cumul_delta_E": 0.012936981788001845,
+    "traj_id": 4
+  },
+  {
+    "step": 2,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "phi": 0.10559603813109815,
+    "delta_E": 0.0043607045656557375,
+    "cumul_delta_E": 0.017297686353657582,
+    "traj_id": 4
+  },
+  {
+    "step": 3,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "phi": 0.019840895158763434,
+    "delta_E": 0.0008368126417934718,
+    "cumul_delta_E": 0.018134498995451054,
+    "traj_id": 4
+  },
+  {
+    "step": 4,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      5,
+      7,
+      11
+    ],
+    "phi": -0.02399001638412222,
+    "delta_E": 0.0007210308946667965,
+    "cumul_delta_E": 0.01885552989011785,
+    "traj_id": 4
+  },
+  {
+    "step": 5,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      4,
+      6,
+      10
+    ],
+    "phi": -0.024114379225176858,
+    "delta_E": 0.0006989495174565263,
+    "cumul_delta_E": 0.019554479407574377,
+    "traj_id": 4
+  },
+  {
+    "step": 6,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "phi": 0.012257809693597622,
+    "delta_E": 0.00038214479344844676,
+    "cumul_delta_E": 0.019936624201022823,
+    "traj_id": 4
+  },
+  {
+    "step": 7,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      4,
+      7,
+      10
+    ],
+    "phi": 0.01967219006458365,
+    "delta_E": 0.00041402964647829776,
+    "cumul_delta_E": 0.02035065384750112,
+    "traj_id": 4
+  },
+  {
+    "step": 8,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      5,
+      6,
+      11
+    ],
+    "phi": 0.018178054717296176,
+    "delta_E": 0.0003904360595754497,
+    "cumul_delta_E": 0.02074108990707657,
+    "traj_id": 4
+  },
+  {
+    "step": 9,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "phi": 0.03945658943895721,
+    "delta_E": 0.000595320737730276,
+    "cumul_delta_E": 0.021336410644806847,
+    "traj_id": 4
+  },
+  {
+    "step": 10,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "phi": 0.04097602360125607,
+    "delta_E": 0.0005084235300643059,
+    "cumul_delta_E": 0.021844834174871153,
+    "traj_id": 4
+  },
+  {
+    "step": 11,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "phi": 0.006731877202645713,
+    "delta_E": -5.432629876622741e-05,
+    "cumul_delta_E": 0.021790507876104925,
+    "traj_id": 4
+  },
+  {
+    "step": 0,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "phi": 0.11507978847285277,
+    "delta_E": 0.008135658579689675,
+    "cumul_delta_E": 0.008135658579689675,
+    "traj_id": 5
+  },
+  {
+    "step": 1,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "phi": 0.11030172058379083,
+    "delta_E": 0.004801323208312169,
+    "cumul_delta_E": 0.012936981788001845,
+    "traj_id": 5
+  },
+  {
+    "step": 2,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "phi": 0.10559603813109815,
+    "delta_E": 0.0043607045656557375,
+    "cumul_delta_E": 0.017297686353657582,
+    "traj_id": 5
+  },
+  {
+    "step": 3,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "phi": 0.019840895158763434,
+    "delta_E": 0.0008368126417934718,
+    "cumul_delta_E": 0.018134498995451054,
+    "traj_id": 5
+  },
+  {
+    "step": 4,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      5,
+      7,
+      11
+    ],
+    "phi": -0.02399001638412222,
+    "delta_E": 0.0007210308946667965,
+    "cumul_delta_E": 0.01885552989011785,
+    "traj_id": 5
+  },
+  {
+    "step": 5,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      4,
+      6,
+      10
+    ],
+    "phi": -0.024114379225176858,
+    "delta_E": 0.0006989495174565263,
+    "cumul_delta_E": 0.019554479407574377,
+    "traj_id": 5
+  },
+  {
+    "step": 6,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "phi": 0.012257809693597622,
+    "delta_E": 0.00038214479344844676,
+    "cumul_delta_E": 0.019936624201022823,
+    "traj_id": 5
+  },
+  {
+    "step": 7,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      4,
+      7,
+      10
+    ],
+    "phi": 0.01967219006458365,
+    "delta_E": 0.00041402964647829776,
+    "cumul_delta_E": 0.02035065384750112,
+    "traj_id": 5
+  },
+  {
+    "step": 8,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      5,
+      6,
+      11
+    ],
+    "phi": 0.018178054717296176,
+    "delta_E": 0.0003904360595754497,
+    "cumul_delta_E": 0.02074108990707657,
+    "traj_id": 5
+  },
+  {
+    "step": 9,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "phi": 0.03945658943895721,
+    "delta_E": 0.000595320737730276,
+    "cumul_delta_E": 0.021336410644806847,
+    "traj_id": 5
+  },
+  {
+    "step": 10,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "phi": 0.04097602360125607,
+    "delta_E": 0.0005084235300643059,
+    "cumul_delta_E": 0.021844834174871153,
+    "traj_id": 5
+  },
+  {
+    "step": 11,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "phi": 0.006731877202645713,
+    "delta_E": -5.432629876622741e-05,
+    "cumul_delta_E": 0.021790507876104925,
+    "traj_id": 5
+  },
+  {
+    "step": 0,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "phi": 0.11507978847285277,
+    "delta_E": 0.008135658579689675,
+    "cumul_delta_E": 0.008135658579689675,
+    "traj_id": 6
+  },
+  {
+    "step": 1,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "phi": 0.11030172058379083,
+    "delta_E": 0.004801323208312169,
+    "cumul_delta_E": 0.012936981788001845,
+    "traj_id": 6
+  },
+  {
+    "step": 2,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "phi": 0.10559603813109815,
+    "delta_E": 0.0043607045656557375,
+    "cumul_delta_E": 0.017297686353657582,
+    "traj_id": 6
+  },
+  {
+    "step": 3,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "phi": 0.019840895158763434,
+    "delta_E": 0.0008368126417934718,
+    "cumul_delta_E": 0.018134498995451054,
+    "traj_id": 6
+  },
+  {
+    "step": 4,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      5,
+      7,
+      11
+    ],
+    "phi": -0.02399001638412222,
+    "delta_E": 0.0007210308946667965,
+    "cumul_delta_E": 0.01885552989011785,
+    "traj_id": 6
+  },
+  {
+    "step": 5,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      4,
+      6,
+      10
+    ],
+    "phi": -0.024114379225176858,
+    "delta_E": 0.0006989495174565263,
+    "cumul_delta_E": 0.019554479407574377,
+    "traj_id": 6
+  },
+  {
+    "step": 6,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "phi": 0.012257809693597622,
+    "delta_E": 0.00038214479344844676,
+    "cumul_delta_E": 0.019936624201022823,
+    "traj_id": 6
+  },
+  {
+    "step": 7,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      4,
+      7,
+      10
+    ],
+    "phi": 0.01967219006458365,
+    "delta_E": 0.00041402964647829776,
+    "cumul_delta_E": 0.02035065384750112,
+    "traj_id": 6
+  },
+  {
+    "step": 8,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      5,
+      6,
+      11
+    ],
+    "phi": 0.018178054717296176,
+    "delta_E": 0.0003904360595754497,
+    "cumul_delta_E": 0.02074108990707657,
+    "traj_id": 6
+  },
+  {
+    "step": 9,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "phi": 0.03945658943895721,
+    "delta_E": 0.000595320737730276,
+    "cumul_delta_E": 0.021336410644806847,
+    "traj_id": 6
+  },
+  {
+    "step": 10,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "phi": 0.04097602360125607,
+    "delta_E": 0.0005084235300643059,
+    "cumul_delta_E": 0.021844834174871153,
+    "traj_id": 6
+  },
+  {
+    "step": 11,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "phi": 0.006731877202645713,
+    "delta_E": -5.432629876622741e-05,
+    "cumul_delta_E": 0.021790507876104925,
+    "traj_id": 6
+  },
+  {
+    "step": 0,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "phi": 0.11507978847285277,
+    "delta_E": 0.008135658579689675,
+    "cumul_delta_E": 0.008135658579689675,
+    "traj_id": 7
+  },
+  {
+    "step": 1,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "phi": 0.11030172058379083,
+    "delta_E": 0.004801323208312169,
+    "cumul_delta_E": 0.012936981788001845,
+    "traj_id": 7
+  },
+  {
+    "step": 2,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "phi": 0.10559603813109815,
+    "delta_E": 0.0043607045656557375,
+    "cumul_delta_E": 0.017297686353657582,
+    "traj_id": 7
+  },
+  {
+    "step": 3,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "phi": 0.019840895158763434,
+    "delta_E": 0.0008368126417934718,
+    "cumul_delta_E": 0.018134498995451054,
+    "traj_id": 7
+  },
+  {
+    "step": 4,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      5,
+      7,
+      11
+    ],
+    "phi": -0.02399001638412222,
+    "delta_E": 0.0007210308946667965,
+    "cumul_delta_E": 0.01885552989011785,
+    "traj_id": 7
+  },
+  {
+    "step": 5,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      4,
+      6,
+      10
+    ],
+    "phi": -0.024114379225176858,
+    "delta_E": 0.0006989495174565263,
+    "cumul_delta_E": 0.019554479407574377,
+    "traj_id": 7
+  },
+  {
+    "step": 6,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "phi": 0.012257809693597622,
+    "delta_E": 0.00038214479344844676,
+    "cumul_delta_E": 0.019936624201022823,
+    "traj_id": 7
+  },
+  {
+    "step": 7,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      4,
+      7,
+      10
+    ],
+    "phi": 0.01967219006458365,
+    "delta_E": 0.00041402964647829776,
+    "cumul_delta_E": 0.02035065384750112,
+    "traj_id": 7
+  },
+  {
+    "step": 8,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      5,
+      6,
+      11
+    ],
+    "phi": 0.018178054717296176,
+    "delta_E": 0.0003904360595754497,
+    "cumul_delta_E": 0.02074108990707657,
+    "traj_id": 7
+  },
+  {
+    "step": 9,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "phi": 0.03945658943895721,
+    "delta_E": 0.000595320737730276,
+    "cumul_delta_E": 0.021336410644806847,
+    "traj_id": 7
+  },
+  {
+    "step": 10,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "phi": 0.04097602360125607,
+    "delta_E": 0.0005084235300643059,
+    "cumul_delta_E": 0.021844834174871153,
+    "traj_id": 7
+  },
+  {
+    "step": 11,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "phi": 0.006731877202645713,
+    "delta_E": -5.432629876622741e-05,
+    "cumul_delta_E": 0.021790507876104925,
+    "traj_id": 7
+  },
+  {
+    "step": 0,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "phi": 0.11507978847285277,
+    "delta_E": 0.008135658579689675,
+    "cumul_delta_E": 0.008135658579689675,
+    "traj_id": 8
+  },
+  {
+    "step": 1,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "phi": 0.11030172058379083,
+    "delta_E": 0.004801323208312169,
+    "cumul_delta_E": 0.012936981788001845,
+    "traj_id": 8
+  },
+  {
+    "step": 2,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "phi": 0.10559603813109815,
+    "delta_E": 0.0043607045656557375,
+    "cumul_delta_E": 0.017297686353657582,
+    "traj_id": 8
+  },
+  {
+    "step": 3,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "phi": 0.019840895158763434,
+    "delta_E": 0.0008368126417934718,
+    "cumul_delta_E": 0.018134498995451054,
+    "traj_id": 8
+  },
+  {
+    "step": 4,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      5,
+      7,
+      11
+    ],
+    "phi": -0.02399001638412222,
+    "delta_E": 0.0007210308946667965,
+    "cumul_delta_E": 0.01885552989011785,
+    "traj_id": 8
+  },
+  {
+    "step": 5,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      4,
+      6,
+      10
+    ],
+    "phi": -0.024114379225176858,
+    "delta_E": 0.0006989495174565263,
+    "cumul_delta_E": 0.019554479407574377,
+    "traj_id": 8
+  },
+  {
+    "step": 6,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "phi": 0.012257809693597622,
+    "delta_E": 0.00038214479344844676,
+    "cumul_delta_E": 0.019936624201022823,
+    "traj_id": 8
+  },
+  {
+    "step": 7,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      4,
+      7,
+      10
+    ],
+    "phi": 0.01967219006458365,
+    "delta_E": 0.00041402964647829776,
+    "cumul_delta_E": 0.02035065384750112,
+    "traj_id": 8
+  },
+  {
+    "step": 8,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      5,
+      6,
+      11
+    ],
+    "phi": 0.018178054717296176,
+    "delta_E": 0.0003904360595754497,
+    "cumul_delta_E": 0.02074108990707657,
+    "traj_id": 8
+  },
+  {
+    "step": 9,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "phi": 0.03945658943895721,
+    "delta_E": 0.000595320737730276,
+    "cumul_delta_E": 0.021336410644806847,
+    "traj_id": 8
+  },
+  {
+    "step": 10,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "phi": 0.04097602360125607,
+    "delta_E": 0.0005084235300643059,
+    "cumul_delta_E": 0.021844834174871153,
+    "traj_id": 8
+  },
+  {
+    "step": 11,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "phi": 0.006731877202645713,
+    "delta_E": -5.432629876622741e-05,
+    "cumul_delta_E": 0.021790507876104925,
+    "traj_id": 8
+  },
+  {
+    "step": 0,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "phi": 0.11507978847285277,
+    "delta_E": 0.008135658579689675,
+    "cumul_delta_E": 0.008135658579689675,
+    "traj_id": 9
+  },
+  {
+    "step": 1,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "phi": 0.11030172058379083,
+    "delta_E": 0.004801323208312169,
+    "cumul_delta_E": 0.012936981788001845,
+    "traj_id": 9
+  },
+  {
+    "step": 2,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "phi": 0.10559603813109815,
+    "delta_E": 0.0043607045656557375,
+    "cumul_delta_E": 0.017297686353657582,
+    "traj_id": 9
+  },
+  {
+    "step": 3,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "phi": 0.019840895158763434,
+    "delta_E": 0.0008368126417934718,
+    "cumul_delta_E": 0.018134498995451054,
+    "traj_id": 9
+  },
+  {
+    "step": 4,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      5,
+      7,
+      11
+    ],
+    "phi": -0.02399001638412222,
+    "delta_E": 0.0007210308946667965,
+    "cumul_delta_E": 0.01885552989011785,
+    "traj_id": 9
+  },
+  {
+    "step": 5,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      4,
+      6,
+      10
+    ],
+    "phi": -0.024114379225176858,
+    "delta_E": 0.0006989495174565263,
+    "cumul_delta_E": 0.019554479407574377,
+    "traj_id": 9
+  },
+  {
+    "step": 6,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "phi": 0.012257809693597622,
+    "delta_E": 0.00038214479344844676,
+    "cumul_delta_E": 0.019936624201022823,
+    "traj_id": 9
+  },
+  {
+    "step": 7,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      4,
+      7,
+      10
+    ],
+    "phi": 0.01967219006458365,
+    "delta_E": 0.00041402964647829776,
+    "cumul_delta_E": 0.02035065384750112,
+    "traj_id": 9
+  },
+  {
+    "step": 8,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      5,
+      6,
+      11
+    ],
+    "phi": 0.018178054717296176,
+    "delta_E": 0.0003904360595754497,
+    "cumul_delta_E": 0.02074108990707657,
+    "traj_id": 9
+  },
+  {
+    "step": 9,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "phi": 0.03945658943895721,
+    "delta_E": 0.000595320737730276,
+    "cumul_delta_E": 0.021336410644806847,
+    "traj_id": 9
+  },
+  {
+    "step": 10,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "phi": 0.04097602360125607,
+    "delta_E": 0.0005084235300643059,
+    "cumul_delta_E": 0.021844834174871153,
+    "traj_id": 9
+  },
+  {
+    "step": 11,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "phi": 0.006731877202645713,
+    "delta_E": -5.432629876622741e-05,
+    "cumul_delta_E": 0.021790507876104925,
+    "traj_id": 9
+  },
+  {
+    "step": 0,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "phi": 0.11507978847285277,
+    "delta_E": 0.008135658579689675,
+    "cumul_delta_E": 0.008135658579689675,
+    "traj_id": 10
+  },
+  {
+    "step": 1,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "phi": 0.11030172058379083,
+    "delta_E": 0.004801323208312169,
+    "cumul_delta_E": 0.012936981788001845,
+    "traj_id": 10
+  },
+  {
+    "step": 2,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "phi": 0.10559603813109815,
+    "delta_E": 0.0043607045656557375,
+    "cumul_delta_E": 0.017297686353657582,
+    "traj_id": 10
+  },
+  {
+    "step": 3,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "phi": 0.019840895158763434,
+    "delta_E": 0.0008368126417934718,
+    "cumul_delta_E": 0.018134498995451054,
+    "traj_id": 10
+  },
+  {
+    "step": 4,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      5,
+      7,
+      11
+    ],
+    "phi": -0.02399001638412222,
+    "delta_E": 0.0007210308946667965,
+    "cumul_delta_E": 0.01885552989011785,
+    "traj_id": 10
+  },
+  {
+    "step": 5,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      4,
+      6,
+      10
+    ],
+    "phi": -0.024114379225176858,
+    "delta_E": 0.0006989495174565263,
+    "cumul_delta_E": 0.019554479407574377,
+    "traj_id": 10
+  },
+  {
+    "step": 6,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "phi": 0.012257809693597622,
+    "delta_E": 0.00038214479344844676,
+    "cumul_delta_E": 0.019936624201022823,
+    "traj_id": 10
+  },
+  {
+    "step": 7,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      4,
+      7,
+      10
+    ],
+    "phi": 0.01967219006458365,
+    "delta_E": 0.00041402964647829776,
+    "cumul_delta_E": 0.02035065384750112,
+    "traj_id": 10
+  },
+  {
+    "step": 8,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      5,
+      6,
+      11
+    ],
+    "phi": 0.018178054717296176,
+    "delta_E": 0.0003904360595754497,
+    "cumul_delta_E": 0.02074108990707657,
+    "traj_id": 10
+  },
+  {
+    "step": 9,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "phi": 0.03945658943895721,
+    "delta_E": 0.000595320737730276,
+    "cumul_delta_E": 0.021336410644806847,
+    "traj_id": 10
+  },
+  {
+    "step": 10,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "phi": 0.04097602360125607,
+    "delta_E": 0.0005084235300643059,
+    "cumul_delta_E": 0.021844834174871153,
+    "traj_id": 10
+  },
+  {
+    "step": 11,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "phi": 0.006731877202645713,
+    "delta_E": -5.432629876622741e-05,
+    "cumul_delta_E": 0.021790507876104925,
+    "traj_id": 10
+  },
+  {
+    "step": 0,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "phi": 0.11507978847285277,
+    "delta_E": 0.008135658579689675,
+    "cumul_delta_E": 0.008135658579689675,
+    "traj_id": 11
+  },
+  {
+    "step": 1,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "phi": 0.11030172058379083,
+    "delta_E": 0.004801323208312169,
+    "cumul_delta_E": 0.012936981788001845,
+    "traj_id": 11
+  },
+  {
+    "step": 2,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "phi": 0.10559603813109815,
+    "delta_E": 0.0043607045656557375,
+    "cumul_delta_E": 0.017297686353657582,
+    "traj_id": 11
+  },
+  {
+    "step": 3,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "phi": 0.019840895158763434,
+    "delta_E": 0.0008368126417934718,
+    "cumul_delta_E": 0.018134498995451054,
+    "traj_id": 11
+  },
+  {
+    "step": 4,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      5,
+      7,
+      11
+    ],
+    "phi": -0.02399001638412222,
+    "delta_E": 0.0007210308946667965,
+    "cumul_delta_E": 0.01885552989011785,
+    "traj_id": 11
+  },
+  {
+    "step": 5,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      4,
+      6,
+      10
+    ],
+    "phi": -0.024114379225176858,
+    "delta_E": 0.0006989495174565263,
+    "cumul_delta_E": 0.019554479407574377,
+    "traj_id": 11
+  },
+  {
+    "step": 6,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "phi": 0.012257809693597622,
+    "delta_E": 0.00038214479344844676,
+    "cumul_delta_E": 0.019936624201022823,
+    "traj_id": 11
+  },
+  {
+    "step": 7,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      4,
+      7,
+      10
+    ],
+    "phi": 0.01967219006458365,
+    "delta_E": 0.00041402964647829776,
+    "cumul_delta_E": 0.02035065384750112,
+    "traj_id": 11
+  },
+  {
+    "step": 8,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      5,
+      6,
+      11
+    ],
+    "phi": 0.018178054717296176,
+    "delta_E": 0.0003904360595754497,
+    "cumul_delta_E": 0.02074108990707657,
+    "traj_id": 11
+  },
+  {
+    "step": 9,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "phi": 0.03945658943895721,
+    "delta_E": 0.000595320737730276,
+    "cumul_delta_E": 0.021336410644806847,
+    "traj_id": 11
+  },
+  {
+    "step": 10,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "phi": 0.04097602360125607,
+    "delta_E": 0.0005084235300643059,
+    "cumul_delta_E": 0.021844834174871153,
+    "traj_id": 11
+  },
+  {
+    "step": 11,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "phi": 0.006731877202645713,
+    "delta_E": -5.432629876622741e-05,
+    "cumul_delta_E": 0.021790507876104925,
+    "traj_id": 11
+  },
+  {
+    "step": 0,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "phi": 0.11507978847285277,
+    "delta_E": 0.008135658579689675,
+    "cumul_delta_E": 0.008135658579689675,
+    "traj_id": 12
+  },
+  {
+    "step": 1,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "phi": 0.11030172058379083,
+    "delta_E": 0.004801323208312169,
+    "cumul_delta_E": 0.012936981788001845,
+    "traj_id": 12
+  },
+  {
+    "step": 2,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "phi": 0.10559603813109815,
+    "delta_E": 0.0043607045656557375,
+    "cumul_delta_E": 0.017297686353657582,
+    "traj_id": 12
+  },
+  {
+    "step": 3,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "phi": 0.019840895158763434,
+    "delta_E": 0.0008368126417934718,
+    "cumul_delta_E": 0.018134498995451054,
+    "traj_id": 12
+  },
+  {
+    "step": 4,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      5,
+      7,
+      11
+    ],
+    "phi": -0.02399001638412222,
+    "delta_E": 0.0007210308946667965,
+    "cumul_delta_E": 0.01885552989011785,
+    "traj_id": 12
+  },
+  {
+    "step": 5,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      4,
+      6,
+      10
+    ],
+    "phi": -0.024114379225176858,
+    "delta_E": 0.0006989495174565263,
+    "cumul_delta_E": 0.019554479407574377,
+    "traj_id": 12
+  },
+  {
+    "step": 6,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "phi": 0.012257809693597622,
+    "delta_E": 0.00038214479344844676,
+    "cumul_delta_E": 0.019936624201022823,
+    "traj_id": 12
+  },
+  {
+    "step": 7,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      4,
+      7,
+      10
+    ],
+    "phi": 0.01967219006458365,
+    "delta_E": 0.00041402964647829776,
+    "cumul_delta_E": 0.02035065384750112,
+    "traj_id": 12
+  },
+  {
+    "step": 8,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      5,
+      6,
+      11
+    ],
+    "phi": 0.018178054717296176,
+    "delta_E": 0.0003904360595754497,
+    "cumul_delta_E": 0.02074108990707657,
+    "traj_id": 12
+  },
+  {
+    "step": 9,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "phi": 0.03945658943895721,
+    "delta_E": 0.000595320737730276,
+    "cumul_delta_E": 0.021336410644806847,
+    "traj_id": 12
+  },
+  {
+    "step": 10,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "phi": 0.04097602360125607,
+    "delta_E": 0.0005084235300643059,
+    "cumul_delta_E": 0.021844834174871153,
+    "traj_id": 12
+  },
+  {
+    "step": 11,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "phi": 0.006731877202645713,
+    "delta_E": -5.432629876622741e-05,
+    "cumul_delta_E": 0.021790507876104925,
+    "traj_id": 12
+  },
+  {
+    "step": 0,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "phi": 0.11507978847285277,
+    "delta_E": 0.008135658579689675,
+    "cumul_delta_E": 0.008135658579689675,
+    "traj_id": 13
+  },
+  {
+    "step": 1,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "phi": 0.11030172058379083,
+    "delta_E": 0.004801323208312169,
+    "cumul_delta_E": 0.012936981788001845,
+    "traj_id": 13
+  },
+  {
+    "step": 2,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "phi": 0.10559603813109815,
+    "delta_E": 0.0043607045656557375,
+    "cumul_delta_E": 0.017297686353657582,
+    "traj_id": 13
+  },
+  {
+    "step": 3,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "phi": 0.019840895158763434,
+    "delta_E": 0.0008368126417934718,
+    "cumul_delta_E": 0.018134498995451054,
+    "traj_id": 13
+  },
+  {
+    "step": 4,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      5,
+      7,
+      11
+    ],
+    "phi": -0.02399001638412222,
+    "delta_E": 0.0007210308946667965,
+    "cumul_delta_E": 0.01885552989011785,
+    "traj_id": 13
+  },
+  {
+    "step": 5,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      4,
+      6,
+      10
+    ],
+    "phi": -0.024114379225176858,
+    "delta_E": 0.0006989495174565263,
+    "cumul_delta_E": 0.019554479407574377,
+    "traj_id": 13
+  },
+  {
+    "step": 6,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "phi": 0.012257809693597622,
+    "delta_E": 0.00038214479344844676,
+    "cumul_delta_E": 0.019936624201022823,
+    "traj_id": 13
+  },
+  {
+    "step": 7,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      4,
+      7,
+      10
+    ],
+    "phi": 0.01967219006458365,
+    "delta_E": 0.00041402964647829776,
+    "cumul_delta_E": 0.02035065384750112,
+    "traj_id": 13
+  },
+  {
+    "step": 8,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      5,
+      6,
+      11
+    ],
+    "phi": 0.018178054717296176,
+    "delta_E": 0.0003904360595754497,
+    "cumul_delta_E": 0.02074108990707657,
+    "traj_id": 13
+  },
+  {
+    "step": 9,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "phi": 0.03945658943895721,
+    "delta_E": 0.000595320737730276,
+    "cumul_delta_E": 0.021336410644806847,
+    "traj_id": 13
+  },
+  {
+    "step": 10,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "phi": 0.04097602360125607,
+    "delta_E": 0.0005084235300643059,
+    "cumul_delta_E": 0.021844834174871153,
+    "traj_id": 13
+  },
+  {
+    "step": 11,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "phi": 0.006731877202645713,
+    "delta_E": -5.432629876622741e-05,
+    "cumul_delta_E": 0.021790507876104925,
+    "traj_id": 13
+  },
+  {
+    "step": 0,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "phi": 0.11507978847285277,
+    "delta_E": 0.008135658579689675,
+    "cumul_delta_E": 0.008135658579689675,
+    "traj_id": 14
+  },
+  {
+    "step": 1,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "phi": 0.11030172058379083,
+    "delta_E": 0.004801323208312169,
+    "cumul_delta_E": 0.012936981788001845,
+    "traj_id": 14
+  },
+  {
+    "step": 2,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "phi": 0.10559603813109815,
+    "delta_E": 0.0043607045656557375,
+    "cumul_delta_E": 0.017297686353657582,
+    "traj_id": 14
+  },
+  {
+    "step": 3,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "phi": 0.019840895158763434,
+    "delta_E": 0.0008368126417934718,
+    "cumul_delta_E": 0.018134498995451054,
+    "traj_id": 14
+  },
+  {
+    "step": 4,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      5,
+      7,
+      11
+    ],
+    "phi": -0.02399001638412222,
+    "delta_E": 0.0007210308946667965,
+    "cumul_delta_E": 0.01885552989011785,
+    "traj_id": 14
+  },
+  {
+    "step": 5,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      4,
+      6,
+      10
+    ],
+    "phi": -0.024114379225176858,
+    "delta_E": 0.0006989495174565263,
+    "cumul_delta_E": 0.019554479407574377,
+    "traj_id": 14
+  },
+  {
+    "step": 6,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "phi": 0.012257809693597622,
+    "delta_E": 0.00038214479344844676,
+    "cumul_delta_E": 0.019936624201022823,
+    "traj_id": 14
+  },
+  {
+    "step": 7,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      4,
+      7,
+      10
+    ],
+    "phi": 0.01967219006458365,
+    "delta_E": 0.00041402964647829776,
+    "cumul_delta_E": 0.02035065384750112,
+    "traj_id": 14
+  },
+  {
+    "step": 8,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      5,
+      6,
+      11
+    ],
+    "phi": 0.018178054717296176,
+    "delta_E": 0.0003904360595754497,
+    "cumul_delta_E": 0.02074108990707657,
+    "traj_id": 14
+  },
+  {
+    "step": 9,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "phi": 0.03945658943895721,
+    "delta_E": 0.000595320737730276,
+    "cumul_delta_E": 0.021336410644806847,
+    "traj_id": 14
+  },
+  {
+    "step": 10,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "phi": 0.04097602360125607,
+    "delta_E": 0.0005084235300643059,
+    "cumul_delta_E": 0.021844834174871153,
+    "traj_id": 14
+  },
+  {
+    "step": 11,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "phi": 0.006731877202645713,
+    "delta_E": -5.432629876622741e-05,
+    "cumul_delta_E": 0.021790507876104925,
+    "traj_id": 14
+  },
+  {
+    "step": 0,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "phi": 0.11507978847285277,
+    "delta_E": 0.008135658579689675,
+    "cumul_delta_E": 0.008135658579689675,
+    "traj_id": 15
+  },
+  {
+    "step": 1,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "phi": 0.11030172058379083,
+    "delta_E": 0.004801323208312169,
+    "cumul_delta_E": 0.012936981788001845,
+    "traj_id": 15
+  },
+  {
+    "step": 2,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "phi": 0.10559603813109815,
+    "delta_E": 0.0043607045656557375,
+    "cumul_delta_E": 0.017297686353657582,
+    "traj_id": 15
+  },
+  {
+    "step": 3,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "phi": 0.019840895158763434,
+    "delta_E": 0.0008368126417934718,
+    "cumul_delta_E": 0.018134498995451054,
+    "traj_id": 15
+  },
+  {
+    "step": 4,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      5,
+      7,
+      11
+    ],
+    "phi": -0.02399001638412222,
+    "delta_E": 0.0007210308946667965,
+    "cumul_delta_E": 0.01885552989011785,
+    "traj_id": 15
+  },
+  {
+    "step": 5,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      4,
+      6,
+      10
+    ],
+    "phi": -0.024114379225176858,
+    "delta_E": 0.0006989495174565263,
+    "cumul_delta_E": 0.019554479407574377,
+    "traj_id": 15
+  },
+  {
+    "step": 6,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "phi": 0.012257809693597622,
+    "delta_E": 0.00038214479344844676,
+    "cumul_delta_E": 0.019936624201022823,
+    "traj_id": 15
+  },
+  {
+    "step": 7,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      4,
+      7,
+      10
+    ],
+    "phi": 0.01967219006458365,
+    "delta_E": 0.00041402964647829776,
+    "cumul_delta_E": 0.02035065384750112,
+    "traj_id": 15
+  },
+  {
+    "step": 8,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      5,
+      6,
+      11
+    ],
+    "phi": 0.018178054717296176,
+    "delta_E": 0.0003904360595754497,
+    "cumul_delta_E": 0.02074108990707657,
+    "traj_id": 15
+  },
+  {
+    "step": 9,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "phi": 0.03945658943895721,
+    "delta_E": 0.000595320737730276,
+    "cumul_delta_E": 0.021336410644806847,
+    "traj_id": 15
+  },
+  {
+    "step": 10,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "phi": 0.04097602360125607,
+    "delta_E": 0.0005084235300643059,
+    "cumul_delta_E": 0.021844834174871153,
+    "traj_id": 15
+  },
+  {
+    "step": 11,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "phi": 0.006731877202645713,
+    "delta_E": -5.432629876622741e-05,
+    "cumul_delta_E": 0.021790507876104925,
+    "traj_id": 15
+  },
+  {
+    "step": 0,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "phi": 0.11507978847285277,
+    "delta_E": 0.008135658579689675,
+    "cumul_delta_E": 0.008135658579689675,
+    "traj_id": 16
+  },
+  {
+    "step": 1,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "phi": 0.11030172058379083,
+    "delta_E": 0.004801323208312169,
+    "cumul_delta_E": 0.012936981788001845,
+    "traj_id": 16
+  },
+  {
+    "step": 2,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "phi": 0.10559603813109815,
+    "delta_E": 0.0043607045656557375,
+    "cumul_delta_E": 0.017297686353657582,
+    "traj_id": 16
+  },
+  {
+    "step": 3,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "phi": 0.019840895158763434,
+    "delta_E": 0.0008368126417934718,
+    "cumul_delta_E": 0.018134498995451054,
+    "traj_id": 16
+  },
+  {
+    "step": 4,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      5,
+      7,
+      11
+    ],
+    "phi": -0.02399001638412222,
+    "delta_E": 0.0007210308946667965,
+    "cumul_delta_E": 0.01885552989011785,
+    "traj_id": 16
+  },
+  {
+    "step": 5,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      4,
+      6,
+      10
+    ],
+    "phi": -0.024114379225176858,
+    "delta_E": 0.0006989495174565263,
+    "cumul_delta_E": 0.019554479407574377,
+    "traj_id": 16
+  },
+  {
+    "step": 6,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "phi": 0.012257809693597622,
+    "delta_E": 0.00038214479344844676,
+    "cumul_delta_E": 0.019936624201022823,
+    "traj_id": 16
+  },
+  {
+    "step": 7,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      4,
+      7,
+      10
+    ],
+    "phi": 0.01967219006458365,
+    "delta_E": 0.00041402964647829776,
+    "cumul_delta_E": 0.02035065384750112,
+    "traj_id": 16
+  },
+  {
+    "step": 8,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      5,
+      6,
+      11
+    ],
+    "phi": 0.018178054717296176,
+    "delta_E": 0.0003904360595754497,
+    "cumul_delta_E": 0.02074108990707657,
+    "traj_id": 16
+  },
+  {
+    "step": 9,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "phi": 0.03945658943895721,
+    "delta_E": 0.000595320737730276,
+    "cumul_delta_E": 0.021336410644806847,
+    "traj_id": 16
+  },
+  {
+    "step": 10,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "phi": 0.04097602360125607,
+    "delta_E": 0.0005084235300643059,
+    "cumul_delta_E": 0.021844834174871153,
+    "traj_id": 16
+  },
+  {
+    "step": 11,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "phi": 0.006731877202645713,
+    "delta_E": -5.432629876622741e-05,
+    "cumul_delta_E": 0.021790507876104925,
+    "traj_id": 16
+  },
+  {
+    "step": 0,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "phi": 0.11507978847285277,
+    "delta_E": 0.008135658579689675,
+    "cumul_delta_E": 0.008135658579689675,
+    "traj_id": 17
+  },
+  {
+    "step": 1,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "phi": 0.11030172058379083,
+    "delta_E": 0.004801323208312169,
+    "cumul_delta_E": 0.012936981788001845,
+    "traj_id": 17
+  },
+  {
+    "step": 2,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "phi": 0.10559603813109815,
+    "delta_E": 0.0043607045656557375,
+    "cumul_delta_E": 0.017297686353657582,
+    "traj_id": 17
+  },
+  {
+    "step": 3,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "phi": 0.019840895158763434,
+    "delta_E": 0.0008368126417934718,
+    "cumul_delta_E": 0.018134498995451054,
+    "traj_id": 17
+  },
+  {
+    "step": 4,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      5,
+      7,
+      11
+    ],
+    "phi": -0.02399001638412222,
+    "delta_E": 0.0007210308946667965,
+    "cumul_delta_E": 0.01885552989011785,
+    "traj_id": 17
+  },
+  {
+    "step": 5,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      4,
+      6,
+      10
+    ],
+    "phi": -0.024114379225176858,
+    "delta_E": 0.0006989495174565263,
+    "cumul_delta_E": 0.019554479407574377,
+    "traj_id": 17
+  },
+  {
+    "step": 6,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "phi": 0.012257809693597622,
+    "delta_E": 0.00038214479344844676,
+    "cumul_delta_E": 0.019936624201022823,
+    "traj_id": 17
+  },
+  {
+    "step": 7,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      4,
+      7,
+      10
+    ],
+    "phi": 0.01967219006458365,
+    "delta_E": 0.00041402964647829776,
+    "cumul_delta_E": 0.02035065384750112,
+    "traj_id": 17
+  },
+  {
+    "step": 8,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      5,
+      6,
+      11
+    ],
+    "phi": 0.018178054717296176,
+    "delta_E": 0.0003904360595754497,
+    "cumul_delta_E": 0.02074108990707657,
+    "traj_id": 17
+  },
+  {
+    "step": 9,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "phi": 0.03945658943895721,
+    "delta_E": 0.000595320737730276,
+    "cumul_delta_E": 0.021336410644806847,
+    "traj_id": 17
+  },
+  {
+    "step": 10,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "phi": 0.04097602360125607,
+    "delta_E": 0.0005084235300643059,
+    "cumul_delta_E": 0.021844834174871153,
+    "traj_id": 17
+  },
+  {
+    "step": 11,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "phi": 0.006731877202645713,
+    "delta_E": -5.432629876622741e-05,
+    "cumul_delta_E": 0.021790507876104925,
+    "traj_id": 17
+  },
+  {
+    "step": 0,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "phi": 0.11507978847285277,
+    "delta_E": 0.008135658579689675,
+    "cumul_delta_E": 0.008135658579689675,
+    "traj_id": 18
+  },
+  {
+    "step": 1,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "phi": 0.11030172058379083,
+    "delta_E": 0.004801323208312169,
+    "cumul_delta_E": 0.012936981788001845,
+    "traj_id": 18
+  },
+  {
+    "step": 2,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "phi": 0.10559603813109815,
+    "delta_E": 0.0043607045656557375,
+    "cumul_delta_E": 0.017297686353657582,
+    "traj_id": 18
+  },
+  {
+    "step": 3,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "phi": 0.019840895158763434,
+    "delta_E": 0.0008368126417934718,
+    "cumul_delta_E": 0.018134498995451054,
+    "traj_id": 18
+  },
+  {
+    "step": 4,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      5,
+      7,
+      11
+    ],
+    "phi": -0.02399001638412222,
+    "delta_E": 0.0007210308946667965,
+    "cumul_delta_E": 0.01885552989011785,
+    "traj_id": 18
+  },
+  {
+    "step": 5,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      4,
+      6,
+      10
+    ],
+    "phi": -0.024114379225176858,
+    "delta_E": 0.0006989495174565263,
+    "cumul_delta_E": 0.019554479407574377,
+    "traj_id": 18
+  },
+  {
+    "step": 6,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "phi": 0.012257809693597622,
+    "delta_E": 0.00038214479344844676,
+    "cumul_delta_E": 0.019936624201022823,
+    "traj_id": 18
+  },
+  {
+    "step": 7,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      4,
+      7,
+      10
+    ],
+    "phi": 0.01967219006458365,
+    "delta_E": 0.00041402964647829776,
+    "cumul_delta_E": 0.02035065384750112,
+    "traj_id": 18
+  },
+  {
+    "step": 8,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      5,
+      6,
+      11
+    ],
+    "phi": 0.018178054717296176,
+    "delta_E": 0.0003904360595754497,
+    "cumul_delta_E": 0.02074108990707657,
+    "traj_id": 18
+  },
+  {
+    "step": 9,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "phi": 0.03945658943895721,
+    "delta_E": 0.000595320737730276,
+    "cumul_delta_E": 0.021336410644806847,
+    "traj_id": 18
+  },
+  {
+    "step": 10,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "phi": 0.04097602360125607,
+    "delta_E": 0.0005084235300643059,
+    "cumul_delta_E": 0.021844834174871153,
+    "traj_id": 18
+  },
+  {
+    "step": 11,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "phi": 0.006731877202645713,
+    "delta_E": -5.432629876622741e-05,
+    "cumul_delta_E": 0.021790507876104925,
+    "traj_id": 18
+  },
+  {
+    "step": 0,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "phi": 0.11507978847285277,
+    "delta_E": 0.008135658579689675,
+    "cumul_delta_E": 0.008135658579689675,
+    "traj_id": 19
+  },
+  {
+    "step": 1,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "phi": 0.11030172058379083,
+    "delta_E": 0.004801323208312169,
+    "cumul_delta_E": 0.012936981788001845,
+    "traj_id": 19
+  },
+  {
+    "step": 2,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "phi": 0.10559603813109815,
+    "delta_E": 0.0043607045656557375,
+    "cumul_delta_E": 0.017297686353657582,
+    "traj_id": 19
+  },
+  {
+    "step": 3,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "phi": 0.019840895158763434,
+    "delta_E": 0.0008368126417934718,
+    "cumul_delta_E": 0.018134498995451054,
+    "traj_id": 19
+  },
+  {
+    "step": 4,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      5,
+      7,
+      11
+    ],
+    "phi": -0.02399001638412222,
+    "delta_E": 0.0007210308946667965,
+    "cumul_delta_E": 0.01885552989011785,
+    "traj_id": 19
+  },
+  {
+    "step": 5,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      4,
+      6,
+      10
+    ],
+    "phi": -0.024114379225176858,
+    "delta_E": 0.0006989495174565263,
+    "cumul_delta_E": 0.019554479407574377,
+    "traj_id": 19
+  },
+  {
+    "step": 6,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "phi": 0.012257809693597622,
+    "delta_E": 0.00038214479344844676,
+    "cumul_delta_E": 0.019936624201022823,
+    "traj_id": 19
+  },
+  {
+    "step": 7,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      4,
+      7,
+      10
+    ],
+    "phi": 0.01967219006458365,
+    "delta_E": 0.00041402964647829776,
+    "cumul_delta_E": 0.02035065384750112,
+    "traj_id": 19
+  },
+  {
+    "step": 8,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      5,
+      6,
+      11
+    ],
+    "phi": 0.018178054717296176,
+    "delta_E": 0.0003904360595754497,
+    "cumul_delta_E": 0.02074108990707657,
+    "traj_id": 19
+  },
+  {
+    "step": 9,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "phi": 0.03945658943895721,
+    "delta_E": 0.000595320737730276,
+    "cumul_delta_E": 0.021336410644806847,
+    "traj_id": 19
+  },
+  {
+    "step": 10,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "phi": 0.04097602360125607,
+    "delta_E": 0.0005084235300643059,
+    "cumul_delta_E": 0.021844834174871153,
+    "traj_id": 19
+  },
+  {
+    "step": 11,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "phi": 0.006731877202645713,
+    "delta_E": -5.432629876622741e-05,
+    "cumul_delta_E": 0.021790507876104925,
+    "traj_id": 19
+  }
+]

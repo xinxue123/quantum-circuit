@@ -1,0 +1,17 @@
+train mols=10 ex=38 | val mols=2 ex=8
+ep 0: loss=4.5930 train-acc=0.000 VAL-acc=0.000
+ep 50: loss=3.6272 train-acc=0.026 VAL-acc=0.000
+ep 100: loss=2.4034 train-acc=0.316 VAL-acc=0.000
+ep 150: loss=2.0462 train-acc=0.316 VAL-acc=0.000
+ep 200: loss=1.9084 train-acc=0.342 VAL-acc=0.000
+ep 250: loss=1.8058 train-acc=0.368 VAL-acc=0.000
+ep 300: loss=1.7670 train-acc=0.395 VAL-acc=0.000
+ep 350: loss=1.7811 train-acc=0.395 VAL-acc=0.000
+ep 399: loss=1.7237 train-acc=0.395 VAL-acc=0.000
+
+=== FEASIBILITY: C2H6 (10,10), no VQE ===
+  #cands=825  max|score|=65.892 (no explosion)
+  step-0 top-1 coupling=0.0219 (max=0.1116); picks max-coupling? False
+  step-0 top-10 overlap with coupling: 0/10
+  selection-state changes ranking? mean|d-score|=1.2473
+DONE hgnn_v2

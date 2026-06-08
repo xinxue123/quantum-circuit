@@ -1,0 +1,19 @@
+SCALING start 2026年 06月 01日 星期一 13:29:53 CST
+>> (6,6): graph vs gradient vs random (12 mols)
+>> (8,8): graph vs random (10 mols)  2026年 06月 01日 星期一 13:40:58 CST
+>> (8,8): gradient reference (4 mols)  2026年 06月 01日 星期一 14:43:19 CST
+Terminated
+SCALING DONE 2026年 06月 01日 星期一 14:43:20 CST
+===== (6,6) =====
+=== AGGREGATE ===
+graph    : chem-acc 12/12  mean_ops=5.8  mean_sel_cost=6  mean_t=3.0s
+gradient : chem-acc 12/12  mean_ops=5.7  mean_sel_cost=643  mean_t=34.5s
+random   : chem-acc 4/12  mean_ops=29.5  mean_sel_cost=30  mean_t=8.0s
+Wrote outputs/phase1_20260531_085133/scaling_66.json
+===== (8,8) graph/random =====
+=== AGGREGATE ===
+graph    : chem-acc 8/10  mean_ops=28.1  mean_sel_cost=28  mean_t=192.2s
+random   : chem-acc 0/10  mean_ops=nan  mean_sel_cost=nan  mean_t=nans
+Wrote outputs/phase1_20260531_085133/scaling_88.json
+===== (8,8) gradient ref =====
+SCALING_ALL_DONE

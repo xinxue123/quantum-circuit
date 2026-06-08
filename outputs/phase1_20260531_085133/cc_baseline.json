@@ -1,0 +1,69 @@
+[
+  {
+    "mol": "N2",
+    "ae": 4,
+    "ao": 4,
+    "unit": "Bohr",
+    "fci_match_mHa": 0.0,
+    "ccsd_err_mHa": 0.004,
+    "ccsdt_err_mHa": 0.004
+  },
+  {
+    "mol": "CO",
+    "ae": 4,
+    "ao": 4,
+    "unit": "Bohr",
+    "fci_match_mHa": 0.0,
+    "ccsd_err_mHa": 0.004,
+    "ccsdt_err_mHa": 0.004
+  },
+  {
+    "mol": "H2O",
+    "ae": 4,
+    "ao": 4,
+    "unit": "Bohr",
+    "fci_match_mHa": 0.0,
+    "ccsd_err_mHa": 0.0,
+    "ccsdt_err_mHa": -0.0
+  },
+  {
+    "mol": "CH2O",
+    "ae": 4,
+    "ao": 4,
+    "unit": "Bohr",
+    "fci_match_mHa": 0.0,
+    "ccsd_err_mHa": -0.0,
+    "ccsdt_err_mHa": -0.0
+  },
+  {
+    "mol": "C2H4",
+    "ae": 4,
+    "ao": 4,
+    "unit": "Bohr",
+    "fci_match_mHa": 0.0,
+    "ccsd_err_mHa": 0.0,
+    "ccsdt_err_mHa": 0.0
+  },
+  {
+    "mol": "HF",
+    "err": "The number of core (3) + active orbitals (4) cannot be greater than the total number of orbitals (6)"
+  },
+  {
+    "mol": "Hchain4_str",
+    "ae": 4,
+    "ao": 4,
+    "unit": "Bohr",
+    "fci_match_mHa": 0.0,
+    "ccsd_err_mHa": -0.298,
+    "ccsdt_err_mHa": -0.601
+  },
+  {
+    "mol": "Hchain6_str",
+    "ae": 6,
+    "ao": 6,
+    "unit": "Bohr",
+    "fci_match_mHa": 0.0,
+    "ccsd_err_mHa": -0.293,
+    "ccsdt_err_mHa": -1.602
+  }
+]

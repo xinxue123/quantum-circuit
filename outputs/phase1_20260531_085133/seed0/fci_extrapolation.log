@@ -1,0 +1,20 @@
+11:48:03 INFO  === Evaluating hetero (outputs/phase1_20260531_085133/seed0/hetero_ppo.pt) ===
+11:48:03 INFO  Loaded outputs/phase1_20260531_085133/seed0/hetero_ppo.pt  missing=0  unexpected=0
+/home/ucas/miniconda3/envs/qc_vqe/lib/python3.12/site-packages/pennylane/_grad/grad.py:259: PennyLaneDeprecationWarning: argnum in qml.grad has been renamed to argnums to match jax and catalyst.
+  warnings.warn(
+11:51:45 INFO    CH2O     ref=-107.61786 HF=-107.60925 E_post=-107.61125 err_post=   6.61 mHa chem_acc=False rec= 23.2%
+11:55:25 INFO    CO       ref=-109.39089 HF=-109.36373 E_post=-109.37576 err_post=  15.13 mHa chem_acc=False rec= 44.3%
+11:57:47 INFO    N2       ref=-103.44680 HF=-103.42429 E_post=-103.43434 err_post=  12.46 mHa chem_acc=False rec= 44.7%
+12:02:59 INFO    C2H4     ref=-72.37071 HF=-72.34838 E_post=-72.36157 err_post=   9.14 mHa chem_acc=False rec= 59.1%
+12:18:46 INFO    CH4O     ref=-106.94296 HF=-106.92668 E_post=-106.93014 err_post=  12.81 mHa chem_acc=False rec= 21.3%
+12:27:27 INFO    C2H6     ref=-71.12090 HF=-71.10530 E_post=-71.10835 err_post=  12.56 mHa chem_acc=False rec= 19.6%
+12:43:08 INFO    CH3OH    ref=-106.94296 HF=-106.92668 E_post=-106.93014 err_post=  12.81 mHa chem_acc=False rec= 21.3%
+12:50:19 INFO    CO2      ref=-178.33843 HF=-178.30213 E_post=-178.32070 err_post=  17.72 mHa chem_acc=False rec= 51.2%
+12:50:19 INFO  === Evaluating homo (outputs/phase1_20260531_085133/seed0/homo_ppo.pt) ===
+12:50:19 INFO  Loaded outputs/phase1_20260531_085133/seed0/homo_ppo.pt  missing=0  unexpected=0
+12:53:18 INFO    CH2O     ref=-107.61786 HF=-107.60925 E_post=-107.61242 err_post=   5.44 mHa chem_acc=False rec= 36.8%
+12:56:13 INFO    CO       ref=-109.39089 HF=-109.36373 E_post=-109.37704 err_post=  13.84 mHa chem_acc=False rec= 49.0%
+12:58:03 INFO    N2       ref=-103.44680 HF=-103.42429 E_post=-103.43385 err_post=  12.96 mHa chem_acc=False rec= 42.5%
+13:02:51 INFO    C2H4     ref=-72.37071 HF=-72.34838 E_post=-72.36221 err_post=   8.50 mHa chem_acc=False rec= 61.9%
+13:18:58 INFO    CH4O     ref=-106.94296 HF=-106.92668 E_post=-106.93079 err_post=  12.16 mHa chem_acc=False rec= 25.3%
+13:27:41 INFO    C2H6     ref=-71.12090 HF=-71.10530 E_post=-71.10819 err_post=  12.72 mHa chem_acc=False rec= 18.5%

@@ -1,0 +1,12 @@
+Hchain6_str: nq=12 FCI=-3.08540 | #S+D=117
+S+D (UCCSD) ceiling: err=5.275 mHa  (2s)
+triples screened=400 (62s); top grads=2.32e-02, 2.30e-02, 2.10e-02, 2.09e-02, 2.09e-02
+  +1 triples: err=5.137 mHa chem=False
+  +2 triples: err=5.016 mHa chem=False
+  +3 triples: err=4.937 mHa chem=False
+  +4 triples: err=4.810 mHa chem=False
+  +5 triples: err=4.732 mHa chem=False
+  +6 triples: err=4.623 mHa chem=False
+  +7 triples: err=4.546 mHa chem=False
+  +8 triples: err=4.474 mHa chem=False
+{"mol": "Hchain6_str", "sd_err_mHa": 5.275, "final_err_mHa": 4.474, "chem_acc": false, "n_triples": 8}

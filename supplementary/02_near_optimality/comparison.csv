@@ -1,0 +1,8 @@
+test,variant,metric,value,vs_coupling_baseline
+learned residual (held-out top-1 vs ADAPT),coupling baseline,top1,0.46,-
+learned residual,occupations (diag 1-body),top1,0.48,no improvement
+learned residual,ZZ correlations (diag 2-body),top1,0.48,no improvement
+learned residual,a+a coherences (off-diag 1-body),top1,0.48,no improvement
+learned residual,Gamma_ijab (off-diag 2-body),top1,= gradient (re-screening),no improvement
+"two-stage hybrid (8,8) mean ops",static coupling,ops,33.9,-
+"two-stage hybrid (8,8) mean ops",hybrid K=16,ops,31.0,~8% fewer

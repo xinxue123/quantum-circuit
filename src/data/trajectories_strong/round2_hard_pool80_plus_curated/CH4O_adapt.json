@@ -1,0 +1,1622 @@
+[
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 2,
+    "trajectory_local_step": 0,
+    "step": 0,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "phi": 0.06463647805364937,
+    "energy": -106.92959346603806,
+    "delta_E": 0.0,
+    "decision": [
+      [
+        [
+          4,
+          5,
+          8,
+          9
+        ],
+        1.0,
+        -0.0
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931381708,
+    "final_error_mha": 4.316890483408997,
+    "trajectory_rank": 0,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 2,
+    "trajectory_local_step": 1,
+    "step": 1,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "phi": 0.06373588011688162,
+    "energy": -106.93246876862106,
+    "delta_E": 0.0028753025830070555,
+    "decision": [
+      [
+        [
+          2,
+          3,
+          10,
+          11
+        ],
+        1.0,
+        -0.0028753025830070555
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931381708,
+    "final_error_mha": 4.316890483408997,
+    "trajectory_rank": 0,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 2,
+    "trajectory_local_step": 2,
+    "step": 2,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      5,
+      9,
+      10
+    ],
+    "phi": 0.03779480887439077,
+    "energy": -106.9333837153086,
+    "delta_E": 0.000914946687530005,
+    "decision": [
+      [
+        [
+          2,
+          5,
+          9,
+          10
+        ],
+        1.0,
+        -0.000914946687530005
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931381708,
+    "final_error_mha": 4.316890483408997,
+    "trajectory_rank": 0,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 2,
+    "trajectory_local_step": 3,
+    "step": 3,
+    "type": "DoubleExcitation",
+    "wires": [
+      3,
+      4,
+      8,
+      11
+    ],
+    "phi": 0.03779606728777065,
+    "energy": -106.9343018813928,
+    "delta_E": 0.0009181660842045858,
+    "decision": [
+      [
+        [
+          3,
+          4,
+          8,
+          11
+        ],
+        1.0,
+        -0.0009181660842045858
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931381708,
+    "final_error_mha": 4.316890483408997,
+    "trajectory_rank": 0,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 2,
+    "trajectory_local_step": 4,
+    "step": 4,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "phi": 0.05262854764121586,
+    "energy": -106.93529783051517,
+    "delta_E": 0.000995949122369666,
+    "decision": [
+      [
+        [
+          4,
+          5,
+          6,
+          7
+        ],
+        1.0,
+        -0.000995949122369666
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931381708,
+    "final_error_mha": 4.316890483408997,
+    "trajectory_rank": 0,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 2,
+    "trajectory_local_step": 5,
+    "step": 5,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "phi": 0.052033095705765225,
+    "energy": -106.93623923724205,
+    "delta_E": 0.0009414067268807003,
+    "decision": [
+      [
+        [
+          2,
+          3,
+          6,
+          7
+        ],
+        1.0,
+        -0.0009414067268807003
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931381708,
+    "final_error_mha": 4.316890483408997,
+    "trajectory_rank": 0,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 2,
+    "trajectory_local_step": 6,
+    "step": 6,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      3,
+      7,
+      11
+    ],
+    "phi": 0.03089061361152647,
+    "energy": -106.93678075413852,
+    "delta_E": 0.0005415168964759687,
+    "decision": [
+      [
+        [
+          1,
+          3,
+          7,
+          11
+        ],
+        1.0,
+        -0.0005415168964759687
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931381708,
+    "final_error_mha": 4.316890483408997,
+    "trajectory_rank": 0,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 2,
+    "trajectory_local_step": 7,
+    "step": 7,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      2,
+      6,
+      10
+    ],
+    "phi": 0.0308904506915837,
+    "energy": -106.93732290096118,
+    "delta_E": 0.0005421468226529669,
+    "decision": [
+      [
+        [
+          0,
+          2,
+          6,
+          10
+        ],
+        1.0,
+        -0.0005421468226529669
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931381708,
+    "final_error_mha": 4.316890483408997,
+    "trajectory_rank": 0,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 2,
+    "trajectory_local_step": 8,
+    "step": 8,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      4,
+      7,
+      8
+    ],
+    "phi": 0.023182510695581797,
+    "energy": -106.93762266089337,
+    "delta_E": 0.00029975993219011343,
+    "decision": [
+      [
+        [
+          1,
+          4,
+          7,
+          8
+        ],
+        1.0,
+        -0.00029975993219011343
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931381708,
+    "final_error_mha": 4.316890483408997,
+    "trajectory_rank": 0,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 2,
+    "trajectory_local_step": 9,
+    "step": 9,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      5,
+      6,
+      9
+    ],
+    "phi": 0.023182315880290922,
+    "energy": -106.93792279233394,
+    "delta_E": 0.00030013144056795227,
+    "decision": [
+      [
+        [
+          0,
+          5,
+          6,
+          9
+        ],
+        1.0,
+        -0.00030013144056795227
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931381708,
+    "final_error_mha": 4.316890483408997,
+    "trajectory_rank": 0,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 2,
+    "trajectory_local_step": 10,
+    "step": 10,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "phi": 0.019970866469917803,
+    "energy": -106.9381471346987,
+    "delta_E": 0.00022434236475987746,
+    "decision": [
+      [
+        [
+          0,
+          1,
+          6,
+          7
+        ],
+        1.0,
+        -0.00022434236475987746
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931381708,
+    "final_error_mha": 4.316890483408997,
+    "trajectory_rank": 0,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 2,
+    "trajectory_local_step": 11,
+    "step": 11,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      8,
+      9
+    ],
+    "phi": 0.012356889271737424,
+    "energy": -106.93828466602126,
+    "delta_E": 0.0001375313225651098,
+    "decision": [
+      [
+        [
+          0,
+          1,
+          8,
+          9
+        ],
+        1.0,
+        -0.0001375313225651098
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931381708,
+    "final_error_mha": 4.316890483408997,
+    "trajectory_rank": 0,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 2,
+    "trajectory_local_step": 12,
+    "step": 12,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "phi": 0.012154355526112397,
+    "energy": -106.93841659731414,
+    "delta_E": 0.00013193129288424643,
+    "decision": [
+      [
+        [
+          0,
+          1,
+          10,
+          11
+        ],
+        1.0,
+        -0.00013193129288424643
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931381708,
+    "final_error_mha": 4.316890483408997,
+    "trajectory_rank": 0,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 2,
+    "trajectory_local_step": 13,
+    "step": 13,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "phi": 0.013292522526200012,
+    "energy": -106.9385283742899,
+    "delta_E": 0.0001117769757570386,
+    "decision": [
+      [
+        [
+          2,
+          3,
+          8,
+          9
+        ],
+        1.0,
+        -0.0001117769757570386
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931381708,
+    "final_error_mha": 4.316890483408997,
+    "trajectory_rank": 0,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 2,
+    "trajectory_local_step": 14,
+    "step": 14,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "phi": 0.013157623075815193,
+    "energy": -106.93863931381705,
+    "delta_E": 0.00011093952714702482,
+    "decision": [
+      [
+        [
+          4,
+          5,
+          10,
+          11
+        ],
+        1.0,
+        -0.00011093952714702482
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931381708,
+    "final_error_mha": 4.316890483408997,
+    "trajectory_rank": 0,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 1,
+    "trajectory_local_step": 0,
+    "step": 0,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "phi": 0.0646354378295081,
+    "energy": -106.92959346207991,
+    "delta_E": 0.0,
+    "decision": [
+      [
+        [
+          4,
+          5,
+          8,
+          9
+        ],
+        1.0,
+        -0.0
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931379555,
+    "final_error_mha": 4.316890504938442,
+    "trajectory_rank": 1,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 1,
+    "trajectory_local_step": 1,
+    "step": 1,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "phi": 0.06374053450865107,
+    "energy": -106.93246878357182,
+    "delta_E": 0.002875321491913496,
+    "decision": [
+      [
+        [
+          2,
+          3,
+          10,
+          11
+        ],
+        1.0,
+        -0.002875321491913496
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931379555,
+    "final_error_mha": 4.316890504938442,
+    "trajectory_rank": 1,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 1,
+    "trajectory_local_step": 2,
+    "step": 2,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      5,
+      9,
+      10
+    ],
+    "phi": 0.037795754305931,
+    "energy": -106.93338372837013,
+    "delta_E": 0.0009149447983105574,
+    "decision": [
+      [
+        [
+          2,
+          5,
+          9,
+          10
+        ],
+        1.0,
+        -0.0009149447983105574
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931379555,
+    "final_error_mha": 4.316890504938442,
+    "trajectory_rank": 1,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 1,
+    "trajectory_local_step": 3,
+    "step": 3,
+    "type": "DoubleExcitation",
+    "wires": [
+      3,
+      4,
+      8,
+      11
+    ],
+    "phi": 0.037798527057569094,
+    "energy": -106.93430189387935,
+    "delta_E": 0.0009181655092191932,
+    "decision": [
+      [
+        [
+          3,
+          4,
+          8,
+          11
+        ],
+        1.0,
+        -0.0009181655092191932
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931379555,
+    "final_error_mha": 4.316890504938442,
+    "trajectory_rank": 1,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 1,
+    "trajectory_local_step": 4,
+    "step": 4,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "phi": 0.0526426145531762,
+    "energy": -106.935297870681,
+    "delta_E": 0.0009959768016472026,
+    "decision": [
+      [
+        [
+          4,
+          5,
+          6,
+          7
+        ],
+        1.0,
+        -0.0009959768016472026
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931379555,
+    "final_error_mha": 4.316890504938442,
+    "trajectory_rank": 1,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 1,
+    "trajectory_local_step": 5,
+    "step": 5,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "phi": 0.05202608595842222,
+    "energy": -106.93623925078262,
+    "delta_E": 0.0009413801016222578,
+    "decision": [
+      [
+        [
+          2,
+          3,
+          6,
+          7
+        ],
+        1.0,
+        -0.0009413801016222578
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931379555,
+    "final_error_mha": 4.316890504938442,
+    "trajectory_rank": 1,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 1,
+    "trajectory_local_step": 6,
+    "step": 6,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      3,
+      7,
+      11
+    ],
+    "phi": 0.030895643396978197,
+    "energy": -106.93678076970969,
+    "delta_E": 0.0005415189270649989,
+    "decision": [
+      [
+        [
+          1,
+          3,
+          7,
+          11
+        ],
+        1.0,
+        -0.0005415189270649989
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931379555,
+    "final_error_mha": 4.316890504938442,
+    "trajectory_rank": 1,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 1,
+    "trajectory_local_step": 7,
+    "step": 7,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      2,
+      6,
+      10
+    ],
+    "phi": 0.030893740707130996,
+    "energy": -106.93732291763135,
+    "delta_E": 0.0005421479216636271,
+    "decision": [
+      [
+        [
+          0,
+          2,
+          6,
+          10
+        ],
+        1.0,
+        -0.0005421479216636271
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931379555,
+    "final_error_mha": 4.316890504938442,
+    "trajectory_rank": 1,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 1,
+    "trajectory_local_step": 8,
+    "step": 8,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      4,
+      7,
+      8
+    ],
+    "phi": 0.023182365662890482,
+    "energy": -106.93762267455224,
+    "delta_E": 0.0002997569208957884,
+    "decision": [
+      [
+        [
+          1,
+          4,
+          7,
+          8
+        ],
+        1.0,
+        -0.0002997569208957884
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931379555,
+    "final_error_mha": 4.316890504938442,
+    "trajectory_rank": 1,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 1,
+    "trajectory_local_step": 9,
+    "step": 9,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      5,
+      6,
+      9
+    ],
+    "phi": 0.023184730174582533,
+    "energy": -106.93792280494765,
+    "delta_E": 0.00030013039540222053,
+    "decision": [
+      [
+        [
+          0,
+          5,
+          6,
+          9
+        ],
+        1.0,
+        -0.00030013039540222053
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931379555,
+    "final_error_mha": 4.316890504938442,
+    "trajectory_rank": 1,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 1,
+    "trajectory_local_step": 10,
+    "step": 10,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "phi": 0.019974128830280165,
+    "energy": -106.93814714046238,
+    "delta_E": 0.0002243355147300008,
+    "decision": [
+      [
+        [
+          0,
+          1,
+          6,
+          7
+        ],
+        1.0,
+        -0.0002243355147300008
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931379555,
+    "final_error_mha": 4.316890504938442,
+    "trajectory_rank": 1,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 1,
+    "trajectory_local_step": 11,
+    "step": 11,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      8,
+      9
+    ],
+    "phi": 0.012354709977599344,
+    "energy": -106.93828467013945,
+    "delta_E": 0.00013752967707603148,
+    "decision": [
+      [
+        [
+          0,
+          1,
+          8,
+          9
+        ],
+        1.0,
+        -0.00013752967707603148
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931379555,
+    "final_error_mha": 4.316890504938442,
+    "trajectory_rank": 1,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 1,
+    "trajectory_local_step": 12,
+    "step": 12,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "phi": 0.012157866202684726,
+    "energy": -106.93841660020884,
+    "delta_E": 0.00013193006938649887,
+    "decision": [
+      [
+        [
+          0,
+          1,
+          10,
+          11
+        ],
+        1.0,
+        -0.00013193006938649887
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931379555,
+    "final_error_mha": 4.316890504938442,
+    "trajectory_rank": 1,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 1,
+    "trajectory_local_step": 13,
+    "step": 13,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "phi": 0.013291607005718006,
+    "energy": -106.93852837962316,
+    "delta_E": 0.00011177941432549687,
+    "decision": [
+      [
+        [
+          2,
+          3,
+          8,
+          9
+        ],
+        1.0,
+        -0.00011177941432549687
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931379555,
+    "final_error_mha": 4.316890504938442,
+    "trajectory_rank": 1,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 1,
+    "trajectory_local_step": 14,
+    "step": 14,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "phi": 0.013159664444792453,
+    "energy": -106.93863931379555,
+    "delta_E": 0.00011093417238328129,
+    "decision": [
+      [
+        [
+          4,
+          5,
+          10,
+          11
+        ],
+        1.0,
+        -0.00011093417238328129
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931379555,
+    "final_error_mha": 4.316890504938442,
+    "trajectory_rank": 1,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 4,
+    "trajectory_local_step": 0,
+    "step": 0,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      8,
+      9
+    ],
+    "phi": 0.0646361008444169,
+    "energy": -106.9295934646029,
+    "delta_E": 0.0,
+    "decision": [
+      [
+        [
+          4,
+          5,
+          8,
+          9
+        ],
+        1.0,
+        -0.0
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931378915,
+    "final_error_mha": 4.316890511333327,
+    "trajectory_rank": 2,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 4,
+    "trajectory_local_step": 1,
+    "step": 1,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      10,
+      11
+    ],
+    "phi": 0.06373910306300079,
+    "energy": -106.93246878027396,
+    "delta_E": 0.0028753156710621397,
+    "decision": [
+      [
+        [
+          2,
+          3,
+          10,
+          11
+        ],
+        1.0,
+        -0.0028753156710621397
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931378915,
+    "final_error_mha": 4.316890511333327,
+    "trajectory_rank": 2,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 4,
+    "trajectory_local_step": 2,
+    "step": 2,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      5,
+      9,
+      10
+    ],
+    "phi": 0.03779976863922972,
+    "energy": -106.93338372814483,
+    "delta_E": 0.0009149478708678771,
+    "decision": [
+      [
+        [
+          2,
+          5,
+          9,
+          10
+        ],
+        1.0,
+        -0.0009149478708678771
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931378915,
+    "final_error_mha": 4.316890511333327,
+    "trajectory_rank": 2,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 4,
+    "trajectory_local_step": 3,
+    "step": 3,
+    "type": "DoubleExcitation",
+    "wires": [
+      3,
+      4,
+      8,
+      11
+    ],
+    "phi": 0.03779894217983403,
+    "energy": -106.93430189479582,
+    "delta_E": 0.0009181666509903152,
+    "decision": [
+      [
+        [
+          3,
+          4,
+          8,
+          11
+        ],
+        1.0,
+        -0.0009181666509903152
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931378915,
+    "final_error_mha": 4.316890511333327,
+    "trajectory_rank": 2,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 4,
+    "trajectory_local_step": 4,
+    "step": 4,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "phi": 0.05263333178781695,
+    "energy": -106.93529785309883,
+    "delta_E": 0.0009959583030081376,
+    "decision": [
+      [
+        [
+          4,
+          5,
+          6,
+          7
+        ],
+        1.0,
+        -0.0009959583030081376
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931378915,
+    "final_error_mha": 4.316890511333327,
+    "trajectory_rank": 2,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 4,
+    "trajectory_local_step": 5,
+    "step": 5,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      6,
+      7
+    ],
+    "phi": 0.05202477560565599,
+    "energy": -106.9362392415831,
+    "delta_E": 0.0009413884842643938,
+    "decision": [
+      [
+        [
+          2,
+          3,
+          6,
+          7
+        ],
+        1.0,
+        -0.0009413884842643938
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931378915,
+    "final_error_mha": 4.316890511333327,
+    "trajectory_rank": 2,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 4,
+    "trajectory_local_step": 6,
+    "step": 6,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      3,
+      7,
+      11
+    ],
+    "phi": 0.030894295536408427,
+    "energy": -106.93678075980256,
+    "delta_E": 0.0005415182194639101,
+    "decision": [
+      [
+        [
+          1,
+          3,
+          7,
+          11
+        ],
+        1.0,
+        -0.0005415182194639101
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931378915,
+    "final_error_mha": 4.316890511333327,
+    "trajectory_rank": 2,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 4,
+    "trajectory_local_step": 7,
+    "step": 7,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      2,
+      6,
+      10
+    ],
+    "phi": 0.030897104144259585,
+    "energy": -106.9373229100893,
+    "delta_E": 0.0005421502867477557,
+    "decision": [
+      [
+        [
+          0,
+          2,
+          6,
+          10
+        ],
+        1.0,
+        -0.0005421502867477557
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931378915,
+    "final_error_mha": 4.316890511333327,
+    "trajectory_rank": 2,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 4,
+    "trajectory_local_step": 8,
+    "step": 8,
+    "type": "DoubleExcitation",
+    "wires": [
+      1,
+      4,
+      7,
+      8
+    ],
+    "phi": 0.023189441049789847,
+    "energy": -106.93762266866001,
+    "delta_E": 0.0002997585707049666,
+    "decision": [
+      [
+        [
+          1,
+          4,
+          7,
+          8
+        ],
+        1.0,
+        -0.0002997585707049666
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931378915,
+    "final_error_mha": 4.316890511333327,
+    "trajectory_rank": 2,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 4,
+    "trajectory_local_step": 9,
+    "step": 9,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      5,
+      6,
+      9
+    ],
+    "phi": 0.023189120848671575,
+    "energy": -106.9379227968847,
+    "delta_E": 0.0003001282246941628,
+    "decision": [
+      [
+        [
+          0,
+          5,
+          6,
+          9
+        ],
+        1.0,
+        -0.0003001282246941628
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931378915,
+    "final_error_mha": 4.316890511333327,
+    "trajectory_rank": 2,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 4,
+    "trajectory_local_step": 10,
+    "step": 10,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "phi": 0.0199818946396006,
+    "energy": -106.93814714009613,
+    "delta_E": 0.00022434321142839053,
+    "decision": [
+      [
+        [
+          0,
+          1,
+          6,
+          7
+        ],
+        1.0,
+        -0.00022434321142839053
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931378915,
+    "final_error_mha": 4.316890511333327,
+    "trajectory_rank": 2,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 4,
+    "trajectory_local_step": 11,
+    "step": 11,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      8,
+      9
+    ],
+    "phi": 0.012352855503899408,
+    "energy": -106.93828466666699,
+    "delta_E": 0.00013752657085319697,
+    "decision": [
+      [
+        [
+          0,
+          1,
+          8,
+          9
+        ],
+        1.0,
+        -0.00013752657085319697
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931378915,
+    "final_error_mha": 4.316890511333327,
+    "trajectory_rank": 2,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 4,
+    "trajectory_local_step": 12,
+    "step": 12,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      10,
+      11
+    ],
+    "phi": 0.012159548100837551,
+    "energy": -106.93841659683827,
+    "delta_E": 0.00013193017127832718,
+    "decision": [
+      [
+        [
+          0,
+          1,
+          10,
+          11
+        ],
+        1.0,
+        -0.00013193017127832718
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931378915,
+    "final_error_mha": 4.316890511333327,
+    "trajectory_rank": 2,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 4,
+    "trajectory_local_step": 13,
+    "step": 13,
+    "type": "DoubleExcitation",
+    "wires": [
+      2,
+      3,
+      8,
+      9
+    ],
+    "phi": 0.013293649702957698,
+    "energy": -106.93852837790233,
+    "delta_E": 0.00011178106406362076,
+    "decision": [
+      [
+        [
+          2,
+          3,
+          8,
+          9
+        ],
+        1.0,
+        -0.00011178106406362076
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931378915,
+    "final_error_mha": 4.316890511333327,
+    "trajectory_rank": 2,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "CH4O",
+    "trajectory_id": 4,
+    "trajectory_local_step": 14,
+    "step": 14,
+    "type": "DoubleExcitation",
+    "wires": [
+      4,
+      5,
+      10,
+      11
+    ],
+    "phi": 0.013161579088337127,
+    "energy": -106.93863931378914,
+    "delta_E": 0.00011093588680921584,
+    "decision": [
+      [
+        [
+          4,
+          5,
+          10,
+          11
+        ],
+        1.0,
+        -0.00011093588680921584
+      ]
+    ],
+    "reference_energy": -106.94295620430049,
+    "final_energy_reoptimized": -106.93863931378915,
+    "final_error_mha": 4.316890511333327,
+    "trajectory_rank": 2,
+    "original_input_dir": "src/data/trajectories_curated/curated_train"
+  }
+]

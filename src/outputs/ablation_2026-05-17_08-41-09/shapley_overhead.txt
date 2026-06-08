@@ -1,0 +1,22 @@
+Shapley Reward Overhead Analysis (R2-2)
+==================================================
+n_perm = 32 (raised from default 5)
+Complexity: O(N_perm × T × Q)
+  N_perm = 32 permutations
+  T ≤ 15 time steps per episode
+  Q = num_qubits circuit evaluations per permutation
+
+Molecule: H2O
+  n_perm: 32
+  n_calls: 0
+  avg_shapley_time_s: 0.0
+  avg_step_time_s: 0.005698998769124349
+  shapley_fraction: 0.0
+  complexity: O(N_perm × T × Q)
+Molecule: CH4
+  n_perm: 32
+  n_calls: 0
+  avg_shapley_time_s: 0.0
+  avg_step_time_s: 0.04845417629588734
+  shapley_fraction: 0.0
+  complexity: O(N_perm × T × Q)

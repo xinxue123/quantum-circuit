@@ -1,0 +1,12 @@
+train mols=9 ex=58 | val mols=3 ex=10
+coupling-only top1: train=0.810 val=0.700
+ep 0: loss=4.0266 train-acc=0.810 VAL-acc=0.700
+ep 50: loss=2.0518 train-acc=0.638 VAL-acc=0.500
+ep 100: loss=0.7836 train-acc=0.759 VAL-acc=0.800
+ep 150: loss=0.6405 train-acc=0.793 VAL-acc=0.700
+ep 200: loss=0.5780 train-acc=0.862 VAL-acc=0.700
+ep 250: loss=0.5464 train-acc=0.862 VAL-acc=0.700
+ep 300: loss=0.5305 train-acc=0.862 VAL-acc=0.600
+ep 350: loss=0.5177 train-acc=0.879 VAL-acc=0.600
+ep 399: loss=0.5024 train-acc=0.897 VAL-acc=0.600
+WROTE residual_model.pt

@@ -1,0 +1,1 @@
+{"mol": "H2O", "mode": "graph", "n_ops": 1, "err_mHa": 0.035317001263024395, "chem": true, "nfev": 3, "sel_cost": 1, "pool": 26, "t": 0.20786118507385254, "wall_s": 8.5, "basis": "cc-pvdz", "active": "(4,4)"}

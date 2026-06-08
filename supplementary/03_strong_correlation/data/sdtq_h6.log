@@ -1,0 +1,5 @@
+Hchain6_str: nq=12 FCI=-3.08540 #S+D=117
+S+D: err=5.275 mHa
+S+D+80T (of 400): err=3.323 mHa (91s)
+S+D+80T+150Q (of 225): err=0.068 mHa chem=True (88s)
+{"mol": "Hchain6_str", "sdt_triples": 80, "quads": 150, "quad_total": 225, "final_err_mHa": 0.068, "chem_acc": true}

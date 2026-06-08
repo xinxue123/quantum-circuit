@@ -1,0 +1,134 @@
+[
+  {
+    "type": "SingleExcitation",
+    "phi": -9.72808167980338e-07,
+    "wires": [
+      0,
+      2
+    ],
+    "decision": [
+      [
+        [
+          0,
+          2
+        ],
+        1.0,
+        -0.0
+      ]
+    ],
+    "mol": "HCl",
+    "step": 0,
+    "energy": -454.11307350277843,
+    "delta_E": 0.0
+  },
+  {
+    "type": "SingleExcitation",
+    "phi": 3.4572120138786747e-06,
+    "wires": [
+      0,
+      2
+    ],
+    "decision": [
+      [
+        [
+          0,
+          2
+        ],
+        1.0,
+        -0.0
+      ]
+    ],
+    "mol": "HCl",
+    "step": 0,
+    "energy": -454.1130735027802,
+    "delta_E": 0.0
+  },
+  {
+    "type": "SingleExcitation",
+    "phi": 3.6487259075215965e-06,
+    "wires": [
+      0,
+      2
+    ],
+    "decision": [
+      [
+        [
+          0,
+          2
+        ],
+        1.0,
+        -0.0
+      ]
+    ],
+    "mol": "HCl",
+    "step": 0,
+    "energy": -454.1130735027796,
+    "delta_E": 0.0
+  },
+  {
+    "type": "SingleExcitation",
+    "phi": -6.694806578858505e-08,
+    "wires": [
+      0,
+      2
+    ],
+    "decision": [
+      [
+        [
+          0,
+          2
+        ],
+        1.0,
+        -0.0
+      ]
+    ],
+    "mol": "HCl",
+    "step": 0,
+    "energy": -454.1130735027775,
+    "delta_E": 0.0
+  },
+  {
+    "type": "SingleExcitation",
+    "phi": 3.2380107036385956e-07,
+    "wires": [
+      0,
+      2
+    ],
+    "decision": [
+      [
+        [
+          0,
+          2
+        ],
+        1.0,
+        -0.0
+      ]
+    ],
+    "mol": "HCl",
+    "step": 0,
+    "energy": -454.11307350277843,
+    "delta_E": 0.0
+  },
+  {
+    "type": "SingleExcitation",
+    "phi": -3.3553452598940567e-06,
+    "wires": [
+      0,
+      2
+    ],
+    "decision": [
+      [
+        [
+          0,
+          2
+        ],
+        1.0,
+        -0.0
+      ]
+    ],
+    "mol": "HCl",
+    "step": 0,
+    "energy": -454.11307350278054,
+    "delta_E": 0.0
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "C2H6",
+    "trajectory_id": 1,
+    "trajectory_local_step": 0,
+    "step": 0,
+    "type": "DoubleExcitation",
+    "wires": [
+      0,
+      1,
+      12,
+      13
+    ],
+    "phi": 0.034119891456320585,
+    "energy": -71.10653756777467,
+    "delta_E": 0.0,
+    "decision": [
+      [
+        [
+          0,
+          1,
+          12,
+          13
+        ],
+        1.0,
+        -0.0
+      ]
+    ],
+    "reference_energy": -71.1209041719627,
+    "final_energy_reoptimized": -71.10653756777214,
+    "final_error_mha": 14.366604190570342,
+    "trajectory_rank": 0,
+    "original_input_dir": "src/data/trajectories_adapt_strong_round2_hard_pool24"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "C2H6",
+    "trajectory_id": 1,
+    "trajectory_local_step": 1,
+    "step": 1,
+    "type": "SingleExcitation",
+    "wires": [
+      3,
+      7
+    ],
+    "phi": 2.8459082223870717e-06,
+    "energy": -71.10653756777212,
+    "delta_E": -2.5437429940211587e-12,
+    "decision": [
+      [
+        [
+          3,
+          7
+        ],
+        1.0,
+        2.5437429940211587e-12
+      ]
+    ],
+    "reference_energy": -71.1209041719627,
+    "final_energy_reoptimized": -71.10653756777214,
+    "final_error_mha": 14.366604190570342,
+    "trajectory_rank": 0,
+    "original_input_dir": "src/data/trajectories_adapt_strong_round2_hard_pool24"
+  },
+  {
+    "curation_source": "offline_adapt_vqe_bfgs_reoptimized",
+    "source": "offline_adapt_vqe",
+    "uses_ppo_rollouts": false,
+    "mol": "C2H6",
+    "trajectory_id": 0,
+    "trajectory_local_step": 0,
+    "step": 0,
+    "type": "SingleExcitation",
+    "wires": [
+      3,
+      7
+    ],
+    "phi": 3.182689341599005e-06,
+    "energy": -71.10529628099812,
+    "delta_E": 0.0,
+    "decision": [
+      [
+        [
+          3,
+          7
+        ],
+        1.0,
+        -0.0
+      ]
+    ],
+    "reference_energy": -71.1209041719627,
+    "final_energy_reoptimized": -71.10529628099813,
+    "final_error_mha": 15.607890964574267,
+    "trajectory_rank": 1,
+    "original_input_dir": "src/data/trajectories_adapt_strong_round2_hard_pool24"
+  }
+]

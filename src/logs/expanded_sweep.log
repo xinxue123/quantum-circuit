@@ -1,0 +1,521 @@
+CHAIN start 2026年 06月 01日 星期一 07:03:09 CST
+  [done] CO_min
+  [done] N2_min
+  [done] CH2O_min
+  [done] C2H4_min
+  [done] CH4O_min
+  [done] C2H6_min
+  [done] CO2_min
+  [done] C2H2_min
+  [done] O3_min
+  [done] CH3F_min
+  [done] HCOOH_min
+  [done] H2S_min
+  [done] PH3_min
+  [done] CH3Cl_min
+Wrote /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/sweep_opt_min/s0_v1.json (28 variant-mol entries)
+[opt seed0 val=1] done
+  [done] CO_min
+  [done] N2_min
+  [done] CH2O_min
+  [done] C2H4_min
+  [done] CH4O_min
+  [done] C2H6_min
+  [done] CO2_min
+  [done] C2H2_min
+  [done] O3_min
+  [done] CH3F_min
+  [done] HCOOH_min
+  [done] H2S_min
+  [done] PH3_min
+  [done] CH3Cl_min
+Wrote /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/sweep_opt_min/s0_v2.json (28 variant-mol entries)
+[opt seed0 val=2] done
+  [done] CO_min
+  [done] N2_min
+  [done] CH2O_min
+  [done] C2H4_min
+  [done] CH4O_min
+  [done] C2H6_min
+  [done] CO2_min
+  [done] C2H2_min
+  [done] O3_min
+  [done] CH3F_min
+  [done] HCOOH_min
+  [done] H2S_min
+  [done] PH3_min
+  [done] CH3Cl_min
+Wrote /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/sweep_opt_min/s0_v3.json (28 variant-mol entries)
+[opt seed0 val=3] done
+  [done] CO_min
+  [done] N2_min
+  [done] CH2O_min
+  [done] C2H4_min
+  [done] CH4O_min
+  [done] C2H6_min
+  [done] CO2_min
+  [done] C2H2_min
+  [done] O3_min
+  [done] CH3F_min
+  [done] HCOOH_min
+  [done] H2S_min
+  [done] PH3_min
+  [done] CH3Cl_min
+Wrote /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/sweep_opt_min/s0_v5.json (28 variant-mol entries)
+[opt seed0 val=5] done
+  [done] CO_min
+  [done] N2_min
+  [done] CH2O_min
+  [done] C2H4_min
+  [done] CH4O_min
+  [done] C2H6_min
+  [done] CO2_min
+  [done] C2H2_min
+  [done] O3_min
+  [done] CH3F_min
+  [done] HCOOH_min
+  [done] H2S_min
+  [done] PH3_min
+  [done] CH3Cl_min
+Wrote /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/sweep_opt_min/s0_v10.json (28 variant-mol entries)
+[opt seed0 val=10] done
+  [done] CO_min
+  [done] N2_min
+  [done] CH2O_min
+  [done] C2H4_min
+  [done] CH4O_min
+  [done] C2H6_min
+  [done] CO2_min
+  [done] C2H2_min
+  [done] O3_min
+  [done] CH3F_min
+  [done] HCOOH_min
+  [done] H2S_min
+  [done] PH3_min
+  [done] CH3Cl_min
+Wrote /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/sweep_opt_min/s1_v1.json (28 variant-mol entries)
+[opt seed1 val=1] done
+  [done] CO_min
+  [done] N2_min
+  [done] CH2O_min
+  [done] C2H4_min
+  [done] CH4O_min
+  [done] C2H6_min
+  [done] CO2_min
+  [done] C2H2_min
+  [done] O3_min
+  [done] CH3F_min
+  [done] HCOOH_min
+  [done] H2S_min
+  [done] PH3_min
+  [done] CH3Cl_min
+Wrote /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/sweep_opt_min/s1_v2.json (28 variant-mol entries)
+[opt seed1 val=2] done
+  [done] CO_min
+  [done] N2_min
+  [done] CH2O_min
+  [done] C2H4_min
+  [done] CH4O_min
+  [done] C2H6_min
+  [done] CO2_min
+  [done] C2H2_min
+  [done] O3_min
+  [done] CH3F_min
+  [done] HCOOH_min
+  [done] H2S_min
+  [done] PH3_min
+  [done] CH3Cl_min
+Wrote /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/sweep_opt_min/s1_v3.json (28 variant-mol entries)
+[opt seed1 val=3] done
+  [done] CO_min
+  [done] N2_min
+  [done] CH2O_min
+  [done] C2H4_min
+  [done] CH4O_min
+  [done] C2H6_min
+  [done] CO2_min
+  [done] C2H2_min
+  [done] O3_min
+  [done] CH3F_min
+  [done] HCOOH_min
+  [done] H2S_min
+  [done] PH3_min
+  [done] CH3Cl_min
+Wrote /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/sweep_opt_min/s1_v5.json (28 variant-mol entries)
+[opt seed1 val=5] done
+  [done] CO_min
+  [done] N2_min
+  [done] CH2O_min
+  [done] C2H4_min
+  [done] CH4O_min
+  [done] C2H6_min
+  [done] CO2_min
+  [done] C2H2_min
+  [done] O3_min
+  [done] CH3F_min
+  [done] HCOOH_min
+  [done] H2S_min
+  [done] PH3_min
+  [done] CH3Cl_min
+Wrote /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/sweep_opt_min/s1_v10.json (28 variant-mol entries)
+[opt seed1 val=10] done
+  [done] CO_min
+  [done] N2_min
+  [done] CH2O_min
+  [done] C2H4_min
+  [done] CH4O_min
+  [done] C2H6_min
+  [done] CO2_min
+  [done] C2H2_min
+  [done] O3_min
+  [done] CH3F_min
+  [done] HCOOH_min
+  [done] H2S_min
+  [done] PH3_min
+  [done] CH3Cl_min
+Wrote /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/sweep_opt_min/s2_v1.json (28 variant-mol entries)
+[opt seed2 val=1] done
+  [done] CO_min
+  [done] N2_min
+  [done] CH2O_min
+  [done] C2H4_min
+  [done] CH4O_min
+  [done] C2H6_min
+  [done] CO2_min
+  [done] C2H2_min
+  [done] O3_min
+  [done] CH3F_min
+  [done] HCOOH_min
+  [done] H2S_min
+  [done] PH3_min
+  [done] CH3Cl_min
+Wrote /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/sweep_opt_min/s2_v2.json (28 variant-mol entries)
+[opt seed2 val=2] done
+  [done] CO_min
+  [done] N2_min
+  [done] CH2O_min
+  [done] C2H4_min
+  [done] CH4O_min
+  [done] C2H6_min
+  [done] CO2_min
+  [done] C2H2_min
+  [done] O3_min
+  [done] CH3F_min
+  [done] HCOOH_min
+  [done] H2S_min
+  [done] PH3_min
+  [done] CH3Cl_min
+Wrote /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/sweep_opt_min/s2_v3.json (28 variant-mol entries)
+[opt seed2 val=3] done
+  [done] CO_min
+  [done] N2_min
+  [done] CH2O_min
+  [done] C2H4_min
+  [done] CH4O_min
+  [done] C2H6_min
+  [done] CO2_min
+  [done] C2H2_min
+  [done] O3_min
+  [done] CH3F_min
+  [done] HCOOH_min
+  [done] H2S_min
+  [done] PH3_min
+  [done] CH3Cl_min
+Wrote /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/sweep_opt_min/s2_v5.json (28 variant-mol entries)
+[opt seed2 val=5] done
+  [done] CO_min
+  [done] N2_min
+  [done] CH2O_min
+  [done] C2H4_min
+  [done] CH4O_min
+  [done] C2H6_min
+  [done] CO2_min
+  [done] C2H2_min
+  [done] O3_min
+  [done] CH3F_min
+  [done] HCOOH_min
+  [done] H2S_min
+  [done] PH3_min
+  [done] CH3Cl_min
+Wrote /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/sweep_opt_min/s2_v10.json (28 variant-mol entries)
+[opt seed2 val=10] done
+
+=== opt: min value to chem-acc (ALL seeds) ===
+  CO_min     hetero=2  homo=5
+  N2_min     hetero=2  homo=2
+  CH2O_min   hetero=2  homo=3
+  C2H4_min   hetero=2  homo=3
+  CH4O_min   hetero=2  homo=2
+  C2H6_min   hetero=2  homo=3
+  CO2_min    hetero=2  homo=2
+  C2H2_min   hetero=>10  homo=>10
+  O3_min     hetero=2  homo=3
+  CH3F_min   hetero=2  homo=2
+  HCOOH_min  hetero=2  homo=3
+  H2S_min    hetero=2  homo=3
+  PH3_min    hetero=1  homo=2
+  CH3Cl_min  hetero=1  homo=2
+
+hetero strictly better on 9/14; homo better on 0/14
+Wrote /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/sweep_opt_min/summary.json
+CHAIN: opt done, starting budget 2026年 06月 01日 星期一 08:07:20 CST
+  [done] CO_min
+  [done] N2_min
+  [done] CH2O_min
+  [done] C2H4_min
+  [done] CH4O_min
+  [done] C2H6_min
+  [done] CO2_min
+  [done] C2H2_min
+  [done] O3_min
+  [done] CH3F_min
+  [done] HCOOH_min
+  [done] H2S_min
+  [done] PH3_min
+  [done] CH3Cl_min
+Wrote /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/sweep_budget_min/s0_v3.json (28 variant-mol entries)
+[budget seed0 val=3] done
+  [done] CO_min
+  [done] N2_min
+  [done] CH2O_min
+  [done] C2H4_min
+  [done] CH4O_min
+  [done] C2H6_min
+  [done] CO2_min
+  [done] C2H2_min
+  [done] O3_min
+  [done] CH3F_min
+  [done] HCOOH_min
+  [done] H2S_min
+  [done] PH3_min
+  [done] CH3Cl_min
+Wrote /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/sweep_budget_min/s0_v5.json (28 variant-mol entries)
+[budget seed0 val=5] done
+  [done] CO_min
+  [done] N2_min
+  [done] CH2O_min
+  [done] C2H4_min
+  [done] CH4O_min
+  [done] C2H6_min
+  [done] CO2_min
+  [done] C2H2_min
+  [done] O3_min
+  [done] CH3F_min
+  [done] HCOOH_min
+  [done] H2S_min
+  [done] PH3_min
+  [done] CH3Cl_min
+Wrote /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/sweep_budget_min/s0_v8.json (28 variant-mol entries)
+[budget seed0 val=8] done
+  [done] CO_min
+  [done] N2_min
+  [done] CH2O_min
+  [done] C2H4_min
+  [done] CH4O_min
+  [done] C2H6_min
+  [done] CO2_min
+  [done] C2H2_min
+  [done] O3_min
+  [done] CH3F_min
+  [done] HCOOH_min
+  [done] H2S_min
+  [done] PH3_min
+  [done] CH3Cl_min
+Wrote /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/sweep_budget_min/s0_v15.json (28 variant-mol entries)
+[budget seed0 val=15] done
+  [done] CO_min
+  [done] N2_min
+  [done] CH2O_min
+  [done] C2H4_min
+  [done] CH4O_min
+  [done] C2H6_min
+  [done] CO2_min
+  [done] C2H2_min
+  [done] O3_min
+  [done] CH3F_min
+  [done] HCOOH_min
+  [done] H2S_min
+  [done] PH3_min
+  [done] CH3Cl_min
+Wrote /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/sweep_budget_min/s0_v25.json (28 variant-mol entries)
+[budget seed0 val=25] done
+  [done] CO_min
+  [done] N2_min
+  [done] CH2O_min
+  [done] C2H4_min
+  [done] CH4O_min
+  [done] C2H6_min
+  [done] CO2_min
+  [done] C2H2_min
+  [done] O3_min
+  [done] CH3F_min
+  [done] HCOOH_min
+  [done] H2S_min
+  [done] PH3_min
+  [done] CH3Cl_min
+Wrote /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/sweep_budget_min/s1_v3.json (28 variant-mol entries)
+[budget seed1 val=3] done
+  [done] CO_min
+  [done] N2_min
+  [done] CH2O_min
+  [done] C2H4_min
+  [done] CH4O_min
+  [done] C2H6_min
+  [done] CO2_min
+  [done] C2H2_min
+  [done] O3_min
+  [done] CH3F_min
+  [done] HCOOH_min
+  [done] H2S_min
+  [done] PH3_min
+  [done] CH3Cl_min
+Wrote /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/sweep_budget_min/s1_v5.json (28 variant-mol entries)
+[budget seed1 val=5] done
+  [done] CO_min
+  [done] N2_min
+  [done] CH2O_min
+  [done] C2H4_min
+  [done] CH4O_min
+  [done] C2H6_min
+  [done] CO2_min
+  [done] C2H2_min
+  [done] O3_min
+  [done] CH3F_min
+  [done] HCOOH_min
+  [done] H2S_min
+  [done] PH3_min
+  [done] CH3Cl_min
+Wrote /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/sweep_budget_min/s1_v8.json (28 variant-mol entries)
+[budget seed1 val=8] done
+  [done] CO_min
+  [done] N2_min
+  [done] CH2O_min
+  [done] C2H4_min
+  [done] CH4O_min
+  [done] C2H6_min
+  [done] CO2_min
+  [done] C2H2_min
+  [done] O3_min
+  [done] CH3F_min
+  [done] HCOOH_min
+  [done] H2S_min
+  [done] PH3_min
+  [done] CH3Cl_min
+Wrote /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/sweep_budget_min/s1_v15.json (28 variant-mol entries)
+[budget seed1 val=15] done
+  [done] CO_min
+  [done] N2_min
+  [done] CH2O_min
+  [done] C2H4_min
+  [done] CH4O_min
+  [done] C2H6_min
+  [done] CO2_min
+  [done] C2H2_min
+  [done] O3_min
+  [done] CH3F_min
+  [done] HCOOH_min
+  [done] H2S_min
+  [done] PH3_min
+  [done] CH3Cl_min
+Wrote /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/sweep_budget_min/s1_v25.json (28 variant-mol entries)
+[budget seed1 val=25] done
+  [done] CO_min
+  [done] N2_min
+  [done] CH2O_min
+  [done] C2H4_min
+  [done] CH4O_min
+  [done] C2H6_min
+  [done] CO2_min
+  [done] C2H2_min
+  [done] O3_min
+  [done] CH3F_min
+  [done] HCOOH_min
+  [done] H2S_min
+  [done] PH3_min
+  [done] CH3Cl_min
+Wrote /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/sweep_budget_min/s2_v3.json (28 variant-mol entries)
+[budget seed2 val=3] done
+  [done] CO_min
+  [done] N2_min
+  [done] CH2O_min
+  [done] C2H4_min
+  [done] CH4O_min
+  [done] C2H6_min
+  [done] CO2_min
+  [done] C2H2_min
+  [done] O3_min
+  [done] CH3F_min
+  [done] HCOOH_min
+  [done] H2S_min
+  [done] PH3_min
+  [done] CH3Cl_min
+Wrote /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/sweep_budget_min/s2_v5.json (28 variant-mol entries)
+[budget seed2 val=5] done
+  [done] CO_min
+  [done] N2_min
+  [done] CH2O_min
+  [done] C2H4_min
+  [done] CH4O_min
+  [done] C2H6_min
+  [done] CO2_min
+  [done] C2H2_min
+  [done] O3_min
+  [done] CH3F_min
+  [done] HCOOH_min
+  [done] H2S_min
+  [done] PH3_min
+  [done] CH3Cl_min
+Wrote /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/sweep_budget_min/s2_v8.json (28 variant-mol entries)
+[budget seed2 val=8] done
+  [done] CO_min
+  [done] N2_min
+  [done] CH2O_min
+  [done] C2H4_min
+  [done] CH4O_min
+  [done] C2H6_min
+  [done] CO2_min
+  [done] C2H2_min
+  [done] O3_min
+  [done] CH3F_min
+  [done] HCOOH_min
+  [done] H2S_min
+  [done] PH3_min
+  [done] CH3Cl_min
+Wrote /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/sweep_budget_min/s2_v15.json (28 variant-mol entries)
+[budget seed2 val=15] done
+  [done] CO_min
+  [done] N2_min
+  [done] CH2O_min
+  [done] C2H4_min
+  [done] CH4O_min
+  [done] C2H6_min
+  [done] CO2_min
+  [done] C2H2_min
+  [done] O3_min
+  [done] CH3F_min
+  [done] HCOOH_min
+  [done] H2S_min
+  [done] PH3_min
+  [done] CH3Cl_min
+Wrote /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/sweep_budget_min/s2_v25.json (28 variant-mol entries)
+[budget seed2 val=25] done
+
+=== budget: min value to chem-acc (ALL seeds) ===
+  CO_min     hetero=8  homo=8
+  N2_min     hetero=3  homo=3
+  CH2O_min   hetero=5  homo=5
+  C2H4_min   hetero=5  homo=5
+  CH4O_min   hetero=8  homo=8
+  C2H6_min   hetero=3  homo=3
+  CO2_min    hetero=3  homo=3
+  C2H2_min   hetero=25  homo=25
+  O3_min     hetero=3  homo=3
+  CH3F_min   hetero=15  homo=15
+  HCOOH_min  hetero=15  homo=8
+  H2S_min    hetero=5  homo=5
+  PH3_min    hetero=15  homo=15
+  CH3Cl_min  hetero=3  homo=5
+
+hetero strictly better on 1/14; homo better on 1/14
+Wrote /home/ucas/workspace/QC_base_graph/outputs/phase1_20260531_085133/sweep_budget_min/summary.json
+CHAIN_ALL_DONE 2026年 06月 01日 星期一 09:14:03 CST

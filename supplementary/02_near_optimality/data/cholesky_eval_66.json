@@ -1,0 +1,98 @@
+[
+ {
+  "mol": "qm9_gdb_10_66",
+  "pred": 50,
+  "exact": 13,
+  "coupling": 14
+ },
+ {
+  "mol": "qm9_gdb_178_66",
+  "pred": 37,
+  "exact": 9,
+  "coupling": 9
+ },
+ {
+  "mol": "qm9_gdb_180_66",
+  "pred": 4,
+  "exact": 2,
+  "coupling": 2
+ },
+ {
+  "mol": "qm9_gdb_182_66",
+  "pred": 50,
+  "exact": 6,
+  "coupling": 8
+ },
+ {
+  "mol": "qm9_gdb_197_66",
+  "pred": 6,
+  "exact": 3,
+  "coupling": 3
+ },
+ {
+  "mol": "qm9_gdb_21993_66",
+  "pred": 5,
+  "exact": 4,
+  "coupling": 4
+ },
+ {
+  "mol": "qm9_gdb_21995_66",
+  "pred": 1,
+  "exact": 1,
+  "coupling": 1
+ },
+ {
+  "mol": "qm9_gdb_22_66",
+  "pred": 4,
+  "exact": 2,
+  "coupling": 2
+ },
+ {
+  "mol": "qm9_gdb_3965_66",
+  "pred": 2,
+  "exact": 1,
+  "coupling": 1
+ },
+ {
+  "mol": "qm9_gdb_3979_66",
+  "pred": 50,
+  "exact": 17,
+  "coupling": 20
+ },
+ {
+  "mol": "qm9_gdb_4092_66",
+  "pred": 20,
+  "exact": 7,
+  "coupling": 11
+ },
+ {
+  "mol": "qm9_gdb_4098_66",
+  "pred": 10,
+  "exact": 7,
+  "coupling": 7
+ },
+ {
+  "mol": "qm9_gdb_59_66",
+  "pred": 50,
+  "exact": 15,
+  "coupling": 15
+ },
+ {
+  "mol": "qm9_gdb_62_66",
+  "pred": 4,
+  "exact": 3,
+  "coupling": 6
+ },
+ {
+  "mol": "qm9_gdb_806_66",
+  "pred": 29,
+  "exact": 8,
+  "coupling": 8
+ },
+ {
+  "mol": "qm9_gdb_808_66",
+  "pred": 4,
+  "exact": 2,
+  "coupling": 2
+ }
+]
